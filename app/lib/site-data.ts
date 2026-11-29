@@ -1232,6 +1232,18 @@ export const BLOG_PILLARS: BlogPillar[] = [
     verificationStatus: "unverified",
     publishedAt: "2026-11-28",
   },
+  {
+    slug: "/blog/spin-rummy-vs-yono-arcade",
+    title: "Spin Rummy vs Yono Arcade: What's the Difference?",
+    description:
+      "Spin Rummy pairs a spin-wheel icon with the rummy format and hasn't confirmed a bonus a month after launch. Here's how it actually compares to Yono Arcade.",
+    icon: "swap",
+    image: "/images/guides/spin-rummy-vs-yono-arcade.webp",
+    keyword: "spin rummy vs yono arcade",
+    volume: "new listing",
+    verificationStatus: "pending",
+    publishedAt: "2026-11-29",
+  },
 ];
 
 /** Blog posts that are live now (scheduled ones appear from 07:00 IST on their date). */
