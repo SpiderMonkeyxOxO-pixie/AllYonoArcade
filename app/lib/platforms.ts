@@ -215,7 +215,7 @@ const RAW_PLATFORMS: {
     playCheck: "Not checked yet.",
     image: "/images/platforms/123-rummy.webp",
     description:
-      "123 Rummy launched 16 November 2026 as a real-money rummy app on the Yono network — here's the 123 Rummy APK download and what we've verified about its welcome bonus and promo codes.",
+      "123 Rummy launched 16 November 2026 on the Yono network — its own listing now claims 60+ games, not just rummy — here's the 123 Rummy APK download and what we've verified about its welcome bonus and promo codes.",
     downloadUrl: "https://www.123rummy2.com/?code=HT9PS5WTMED&t=1794797556",
     blogHref: "/blog/123-rummy-apk-download",
     justLaunched: true,
