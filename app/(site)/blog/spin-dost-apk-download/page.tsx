@@ -6,18 +6,20 @@ import Callout from "../../../components/sections/Callout";
 import FAQSection from "../../../components/sections/FAQSection";
 import RelatedLinks from "../../../components/sections/RelatedLinks";
 import GuideImage from "../../../components/sections/GuideImage";
-import ComparisonTable from "../../../components/sections/ComparisonTable";
-import { requirePublished } from "../../../lib/schedule";
 
-const TITLE = "Spin Dost APK Download & Promo Code — Launching 1 December 2026";
-const META_TITLE = "Spin Dost APK Download & Promo Code — Launching 1 Dec 2026";
+const TITLE = "Spin Dost APK Download & Promo Code — Live Now";
+const META_TITLE = "Spin Dost APK Download & Promo Code — Live Now";
 const DESCRIPTION =
-  "Spin Dost launches 1 Dec 2026, 8:00 AM IST, as the newest real-money app on the Yono network. What's confirmed so far, and what to check once it goes live.";
+  "Spin Dost launched 1 Dec 2026 on the Yono network. Download link, bonus status, and an honest note on what we still don't know about the game type.";
 const URL = "https://allyonoarcade.com/blog/spin-dost-apk-download";
-const IMAGE = "https://allyonoarcade.com/images/platforms/spin-dost.webp";
+const IMAGE = "https://allyonoarcade.com/images/guides/spin-dost-apk-download.webp";
 const PUBLISHED = "2026-11-27";
+const LAST_REVIEWED = "2026-12-01";
+const REFERRAL_LINK = "https://spindostagenthub.me/?code=HVSPA1H57CQ&t=1796093073";
+const EXTERNAL = { target: "_blank", rel: "nofollow noopener noreferrer" } as const;
 
-export const dynamic = "force-dynamic";
+const ANSWER =
+  "Spin Dost went live 1 December 2026 at 8:00 AM IST on the Yono network. What it actually plays like is still an open question: the gold-and-green casino-marquee wordmark and the poker-chip icon with a spade on its face don't point clearly to one genre over another, and we haven't installed or tested the app ourselves yet. Everything below reflects what's confirmed (the name, the launch date, and the download link) rather than verified gameplay details.";
 
 export const metadata: Metadata = {
   title: { absolute: META_TITLE },
@@ -41,7 +43,7 @@ const ARTICLE_SCHEMA = {
     logo: { "@type": "ImageObject", url: "https://allyonoarcade.com/logo.png" },
   },
   datePublished: PUBLISHED,
-  dateModified: PUBLISHED,
+  dateModified: LAST_REVIEWED,
   mainEntityOfPage: { "@type": "WebPage", "@id": URL },
 };
 
@@ -56,103 +58,135 @@ const BREADCRUMB_SCHEMA = {
 };
 
 export default function SpinDostApkDownloadPage() {
-  requirePublished(PUBLISHED);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ARTICLE_SCHEMA) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB_SCHEMA) }} />
 
-      <PageHeader
-        eyebrow="Launching Soon"
-        title={TITLE}
-        answer="Spin Dost is a real-money app launching 1 December 2026 at 8:00 AM IST as part of the Yono network. No APK download link or promo code has been confirmed yet — this page will update with verified details once the app goes live."
-      />
+      <PageHeader eyebrow="Live Platform" title={TITLE} answer={ANSWER} />
 
       <div className="mx-auto max-w-[760px] px-4 sm:px-6 -mt-2 mb-2 text-[12.5px] text-[var(--color-ink-400)]">
-        Published: November 27, 2026 · Pre-launch listing — details will be updated after the app goes live
+        Published: November 27, 2026 &middot; Last reviewed: December 1, 2026
       </div>
 
       <RelatedLinks />
 
       <GuideImage
-        src="/images/platforms/spin-dost.webp"
-        alt="Spin Dost APK download and launch day review — promo code status, app features and first look"
+        src="/images/guides/spin-dost-apk-download.webp"
+        alt="Spin Dost APK download and launch day status — promo code and welcome bonus status, game type still unconfirmed"
         className="mx-auto max-w-[760px] px-4 sm:px-6 mt-2"
       />
 
       <ContentSection heading="What is Spin Dost?">
         <p>
-          Spin Dost is a real-money app scheduled to launch on 1 December 2026 as the newest entry
-          in the Yono network. As a pre-launch listing, we have not yet installed or tested the Spin
-          Dost app — everything on this page comes from what&apos;s publicly confirmed so far, which
-          is limited to the app name, branding, and launch date.
+          Spin Dost is the newest app to join the Yono network, live as of 1 December 2026 at 8:00 AM
+          IST. We don&apos;t have a confirmed answer yet for what kind of game it actually is. See the
+          &quot;Game Type&quot; section below for why the branding doesn&apos;t settle that on its own.
+          Nothing past the download link on this page comes from hands-on testing; it&apos;s
+          what&apos;s confirmed from the launch itself.
         </p>
         <p>
-          For the full list of apps in the network, see the{" "}
+          For the rest of the network, see the{" "}
           <Link href="/blog/all-yono-games">all Yono games directory</Link>.
         </p>
       </ContentSection>
 
-      <ContentSection heading="Spin Dost launch date and download status">
-        <ComparisonTable
-          headers={["Field", "Status", "Note"]}
-          rows={[
-            ["App name", "Spin Dost", "Real-money app"],
-            ["APK download link", "Not yet available", "Will be added after launch"],
-            ["Google Play listing", "Not found", "As of 27 November 2026"],
-            ["Spin Dost launch date", "1 December 2026, 8:00 AM IST", "Date and time as announced"],
-            ["File size", "Not yet known", "Will be verified post-launch"],
-            ["Minimum Android", "Not yet confirmed", "Likely Android 5.0+"],
-            ["Category", "Not yet confirmed", "Not guessed from branding alone"],
-          ]}
-        />
+      <ContentSection heading="Download Status">
         <p>
-          This table will be updated with verified details once the Spin Dost APK becomes available.
-          Download links on AllYonoArcade.com always point to the platform&apos;s own website — we do
-          not host APK files.
+          Download Spin Dost here. It&apos;s not an official store listing, and we may earn a
+          commission if you use it. AllYonoArcade.com does not host APK files or operate Spin Dost.
+          File size hasn&apos;t been checked on our end yet, so we&apos;re not listing a number until
+          we have one.
+        </p>
+        <p>
+          <a
+            href={REFERRAL_LINK}
+            {...EXTERNAL}
+            className="btn-brand inline-flex items-center gap-1.5 rounded-full px-5 py-2.5 text-[13px] font-semibold"
+            style={{
+              background: "linear-gradient(135deg, var(--color-cyan-400), var(--color-magenta-400))",
+              color: "#1a0e00",
+            }}
+          >
+            Download Spin Dost
+          </a>
         </p>
       </ContentSection>
 
-      <ContentSection heading="Spin Dost promo code status">
+      <ContentSection heading="Welcome Bonus — Not Yet Confirmed">
         <p>
-          No Spin Dost promo code has been announced as of 27 November 2026. Many apps in the Yono
-          network offer a welcome bonus or first-deposit promo code at launch, but nothing has been
-          confirmed for Spin Dost.
-        </p>
-        <p>
-          Check our <Link href="/promo-codes">promo codes page</Link> for daily-updated codes across
-          all platforms. If a Spin Dost code is released, it will be added there.
+          No welcome bonus figure has been checked on our side as of launch. Some other apps in this
+          network list a randomized range at signup; we&apos;re not assuming Spin Dost follows the
+          same pattern until we&apos;ve seen its own listing confirm one. This section will be filled
+          in once that&apos;s verified.
         </p>
       </ContentSection>
 
-      <Callout tone="info" title="Pre-launch listing">
+      <ContentSection heading="Promo Code Status">
+        <p>
+          No fixed Spin Dost promo code has turned up yet. Check our{" "}
+          <Link href="/promo-codes">promo codes page</Link> for daily-updated codes across all
+          platforms; if one surfaces for Spin Dost, it will be added there.
+        </p>
+      </ContentSection>
+
+      <ContentSection heading="Game Type — Still Unconfirmed">
+        <p>
+          Unlike some other launches in this network, Spin Dost&apos;s own branding doesn&apos;t
+          settle what kind of game is inside the install. The marquee-style wordmark and jackpot
+          framing would normally point toward a slots app, but the icon sitting alongside it is a
+          poker chip stamped with a spade (the standard card-suit symbol), which points just as
+          plausibly toward rummy or another card format instead. Those two signals pull in different
+          directions, so we&apos;re not picking one. This section gets replaced with the actual answer
+          once the app has been installed and checked.
+        </p>
+      </ContentSection>
+
+      <ContentSection heading="What's Still Unverified">
+        <p>
+          Game type, welcome bonus, promo code and file size are all open as of launch; see the
+          sections above for each. The APK itself hasn&apos;t been through our usual technical check
+          either: package name, permission list, signing certificate, the same standard covered in our{" "}
+          <Link href="/is-yono-arcade-safe">is Yono Arcade safe</Link> methodology. This page will be
+          updated once that work is done.
+        </p>
+      </ContentSection>
+
+      <Callout tone="info" title="Live, but several details are still pending">
         <p>
           AllYonoArcade.com does not develop, host, or operate Spin Dost or any other app in this
-          directory. This page is a pre-launch listing based on publicly available information and
-          will be updated with tested, verified details once the Spin Dost app is live.
+          directory. The download link above is live; the game type, bonus amount and file size on
+          this page are not yet verified and will be updated as we check them.
         </p>
       </Callout>
 
       <FAQSection
         items={[
           {
-            question: "When does Spin Dost launch?",
-            answer: "Spin Dost is scheduled to launch on 1 December 2026 at 8:00 AM IST.",
+            question: "Has Spin Dost launched?",
+            answer: "Yes, it went live 1 December 2026 at 8:00 AM IST. The download link is above.",
           },
           {
-            question: "Where can I download the Spin Dost APK?",
+            question: "Where can I download Spin Dost?",
             answer:
-              "The download link is not yet available. Once Spin Dost launches, the official download link will be added to this page.",
+              "The link is now live. Use the download button in the \"Download Status\" section above.",
           },
           {
-            question: "Is there a Spin Dost promo code?",
+            question: "What kind of game is Spin Dost?",
             answer:
-              "No code has been announced yet. Check our promo codes page after launch for the current status.",
+              "Still unconfirmed. The branding points in two different directions at once (slots-style framing, a card-suit icon) and we haven't installed the app ourselves yet. This will be updated once we know.",
           },
           {
             question: "What is Spin Dost's welcome bonus?",
-            answer:
-              "No welcome bonus has been confirmed yet. This page will be updated once that's announced.",
+            answer: "Not yet confirmed. Check back as we verify this post-launch.",
+          },
+          {
+            question: "Is there a Spin Dost promo code?",
+            answer: "No fixed code has turned up yet. Check our promo codes page for the current status.",
+          },
+          {
+            question: "How big is the Spin Dost app?",
+            answer: "Not yet confirmed. We'll add the file size once we've checked it ourselves.",
           },
         ]}
       />

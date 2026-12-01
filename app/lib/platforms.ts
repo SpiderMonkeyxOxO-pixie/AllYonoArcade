@@ -235,9 +235,10 @@ const RAW_PLATFORMS: {
     playCheck: "Not checked yet.",
     image: "/images/platforms/spin-dost.webp",
     description:
-      "Spin Dost is a real-money app scheduled to join the Yono network — launching 1 December 2026. No download link, welcome bonus or promo code is available yet; this page will update once the app goes live.",
-    comingSoon: true,
-    releaseDate: "2026-12-01T08:00:00+05:30",
+      "Spin Dost launched 1 December 2026 on the Yono network. The download link is live — game type, welcome bonus and promo code are still unconfirmed on our end.",
+    downloadUrl: "https://spindostagenthub.me/?code=HVSPA1H57CQ&t=1796093073",
+    blogHref: "/blog/spin-dost-apk-download",
+    justLaunched: true,
   },
   {
     name: "Spin Rummy",
