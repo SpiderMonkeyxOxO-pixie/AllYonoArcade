@@ -17,9 +17,9 @@ import { isPublished } from "../../lib/publish-gate";
 import ScheduledLink from "../../components/sections/ScheduledLink";
 import { DownloadIcon } from "../../components/icons/Icons";
 
-const TITLE = "Yono Arcade Games List (2026) & All Yono Game Apps APK";
+const TITLE = "All Yono Games List 2026: Every Yono Arcade & Family App";
 const DESCRIPTION =
-  "The Yono Arcade games list and APK info, as YonoArcade.com names it: Rummy, Ludo, Poker, Crash, Andar Bahar, Roulette and more, its 25+ games claim, and which are games of chance.";
+  "The 2026 list of every Yono Arcade and Yono-family game: Rummy, Ludo, Poker, Crash, Andar Bahar, Roulette and more, which are skill vs. chance, plus APK download links for every app.";
 
 // Re-render hourly so links to scheduled posts switch on after they publish.
 export const revalidate = 3600;
