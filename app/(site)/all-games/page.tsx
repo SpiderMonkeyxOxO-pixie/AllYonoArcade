@@ -32,6 +32,28 @@ export const metadata: Metadata = {
   twitter: { title: TITLE, description: DESCRIPTION },
 };
 
+// Generated from the live PLATFORMS registry (not hand-maintained) so this
+// never drifts out of sync the way a hardcoded list would -- excludes
+// comingSoon entries, matching what PlatformGrid actually renders.
+function buildItemListSchema() {
+  const liveListed = PLATFORMS.filter((p) => !p.comingSoon);
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "All Yono Arcade & Family Games",
+    numberOfItems: liveListed.length,
+    itemListElement: liveListed.map((p, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      item: {
+        "@type": "Thing",
+        name: p.name,
+        url: `https://allyonoarcade.com/all-games/${p.slug}`,
+      },
+    })),
+  };
+}
+
 const GAMES: [string, string, string][] = [
   ["Rummy", "13-card rummy against other players", "Mostly skill"],
   ["Ludo", "Board game; moves set by dice rolls", "Skill and chance"],
@@ -46,8 +68,13 @@ const GAMES: [string, string, string][] = [
 ];
 
 export default function AllGamesPage() {
+  const itemListSchema = buildItemListSchema();
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }}
+      />
       <PageHeader
         eyebrow="All Games"
         title="Yono Arcade Games List"
