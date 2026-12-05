@@ -235,10 +235,10 @@ const RAW_PLATFORMS: {
     playCheck: "Not checked yet.",
     image: "/images/platforms/spin-dost.webp",
     description:
-      "Spin Dost launched 1 December 2026 on the Yono network. The download link is live — game type, welcome bonus and promo code are still unconfirmed on our end.",
+      "Spin Dost launched 1 December 2026 on the Yono network — the download link is confirmed live, but its mixed slots/card-suit branding means we're not confirming a game type, welcome bonus or promo code yet.",
     downloadUrl: "https://spindostagenthub.me/?code=HVSPA1H57CQ&t=1796093073",
     blogHref: "/blog/spin-dost-apk-download",
-    justLaunched: true,
+    justLaunched: false,
   },
   {
     name: "Spin Rummy",
