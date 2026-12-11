@@ -188,7 +188,7 @@ const RAW_PLATFORMS: {
       "Jaiho Play pairs the Jaiho name with a slot-reel “PLAY” banner and card-suit icons on a green-diamond background — launched 15 October 2026 with rummy and Teen Patti. Here's the Jaiho Play APK download and promo code status.",
     downloadUrl: "https://jaihogo.com/?code=E4VW58CDZFY&t=1792035058",
     blogHref: "/blog/jaiho-play-vs-jaiho-arcade",
-    justLaunched: true,
+    justLaunched: false,
   },
   {
     name: "VIP Rummy",
@@ -198,7 +198,7 @@ const RAW_PLATFORMS: {
       "VIP Rummy pairs a crowned-rummy branding with a green-diamond background — launched 20 October 2026. Here's the VIP Rummy APK download and promo code status.",
     downloadUrl: "https://viprummy6.com/?code=XSDWNSC153Q&t=1792476153",
     blogHref: "/blog/vip-rummy-apk-download",
-    justLaunched: true,
+    justLaunched: false,
   },
   {
     name: "Cash Rummy",
@@ -208,7 +208,7 @@ const RAW_PLATFORMS: {
       "Cash Rummy launched 5 November 2026 as a 10-game real-money platform on the Yono network, structurally similar to Yono Arcade's own multi-game model though independently operated — here's the Cash Rummy APK download and what we've verified about its welcome bonus and promo codes.",
     downloadUrl: "https://www.cashrummy99.com/?code=RS9XV2AA&t=1793849345",
     blogHref: "/blog/cash-rummy-apk-download",
-    justLaunched: true,
+    justLaunched: false,
   },
   {
     name: "123 Rummy",
@@ -218,7 +218,7 @@ const RAW_PLATFORMS: {
       "123 Rummy launched 16 November 2026 on the Yono network — its own listing now claims 60+ games, not just rummy — here's the 123 Rummy APK download and what we've verified about its welcome bonus and promo codes.",
     downloadUrl: "https://www.123rummy2.com/?code=HT9PS5WTMED&t=1794797556",
     blogHref: "/blog/123-rummy-apk-download",
-    justLaunched: true,
+    justLaunched: false,
   },
   {
     name: "Rush Gala",
@@ -248,7 +248,7 @@ const RAW_PLATFORMS: {
       "Spin Rummy pairs a spin-wheel icon with the rummy format in the same green-diamond branding as others in this network — launched 30 October 2026. Here's the Spin Rummy APK download and promo code status.",
     downloadUrl: "https://spinrummy.cx/?code=31X42Q6DH9P&t=1793332810",
     blogHref: "/blog/spin-rummy-apk-download",
-    justLaunched: true,
+    justLaunched: false,
   },
   {
     name: "Diwa777",
