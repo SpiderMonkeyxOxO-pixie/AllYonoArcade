@@ -8,6 +8,9 @@ const BASE = "https://allyonoarcade.com";
 // Scheduled posts join the sitemap on their publish date, so build it per request.
 export const dynamic = "force-dynamic";
 
+/** Fresh lastModified for noindexed URLs kept in the sitemap temporarily (Dec 2026 spam update). */
+const NOINDEX_RECRAWL_LASTMOD = new Date("2026-12-12");
+const NOINDEX_DIWA_POST = /^\/blog\/diwa[a-z0-9]*-apk-download$/;
 /** Published posts that are linked from other pages but not listed on the blog index. */
 const UNLISTED_POSTS = ["/blog/what-is-gold-rummy", "/blog/money-rummy-and-yono-network-lookalikes"];
 
@@ -37,15 +40,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  // Only list per-app pages that are indexable (see INDEXABLE_PLATFORM_SLUGS).
-  const platformPages: MetadataRoute.Sitemap = PLATFORMS.filter((platform) => isIndexablePlatform(platform.slug)).map((platform) => ({
+  // Dec 2026 spam update: per-app pages not in INDEXABLE_PLATFORM_SLUGS now
+  // emit noindex. They stay listed TEMPORARILY, with a fresh lastModified, so
+  // Google recrawls them and sees the noindex sooner. Remove non-indexable
+  // entries from the sitemap once GSC shows them as "Excluded by noindex"
+  // (target: early January 2027).
+  const platformPages: MetadataRoute.Sitemap = PLATFORMS.map((platform) => ({
     url: `${BASE}/all-games/${platform.slug}`,
+    ...(isIndexablePlatform(platform.slug) ? {} : { lastModified: NOINDEX_RECRAWL_LASTMOD }),
     changeFrequency: "monthly" as const,
     priority: 0.4,
   }));
 
   const blogPillars: MetadataRoute.Sitemap = [...livePillars().map((p) => p.slug), ...UNLISTED_POSTS].map((slug) => ({
     url: `${BASE}${slug}`,
+    // Noindexed Diwa per-app posts: fresh lastModified to speed recrawl (temporary).
+    ...(NOINDEX_DIWA_POST.test(slug) ? { lastModified: NOINDEX_RECRAWL_LASTMOD } : {}),
     changeFrequency: "weekly" as const,
     priority: 0.5,
   }));

@@ -26,6 +26,9 @@ export const metadata: Metadata = {
   title: { absolute: META_TITLE },
   description: DESCRIPTION,
   alternates: { canonical: URL },
+  // Dec 2026 spam update: near-identical per-app Diwa post; kept out of the
+  // index (still followable). /blog/diwa-apps-list-which-is-which stays indexed.
+  robots: { index: false, follow: true },
   openGraph: {
     title: META_TITLE,
     description: DESCRIPTION,
