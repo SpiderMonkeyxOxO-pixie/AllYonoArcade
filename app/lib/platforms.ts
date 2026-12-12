@@ -458,3 +458,15 @@ export const YONO_ARCADE_REFERRAL_URL =
   "https://uonoarcadeapp02.com/?code=96LU78NBU1W&t=1791090190";
 
 export const REFERRAL_REL = "sponsored nofollow noopener noreferrer";
+
+/**
+ * Per-app pages allowed into Google's index. Empty by default: after the
+ * December 2026 spam update, every /all-games/[slug] page shared one
+ * near-identical template. Add a slug here only once that page has been
+ * rewritten with genuinely unique, first-hand content.
+ */
+export const INDEXABLE_PLATFORM_SLUGS: ReadonlySet<string> = new Set<string>([]);
+
+export function isIndexablePlatform(slug: string): boolean {
+  return INDEXABLE_PLATFORM_SLUGS.has(slug);
+}

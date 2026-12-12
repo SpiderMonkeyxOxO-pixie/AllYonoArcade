@@ -7,7 +7,7 @@ import BulletList from "../../../components/sections/BulletList";
 import Callout from "../../../components/sections/Callout";
 import FAQSection from "../../../components/sections/FAQSection";
 import { DownloadIcon, ExternalLinkIcon } from "../../../components/icons/Icons";
-import { PLATFORMS, PLAY_CHECKED, getPlatform, targetKeyword } from "../../../lib/platforms";
+import { PLATFORMS, PLAY_CHECKED, getPlatform, targetKeyword, isIndexablePlatform } from "../../../lib/platforms";
 import ComparisonTable from "../../../components/sections/ComparisonTable";
 import { getPromoCodes, findPromoEntry } from "../../../lib/promo-codes";
 import { LAW_SENTENCE } from "../../../lib/legal";
@@ -42,6 +42,11 @@ export async function generateMetadata({
     title: targetKeyword(platform.name),
     description: platform.description,
     alternates: { canonical: url },
+    // Dec 2026 spam update: these per-app pages share one near-identical
+    // template (~89% pairwise text overlap). Keep them out of the index, while
+    // still followable, until a page has genuinely unique content and its slug
+    // is added to INDEXABLE_PLATFORM_SLUGS.
+    ...(isIndexablePlatform(platform.slug) ? {} : { robots: { index: false, follow: true } }),
     openGraph: {
       title: targetKeyword(platform.name),
       description: platform.description,

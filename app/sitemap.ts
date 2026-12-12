@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { CLUSTER_PAGES, livePillars } from "./lib/site-data";
-import { PLATFORMS } from "./lib/platforms";
+import { PLATFORMS, isIndexablePlatform } from "./lib/platforms";
 import { getPromoCodes } from "./lib/promo-codes";
 
 const BASE = "https://allyonoarcade.com";
@@ -37,7 +37,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  const platformPages: MetadataRoute.Sitemap = PLATFORMS.map((platform) => ({
+  // Only list per-app pages that are indexable (see INDEXABLE_PLATFORM_SLUGS).
+  const platformPages: MetadataRoute.Sitemap = PLATFORMS.filter((platform) => isIndexablePlatform(platform.slug)).map((platform) => ({
     url: `${BASE}/all-games/${platform.slug}`,
     changeFrequency: "monthly" as const,
     priority: 0.4,
