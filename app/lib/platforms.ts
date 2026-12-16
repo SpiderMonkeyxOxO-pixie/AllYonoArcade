@@ -241,6 +241,15 @@ const RAW_PLATFORMS: {
     justLaunched: false,
   },
   {
+    name: "KKK Rummy",
+    playCheck: "Not checked yet.",
+    image: "/images/platforms/kkk-rummy.webp",
+    description:
+      "KKK Rummy is scheduled to go live at 8:00 AM IST on 21 December 2026. There's no download link yet, and its games, welcome bonus and promo code haven't been confirmed. We'll list them only once we can check them.",
+    comingSoon: true,
+    releaseDate: "2026-12-21T08:00:00+05:30",
+  },
+  {
     name: "Spin Rummy",
     playCheck: "Not checked yet.",
     image: "/images/platforms/spin-rummy.webp",
@@ -414,7 +423,7 @@ const RAW_PLATFORMS: {
  * PHASE 3 WAVE 1: "Max Rummy", "Yono Rummy", and "Yono Games" were removed from
  * this list because those platforms were removed from RAW_PLATFORMS above.
  */
-const FEATURED_ORDER = ["Spin Dost", "Rush Gala", "123 Rummy", "Cash Rummy", "Spin Rummy", "VIP Rummy", "Jaiho Play", "Jeet Spin", "Money Rummy", "Gold Rummy", "Win Rummy", "Yono 777", "DhanGame"];
+const FEATURED_ORDER = ["KKK Rummy", "Spin Dost","Rush Gala", "123 Rummy", "Cash Rummy", "Spin Rummy", "VIP Rummy", "Jaiho Play", "Jeet Spin", "Money Rummy", "Gold Rummy", "Win Rummy", "Yono 777", "DhanGame"];
 
 export const PLATFORMS: Platform[] = RAW_PLATFORMS.map((p) => ({
   slug: p.name
