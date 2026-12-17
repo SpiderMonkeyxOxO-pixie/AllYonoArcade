@@ -75,6 +75,12 @@ const nextConfig: NextConfig = {
       { source: "/alternatives/:slug", destination: "/all-games/:slug", permanent: true },
       // Moved from a top-level cluster page to a blog article shortly after launch.
       { source: "/yono-arcade-apps", destination: "/blog/yono-arcade-apps", permanent: true },
+      // Never-published blog slugs that live posts linked to (Google logged them as 404). Send to the real pages.
+      { source: "/blog/yono-arcade-login", destination: "/login", permanent: true },
+      { source: "/blog/yono-arcade-all-games", destination: "/all-games", permanent: true },
+      { source: "/blog/yono-arcade-promo-code", destination: "/promo-codes", permanent: true },
+      { source: "/blog/yono-arcade-customer-care-number", destination: "/customer-care", permanent: true },
+      { source: "/blog/yono-arcade-apk-guide", destination: "/game-apk", permanent: true },
     ];
   },
 };

@@ -133,7 +133,7 @@ export default function YonoArcadeDataPermissionsPage() {
           permissions, none sensitive. 4. Cross-check the package name (com.arcade.games.yo) and, if
           your tool supports it, the signing certificate against the known &quot;lamislot&quot;
           self-signed fingerprint, as covered in our{" "}
-          <Link href="/blog/yono-arcade-apk-guide">APK guide</Link>.
+          <Link href="/game-apk">APK guide</Link>.
         </p>
         <p>
           This same verification habit is worth applying to any variant file you encounter,

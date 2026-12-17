@@ -93,7 +93,7 @@ export default function YonoArcadeTournamentModePage() {
           fee, rewarding regular activity rather than a single buy-in; and{" "}
           <strong>time-limited special events</strong>, tied to promotions or seasonal pushes,
           sometimes layered on top of the regular game catalog documented in our{" "}
-          <Link href="/blog/yono-arcade-all-games">all games list</Link>.
+          <Link href="/all-games">all games list</Link>.
         </p>
         <p>
           These are category-wide patterns drawn from how similar apps typically structure
@@ -105,10 +105,10 @@ export default function YonoArcadeTournamentModePage() {
       <ContentSection heading="What we can verify about this app directly">
         <p>
           Our own technical review, covered fully in the{" "}
-          <Link href="/blog/yono-arcade-apk-guide">APK guide</Link>, confirms the app&apos;s core
+          <Link href="/game-apk">APK guide</Link>, confirms the app&apos;s core
           architecture: Cocos2d-x engine, package com.arcade.games.yo, version 1.1.9, and a game
           catalog that includes the titles documented in our{" "}
-          <Link href="/blog/yono-arcade-all-games">all games list</Link> and specific guides like
+          <Link href="/all-games">all games list</Link> and specific guides like
           our <Link href="/blog/yono-arcade-slots-guide">slots</Link>,{" "}
           <Link href="/blog/yono-arcade-rummy-guide">rummy</Link>, and{" "}
           <Link href="/blog/yono-arcade-aviator-guide">Aviator</Link> posts. None of that technical
@@ -145,7 +145,7 @@ export default function YonoArcadeTournamentModePage() {
       <ContentSection heading="How to get the real answer">
         <p>
           Check inside the app itself, after logging in via the process in our{" "}
-          <Link href="/blog/yono-arcade-login">login guide</Link>, for a tournament, leaderboard, or
+          <Link href="/login">login guide</Link>, for a tournament, leaderboard, or
           events tab. If one exists, the current terms, fees, and prizes will be listed there
           directly and will be more current than anything published externally.
         </p>

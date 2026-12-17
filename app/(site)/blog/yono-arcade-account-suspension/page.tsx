@@ -89,7 +89,7 @@ export default function YonoArcadeAccountSuspensionPage() {
           space prohibits creating more than one account per person, largely to prevent abuse of
           referral bonuses, promo codes, and welcome offers. Our{" "}
           <Link href="/blog/yono-arcade-refer-and-earn">refer and earn</Link> and{" "}
-          <Link href="/blog/yono-arcade-promo-code">promo code</Link> posts both touch on why this
+          <Link href="/promo-codes">promo code</Link> posts both touch on why this
           rule exists — multi-accounting is specifically how those programs get exploited.
         </p>
         <p>
@@ -138,7 +138,7 @@ export default function YonoArcadeAccountSuspensionPage() {
       <ContentSection heading="How to seek reinstatement the right way">
         <p>
           1. Use the app&apos;s own official support channel first, documented in our{" "}
-          <Link href="/blog/yono-arcade-customer-care-number">customer care number</Link> post. Have
+          <Link href="/customer-care">customer care number</Link> post. Have
           your account details, registered phone number, and any transaction references ready.
         </p>
         <p>
