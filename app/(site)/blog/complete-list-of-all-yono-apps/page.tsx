@@ -45,7 +45,7 @@ const ARTICLE_SCHEMA = {
     logo: { "@type": "ImageObject", url: "https://allyonoarcade.com/logo.png" },
   },
   datePublished: PUBLISHED,
-  dateModified: PUBLISHED,
+  dateModified: "2026-12-19",
   mainEntityOfPage: { "@type": "WebPage", "@id": URL },
 };
 
@@ -115,7 +115,7 @@ export default function CompleteListOfAllYonoAppsPage() {
         eyebrow="App Guide"
         title="Every Yono-Network App We Track: The Complete List, Newest First"
         answer={
-          "We track 33 separately-branded apps that share the same visual family as Yono Arcade. None are confirmed to be affiliated with Yono Arcade or with each other. Nine are rummy apps, three use “Spin” in the name, two are slot apps, and nineteen fall outside those patterns. The newest is Rush Gala, launched 23 November 2026; the next is Spin Dost, launching 1 December 2026."
+          "We track 33 separately-branded apps that share the same visual family as Yono Arcade. None are confirmed to be affiliated with Yono Arcade or with each other. Nine are rummy apps, three use “Spin” in the name, two are slot apps, and nineteen fall outside those patterns. The newest is Spin Dost, launched 1 December 2026."
         }
       />
 
@@ -151,7 +151,7 @@ export default function CompleteListOfAllYonoAppsPage() {
         <ComparisonTable
           headers={["App", "Launched", "Category"]}
           rows={[
-            ["Spin Dost", "Launching 1 Dec 2026 (not live yet)", "Spin"],
+            ["Spin Dost", "1 Dec 2026", "Spin"],
             ["Rush Gala", "23 Nov 2026", "Games"],
             ["123 Rummy", "16 Nov 2026", "Rummy"],
             ["Cash Rummy", "5 Nov 2026", "Rummy"],
@@ -185,10 +185,8 @@ export default function CompleteListOfAllYonoAppsPage() {
       <ContentSection heading="The 9 most recent arrivals">
         <ol className="list-decimal pl-5 space-y-2">
           <li>
-            <strong>Spin Dost</strong> — scheduled for 1 December 2026. No download link, bonus
-            or promo code yet; see our{" "}
-            <Link href="/blog/spin-dost-apk-download">Spin Dost APK download page</Link> for live
-            status.
+            <strong>Spin Dost</strong> — launched 1 December 2026. See our{" "}
+            <Link href="/blog/spin-dost-apk-download">Spin Dost APK download page</Link>.
           </li>
           <li>
             <strong>Rush Gala</strong> — launched 23 November 2026, a multi-game casino-style app.{" "}
@@ -325,12 +323,12 @@ export default function CompleteListOfAllYonoAppsPage() {
           {
             question: "How many Yono-network apps does AllYonoArcade track?",
             answer:
-              "33, as of 28 November 2026 — Rush Gala is the newest live launch, and Spin Dost is the next one scheduled.",
+              "33, as of 19 December 2026. Spin Dost, launched 1 December 2026, is the newest.",
           },
           {
             question: "What's the newest app on this list?",
             answer:
-              "Rush Gala, launched 23 November 2026. Spin Dost is scheduled to launch 1 December 2026 and isn't live yet.",
+              "Spin Dost, launched 1 December 2026. Rush Gala came before it, on 23 November 2026.",
           },
           {
             question: "Are all 33 apps made by the same developer?",

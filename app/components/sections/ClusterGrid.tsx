@@ -56,9 +56,6 @@ export default function ClusterGrid() {
                 <span className="min-w-0 flex-1 truncate font-display text-[14.5px] font-semibold text-[#f3f5ff]">
                   {page.label}
                 </span>
-                <span className="shrink-0 text-[10.5px] font-medium text-[var(--color-ink-400)]">
-                  {page.volume}
-                </span>
                 <ChevronDownIcon
                   size={15}
                   className="shrink-0 text-[var(--color-ink-400)] transition-transform duration-200 group-open:rotate-180"

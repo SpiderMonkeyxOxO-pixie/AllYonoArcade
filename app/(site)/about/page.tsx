@@ -43,7 +43,7 @@ export default function AboutPage() {
       <ContentSection heading="What we don't do">
         <BulletList
           items={[
-            "We don't host, mirror, or link directly to APK files.",
+            "We don't host or mirror APK files. Download buttons on this site are referral links to other websites, and we may earn a commission.",
             "We don't publish contact numbers, promo codes, or account-recovery steps we can't verify.",
             "We don't give legal or financial advice. Online money games have been prohibited across India since 1 May 2026 under the Online Gaming Act, 2025; see our disclaimer for the details.",
           ]}

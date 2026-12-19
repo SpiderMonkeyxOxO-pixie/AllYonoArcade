@@ -40,7 +40,7 @@ export default function DownloadPage() {
 
       <RelatedLinks />
 
-      <Reveal mode="mount" className="mx-auto max-w-[760px] px-4 sm:px-6 py-2 flex justify-center">
+      <Reveal mode="mount" className="mx-auto max-w-[760px] px-4 sm:px-6 py-2 flex flex-col items-center gap-2">
         <a
           href={YONO_ARCADE_REFERRAL_URL}
           target="_blank"
@@ -52,9 +52,14 @@ export default function DownloadPage() {
           }}
         >
           <DownloadIcon size={15} />
-          Go to the Official YonoArcade.com Download
+          Download Yono Arcade (referral link)
           <ExternalLinkIcon size={12} />
         </a>
+        <p className="max-w-[520px] text-center text-[12px] leading-relaxed text-[var(--color-ink-400)]">
+          This button opens a referral page on another website, not YonoArcade.com, and we may earn a
+          commission. Compare the file you get with the package name and version on this page before
+          installing.
+        </p>
       </Reveal>
 
       <ContentSection heading="What happens when you tap Download on YonoArcade.com">
@@ -123,8 +128,9 @@ export default function DownloadPage() {
       <Callout tone="warning" title="Before you download">
         <p>
           Yono Arcade describes itself as a real-cash gaming app. {LAW_SENTENCE} Only users aged 18+
-          are allowed by the operator. AllYonoArcade.com is an information guide: we don&apos;t host
-          or link to APK files, and we can&apos;t vouch for any copy circulating on other sites.
+          are allowed by the operator. AllYonoArcade.com is an information guide. We don&apos;t
+          host APK files; our download buttons are referral links to other sites, and we can&apos;t
+          vouch for any copy circulating elsewhere.
         </p>
       </Callout>
 

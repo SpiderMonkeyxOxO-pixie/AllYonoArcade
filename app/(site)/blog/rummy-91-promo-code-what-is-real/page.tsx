@@ -86,7 +86,7 @@ export default function Rummy91PromoCodePage() {
       <ContentSection heading="Today's Rummy 91 code status">
         <p>
           The Rummy 91 card on our <Link href="/promo-codes">promo codes page</Link> shows the
-          morning, afternoon and evening slots. If a slot says &quot;Not released yet&quot;, we have
+          morning, afternoon and evening slots. If a slot says &quot;No code checked&quot;, we have
           no checked code for that period. The app&apos;s own page is{" "}
           <Link href="/all-games/rummy-91">Rummy 91</Link>.
         </p>
@@ -152,7 +152,7 @@ export default function Rummy91PromoCodePage() {
           {
             question: "What is today's Rummy 91 promo code?",
             answer:
-              "Check the Rummy 91 card on our promo codes page. If it says \"Not released yet\", we have no checked code for that period.",
+              "Check the Rummy 91 card on our promo codes page. If it says \"No code checked\", we have no checked code for that period.",
           },
           {
             question: "Does a promo code guarantee a bonus?",

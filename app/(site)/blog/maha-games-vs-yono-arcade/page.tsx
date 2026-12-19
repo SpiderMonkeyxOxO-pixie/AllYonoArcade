@@ -104,7 +104,7 @@ export default function MahaGamesVsYonoArcadePage() {
           rows={[
             ["Main position", "Arcade-category app, newer listing", "Coin-operated arcade-style app"],
             ["Named reward mechanics", "Welcome Bonus, Invite Reward Chest, Lucky Wheel", "Promo codes tracked by time slot"],
-            ["Reward figures published", "None", "Not currently listed, checked regularly"],
+            ["Reward figures published", "None", "Not currently listed"],
             ["In-app Mall", "Not documented", "Documented as an in-app section"],
             ["Game categories", "Arcade (single category documented)", "Rummy, slots, spin, arcade"],
             ["APK verification", "Not independently completed", "Guide published, naming variants documented"],
@@ -150,9 +150,8 @@ export default function MahaGamesVsYonoArcadePage() {
         </p>
         <p>
           Yono Arcade's rewards are tracked differently — through a{" "}
-          <Link href="/promo-codes">promo-code status page</Link> checked across morning, afternoon
-          and evening periods, which publishes "Not released yet" rather than guessing when nothing
-          is verified. Maha Games doesn't currently have an equivalent tracker on this site.
+          <Link href="/promo-codes">promo-code status page</Link>. It lists a code only after we have checked it, and
+          shows &quot;No code checked&quot; the rest of the time. Maha Games doesn't currently have an equivalent tracker on this site.
         </p>
         <p>
           Neither app's reward terms should be compared on headline numbers alone. What matters is
@@ -170,7 +169,7 @@ export default function MahaGamesVsYonoArcadePage() {
           </div>
           <div>
             <p className="mb-1 font-semibold text-[#f3f5ff]">2. Reward transparency</p>
-            <p>Maha Games names mechanics without figures. Yono Arcade's promo-code status is checked and published on a schedule, even when the answer is "not released."</p>
+            <p>Maha Games names mechanics without figures. Yono Arcade's status page lists a code only after we have checked it.</p>
           </div>
           <div>
             <p className="mb-1 font-semibold text-[#f3f5ff]">3. Game-category breadth</p>

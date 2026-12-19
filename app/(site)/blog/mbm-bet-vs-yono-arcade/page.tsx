@@ -113,8 +113,8 @@ export default function MbmBetVsYonoArcadePage() {
             ["Main position", "Card-game app", "Coin-operated arcade-style app"],
             ["Operator named in app", "Not stated", "Not stated in these terms"],
             ["Current download domain", "mbmbet21.com", "Tracked separately on this site"],
-            ["Promo code status", "Expired, last reviewed 17 Jun 2026 (per network tracking)", "Checked regularly, published even when \"not released\""],
-            ["Welcome bonus", "₹195, per the same 17 Jun 2026 review", "Not currently listed, checked regularly"],
+            ["Promo code status", "Expired, last reviewed 17 Jun 2026 (per network tracking)", "Status page; codes appear only after we check one"],
+            ["Welcome bonus", "₹195, per the same 17 Jun 2026 review", "Not currently listed"],
             ["In-app Mall", "Not documented", "Documented as an in-app section"],
             ["Game categories", "Card games", "Rummy, slots, spin, arcade"],
             ["APK verification", "Not independently completed", "Guide published, naming variants documented"],
@@ -158,8 +158,8 @@ export default function MbmBetVsYonoArcadePage() {
         </p>
         <p>
           Yono Arcade runs reward tracking differently — a{" "}
-          <Link href="/promo-codes">promo-code status page</Link> gets rechecked three times daily
-          and will say &quot;Not released yet&quot; outright rather than leave the answer stale.
+          <Link href="/promo-codes">promo-code status page</Link>. It lists a code only after we have checked it, and
+          shows &quot;No code checked&quot; the rest of the time.
         </p>
         <p>
           If MBM Bet&apos;s terms ever get rechecked, what would matter is current eligibility,
@@ -177,7 +177,7 @@ export default function MbmBetVsYonoArcadePage() {
           </div>
           <div>
             <p className="mb-1 font-semibold text-[#f3f5ff]">2. Reward status</p>
-            <p>MBM Bet&apos;s only recorded code is expired, tied to that same 17 June review. Yono Arcade&apos;s promo status gets rechecked on a schedule, so &quot;not released&quot; still counts as current information.</p>
+            <p>MBM Bet&apos;s only recorded code is expired, tied to that same 17 June review. Yono Arcade&apos;s status page lists a code only after we have checked it.</p>
           </div>
           <div>
             <p className="mb-1 font-semibold text-[#f3f5ff]">3. Game-category breadth</p>

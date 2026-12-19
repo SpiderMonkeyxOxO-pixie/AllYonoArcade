@@ -81,7 +81,7 @@ export const CLUSTER_PAGES: ClusterPage[] = [
     slug: "/promo-codes",
     label: "Promo Codes",
     navLabel: "Promo Codes",
-    description: "A living list of promo codes — checked and updated weekly.",
+    description: "Promo code status: codes appear only after we have checked them.",
     icon: "gift",
     keyword: "yono arcade promo code",
     volume: "70/mo",
@@ -182,7 +182,7 @@ export const BLOG_PILLARS: BlogPillar[] = [
     slug: "/blog/whats-new-in-yono-arcade-2026",
     title: "What's New in Yono Arcade (2026)",
     description:
-      "The latest Yono Arcade updates we've tracked in 2026 — new features, version changes, and search trends — refreshed regularly, not a one-time post.",
+      "The latest Yono Arcade updates we've tracked in 2026 — new features, version changes, and search trends in one place.",
     icon: "gamepad",
     image: "/images/guides/whats-new-2026-featured.webp",
     keyword: "yono arcade 2026",

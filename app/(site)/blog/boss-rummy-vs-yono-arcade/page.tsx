@@ -115,7 +115,7 @@ export default function BossRummyVsYonoArcadePage() {
             ["Main position", "Rummy and card-game app", "Coin-operated arcade-style app"],
             ["Operator named in app", "Not stated", "Not stated in these terms"],
             ["Current download domain", "bossrummyv.com", "Tracked separately on this site"],
-            ["Welcome bonus", "Not confirmed yet", "Not currently listed, checked regularly"],
+            ["Welcome bonus", "Not confirmed yet", "Not currently listed"],
             ["In-app Mall", "Not documented", "Documented as an in-app section"],
             ["Game categories", "Rummy, card games", "Rummy, slots, spin, arcade"],
             ["APK verification", "Not independently completed", "Guide published, naming variants documented"],
@@ -158,9 +158,9 @@ export default function BossRummyVsYonoArcadePage() {
         </p>
         <p>
           Yono Arcade handles this differently: its{" "}
-          <Link href="/promo-codes">promo-code status page</Link> gets checked morning, afternoon and
-          evening and will say &quot;Not released yet&quot; outright rather than leaving the question
-          open.
+          <Link href="/promo-codes">promo-code status page</Link>{" "}
+          lists a code only after we have checked it, and
+          shows &quot;No code checked&quot; the rest of the time.
         </p>
         <p>
           If a real figure for Boss Rummy ever surfaces, the details that would actually matter are
@@ -177,8 +177,8 @@ export default function BossRummyVsYonoArcadePage() {
             <p>This site runs a Mall guide, an APK guide and a live promo-code tracker for Yono Arcade. Boss Rummy, by contrast, is just a status entry elsewhere in the network — no operator, no deposit figure, no bonus figure, nothing resembling a Mall guide.</p>
           </div>
           <div>
-            <p className="mb-1 font-semibold text-[#f3f5ff]">2. Whether rewards get checked on a schedule</p>
-            <p>Nobody&apos;s confirmed a welcome bonus for Boss Rummy at all. Yono Arcade&apos;s side gets rechecked on a schedule, so even a &quot;nothing released&quot; answer is a current one rather than a guess.</p>
+            <p className="mb-1 font-semibold text-[#f3f5ff]">2. How rewards are reported</p>
+            <p>Nobody&apos;s confirmed a welcome bonus for Boss Rummy at all. Yono Arcade&apos;s status page lists a code only after we have checked it.</p>
           </div>
           <div>
             <p className="mb-1 font-semibold text-[#f3f5ff]">3. How many game types each one covers</p>

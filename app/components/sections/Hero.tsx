@@ -12,7 +12,7 @@ const CHIPS = [
 const STATS = [
   { value: "3", label: "APK Variants Explained" },
   { value: "10", label: "In-Depth Guides" },
-  { value: "Weekly", label: "Promo Code Checks" },
+  { value: "18+", label: "Adults Only" },
   { value: "100%", label: "Independent" },
 ];
 
@@ -56,8 +56,8 @@ export default function Hero() {
             <p className="hero-rise hero-rise-2 mt-5 max-w-2xl text-[15px] sm:text-[17px] leading-relaxed text-[var(--color-ink-200)]">
               Yono Arcade is a mobile coin-op games app popular in India, covering slots, rummy, and
               arcade-style titles. AllYonoArcade.com is an independent guide covering how to download
-              it, every game inside it, login help, current promo codes, and an honest look at
-              whether it's safe to install — checked and updated regularly.
+              it, every game inside it, login help, promo code status, and an honest look at
+              whether it's safe to install.
             </p>
 
             <div className="hero-rise hero-rise-3 mt-8 flex flex-col sm:flex-row sm:flex-wrap gap-3 max-w-md sm:max-w-none">

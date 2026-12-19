@@ -134,7 +134,7 @@ export default function WinRummyVsYonoArcadePage() {
             [
               "Promo-code information",
               "Not currently verified",
-              "Tracked separately and checked regularly",
+              "Tracked separately on our status page",
             ],
             ["Confirmed connection between platforms", "None", "None"],
             ["Overall verification level", "Partial", "Partial"],
@@ -379,9 +379,8 @@ export default function WinRummyVsYonoArcadePage() {
 
       <ContentSection heading="Promo codes and rewards">
         <p>
-          Yono Arcade has a separate <Link href="/promo-codes">promo-code status page</Link> that
-          checks morning, afternoon and evening periods. The page publishes "Not released yet" when
-          a code cannot be verified instead of filling the field with a guessed value.
+          Yono Arcade has a separate <Link href="/promo-codes">promo-code status page</Link>. It lists a code only after we have checked it, and
+          shows &quot;No code checked&quot; the rest of the time.
         </p>
         <p>
           Win Rummy is already included in that tracker, but no verified Win Rummy code was

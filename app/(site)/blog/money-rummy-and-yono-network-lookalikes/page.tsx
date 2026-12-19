@@ -130,7 +130,7 @@ export default function MoneyRummyLookalikesPage() {
           A real comparison — like our{" "}
           <Link href="/blog/win-rummy-vs-yono-arcade">Win Rummy vs. Yono Arcade breakdown</Link> —
           requires testing both apps&apos; download links, feature sets, and promo mechanics side
-          by side. Money Rummy has only just launched, so that testing hasn&apos;t happened yet.
+          by side. We haven&apos;t done that testing for Money Rummy.
           This space is where a genuine comparison will go once it has.
         </p>
       </ContentSection>
@@ -147,7 +147,7 @@ export default function MoneyRummyLookalikesPage() {
 
       <ContentSection heading="Bottom line">
         <p>
-          Money Rummy is the newest addition to a growing family of similarly-branded apps, and
+          Money Rummy is one of a growing family of similarly-branded apps, and
           like every one before it, its actual relationship to Yono Arcade — if any — hasn&apos;t
           been established. Treat the &quot;57th platform&quot; claim as reported, not confirmed,
           and run it through the same identity checks as anything else in this space.

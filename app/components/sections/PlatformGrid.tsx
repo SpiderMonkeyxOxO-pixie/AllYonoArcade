@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { m, AnimatePresence } from "framer-motion";
-import { PLATFORMS, CATEGORY_COLORS, TOP_FEATURED_SLUG, type PlatformCategory } from "../../lib/platforms";
+import { PLATFORMS, CATEGORY_COLORS, REFERRAL_REL, TOP_FEATURED_SLUG, type PlatformCategory } from "../../lib/platforms";
 import { SearchIcon, XIcon, DownloadIcon, GamepadIcon, ExternalLinkIcon } from "../icons/Icons";
 import Reveal from "./Reveal";
 
@@ -112,6 +112,11 @@ export default function PlatformGrid() {
         })}
       </div>
 
+      <p className="mb-4 text-center text-[12px] leading-relaxed text-[var(--color-ink-400)]">
+        Download buttons are referral links that open other websites, and we may earn a commission. We
+        have not tested these apps. 18+ only.
+      </p>
+
       <AnimatePresence mode="wait">
         <m.div
           key={activeFilter + query}
@@ -184,7 +189,7 @@ export default function PlatformGrid() {
                     ) : (
                       <a
                         href={downloadHref}
-                        {...(isExternal ? { target: "_blank", rel: "nofollow noopener noreferrer" } : {})}
+                        {...(isExternal ? { target: "_blank", rel: REFERRAL_REL } : {})}
                         className="mt-1 inline-flex w-full items-center justify-center gap-1.5 rounded-md py-1.5 text-[11px] font-semibold transition-colors hover:bg-[rgba(53,242,255,0.16)]"
                         style={{ background: "rgba(53,242,255,0.08)", color: "var(--color-cyan-400)" }}
                       >

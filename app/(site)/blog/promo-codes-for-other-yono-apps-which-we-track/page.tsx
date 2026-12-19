@@ -116,7 +116,7 @@ export default function PromoCodesOtherAppsPage() {
         <p>
           Each card has three tabs: Morning (AM), Afternoon (PM) and Evening (Eve). Apps in this
           category often release codes up to three times a day. A slot with no checked code shows
-          &quot;Not released yet&quot;, rather than a guessed value.
+          &quot;No code checked&quot;, rather than a guessed value.
         </p>
       </ContentSection>
 

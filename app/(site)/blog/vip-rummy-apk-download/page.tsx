@@ -19,7 +19,7 @@ const REFERRAL_LINK = "https://viprummy6.com/?code=XSDWNSC153Q&t=1792476153";
 const EXTERNAL = { target: "_blank", rel: "nofollow noopener noreferrer" } as const;
 
 const ANSWER =
-  "VIP Rummy launched today, 20 October 2026 at 8:00 AM IST, one of the newer names on the all Yono games list. Our sponsored download link is below. Beyond that, the APK itself hasn't been independently inspected yet — package name, permissions, and signing certificate are still unverified, and no welcome bonus or promo code has been confirmed.";
+  "VIP Rummy launched on 20 October 2026 at 8:00 AM IST, one of the newer names on the all Yono games list. Our sponsored download link is below. Beyond that, the APK itself hasn't been independently inspected yet — package name, permissions, and signing certificate are still unverified, and no welcome bonus or promo code has been confirmed.";
 
 export const metadata: Metadata = {
   title: { absolute: META_TITLE },

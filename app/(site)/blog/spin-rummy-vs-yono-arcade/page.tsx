@@ -68,7 +68,7 @@ export default function SpinRummyVsYonoArcadePage() {
       <PageHeader
         eyebrow="App Comparisons"
         title="Spin Rummy vs Yono Arcade: What's the Difference?"
-        answer="Spin Rummy is a rummy-format app that launched 30 October 2026 and has now been live for a month — it still hasn't confirmed a welcome bonus, promo code, or independent APK check in that time. Yono Arcade, the subject of this site, has a documented Mall section, APK guide, and a promo-code tracker rechecked three times a day. Being listed in the same directory is the only thing connecting them."
+        answer="Spin Rummy is a rummy-format app that launched 30 October 2026 and has now been live for a month — it still hasn't confirmed a welcome bonus, promo code, or independent APK check in that time. Yono Arcade, the subject of this site, has a documented Mall section, APK guide, and a promo-code status page. Being listed in the same directory is the only thing connecting them."
       />
 
       <div className="mx-auto max-w-[760px] px-4 sm:px-6 -mt-2 mb-2 text-[12.5px] text-[var(--color-ink-400)]">
@@ -110,8 +110,8 @@ export default function SpinRummyVsYonoArcadePage() {
             ["Main category", "Rummy, despite the spin-wheel icon", "Rummy, slots, spin, arcade"],
             ["Operator named in app", "Not stated", "Not stated in these terms"],
             ["Current download domain", "spinrummy.cx", "Tracked separately on this site"],
-            ["Welcome bonus, one month post-launch", "Still not confirmed", "Not currently listed, checked regularly"],
-            ["Promo code", "None confirmed since 30 Oct launch", "Status page rechecked 3x daily"],
+            ["Welcome bonus, one month post-launch", "Still not confirmed", "Not currently listed"],
+            ["Promo code", "None confirmed since 30 Oct launch", "Status page; codes appear only after we check one"],
             ["In-app Mall", "Not documented", "Documented as an in-app section"],
             ["APK verification", "Package name, permissions, signing certificate not yet independently checked", "Guide published, naming variants documented"],
             ["Branding", "Green-diamond style shared with several other network apps", "Own branding, documented separately"],
@@ -159,8 +159,9 @@ export default function SpinRummyVsYonoArcadePage() {
         </p>
         <p>
           Yono Arcade runs this differently: its{" "}
-          <Link href="/promo-codes">promo-code status page</Link> gets rechecked three times a day
-          and will say &quot;not released yet&quot; outright rather than leaving the question open.
+          <Link href="/promo-codes">promo-code status page</Link>{" "}
+          lists a code only after we have checked it, and
+          shows &quot;No code checked&quot; the rest of the time.
         </p>
         <p>
           If Spin Rummy does publish a bonus or code, the details worth checking before trusting

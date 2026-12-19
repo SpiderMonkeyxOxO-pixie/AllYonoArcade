@@ -7,7 +7,7 @@ import BulletList from "../../../components/sections/BulletList";
 import Callout from "../../../components/sections/Callout";
 import FAQSection from "../../../components/sections/FAQSection";
 import { DownloadIcon, ExternalLinkIcon } from "../../../components/icons/Icons";
-import { PLATFORMS, PLAY_CHECKED, getPlatform, targetKeyword, isIndexablePlatform } from "../../../lib/platforms";
+import { PLATFORMS, PLAY_CHECKED, REFERRAL_REL, getPlatform, targetKeyword, isIndexablePlatform } from "../../../lib/platforms";
 import ComparisonTable from "../../../components/sections/ComparisonTable";
 import { getPromoCodes, findPromoEntry } from "../../../lib/promo-codes";
 import { LAW_SENTENCE } from "../../../lib/legal";
@@ -100,7 +100,7 @@ export default async function PlatformPage({
           <a
             href={platform.downloadUrl}
             target="_blank"
-            rel="nofollow noopener noreferrer"
+            rel={REFERRAL_REL}
             className="btn-brand inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-[14px] font-semibold"
             style={{
               background: "linear-gradient(135deg, var(--color-cyan-400), var(--color-magenta-400))",
@@ -137,12 +137,12 @@ export default async function PlatformPage({
           <ContentSection heading={`${platform.name} promo code today`}>
             <p>
               Codes for apps like {platform.name} are usually released up to three times a day. This is
-              today&apos;s status for each release period; a period shows &quot;Not released yet&quot; until
+              today&apos;s status for each release period; a period shows &quot;No code checked&quot; until
               we have checked a code for it.
             </p>
             <ComparisonTable
               headers={["Release period", "Code", "Status"]}
-              rows={periods.map(([label, code]) => [label, code ?? "—", code ? "Checked" : "Not released yet"])}
+              rows={periods.map(([label, code]) => [label, code ?? "—", code ? "Checked" : "No code checked"])}
             />
             <p>
               Enter a code only inside the {platform.name} app&apos;s own redeem field. A code never

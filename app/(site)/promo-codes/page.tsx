@@ -6,16 +6,15 @@ import BulletList from "../../components/sections/BulletList";
 import Callout from "../../components/sections/Callout";
 import FAQSection from "../../components/sections/FAQSection";
 import RelatedLinks from "../../components/sections/RelatedLinks";
-import PromoCountdown from "../../components/sections/PromoCountdown";
 import GuideImage from "../../components/sections/GuideImage";
 import { getPromoCodes } from "../../lib/promo-codes";
 import ComparisonTable from "../../components/sections/ComparisonTable";
 import { LAW_SENTENCE } from "../../lib/legal";
 import ScheduledLink from "../../components/sections/ScheduledLink";
 
-const TITLE = "Yono Arcade Promo Code Today: Morning, Afternoon & Evening";
+const TITLE = "Yono Arcade Promo Code Status: What We Have Checked";
 const DESCRIPTION =
-  "Yono Arcade promo code status for today, by release period. We only list codes we have checked ourselves, and mark each as verified, expired or unsupported.";
+  "Yono Arcade promo code status. A code appears here only after we have checked it ourselves. When we have none, the page says so.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -46,12 +45,8 @@ export default function PromoCodesPage() {
       <PageHeader
         eyebrow="Promo Codes"
         title="Yono Arcade Promo Code Status"
-        answer={`Codes for apps like this typically release up to three times a day: morning, afternoon and evening. We track all three periods and only publish a code once we have checked it ourselves${activeCount > 0 ? ` (${activeCount} app${activeCount === 1 ? "" : "s"} with a checked code right now)` : ""}. A period with no checked code shows “Not released yet” instead of a guessed value.`}
+        answer={`This page lists a promo code only after we have checked it ourselves${activeCount > 0 ? ` (${activeCount} app${activeCount === 1 ? "" : "s"} with a checked code right now)` : ""}. A period with no checked code shows “No code checked” instead of a guessed value.`}
       />
-
-      <div className="mb-4">
-        <PromoCountdown />
-      </div>
 
       <PromoCodeGrid />
 
@@ -62,8 +57,7 @@ export default function PromoCodesPage() {
           {activeCount > 0
             ? `${activeCount} app${activeCount === 1 ? " has" : "s have"} a verified code live right now — check the relevant card above for the exact period it applies to.`
             : "No active, verified promo codes at this time."}{" "}
-          This page is checked regularly; if that hasn't happened recently, treat any code you find
-          elsewhere with skepticism.
+          Check the date above before relying on anything here.
         </p>
       </Callout>
 
@@ -127,14 +121,14 @@ export default function PromoCodesPage() {
         heading="Promo code questions"
         items={[
           {
-            question: "Why do some cards say “Not released yet”?",
+            question: "Why do some cards say “No code checked”?",
             answer:
               "Because we haven't checked an active code for that app and period yet. We'd rather show that honestly than publish expired or copied codes, which is common on pages targeting this search term.",
           },
           {
             question: "What do the Morning / Afternoon / Evening tabs mean?",
             answer:
-              "Apps in this category often rotate codes up to three times a day. We track all three release windows separately so a code we publish is tagged to the period it's actually valid for, instead of one stale value shown all day.",
+              "Some operators give different codes for different parts of the day. When we publish a code, the tab shows which part of the day it was given for.",
           },
           {
             question: "Where do official Yono Arcade promo codes come from?",
@@ -149,7 +143,7 @@ export default function PromoCodesPage() {
           {
             question: "What is the Yono Arcade promo code today?",
             answer:
-              "Check the Yono Arcade card at the top of this page. It shows today's morning, afternoon and evening status; a period shows \"Not released yet\" until we have checked a code for it.",
+              "Check the Yono Arcade card at the top of this page. It shows today's morning, afternoon and evening status; a period shows \"No code checked\" until we have checked a code for it.",
           },
           {
             question: "Is there one promo code for all Yono games?",

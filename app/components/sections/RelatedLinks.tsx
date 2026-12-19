@@ -13,7 +13,7 @@ const LINKS = [
     href: "/promo-codes",
     icon: GiftIcon,
     title: "Promo Codes",
-    description: "Morning, afternoon & evening code status, checked regularly.",
+    description: "Which codes we have checked, and the date of the last update.",
   },
 ] as const;
 

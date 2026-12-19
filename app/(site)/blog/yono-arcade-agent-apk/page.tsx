@@ -148,8 +148,9 @@ export default function YonoArcadeAgentApkPage() {
               size is a signal something was added or stripped.
             </>,
             <>
-              When in doubt, use the site&apos;s own official link rather than a third-party agent
-              file:{" "}
+              When in doubt, go to YonoArcade.com directly rather than using a third-party agent
+              file. Our own download link below is a referral link to another site, and we may earn
+              a commission:{" "}
               <a href={REFERRAL_LINK} {...EXTERNAL}>
                 {REFERRAL_LINK}
               </a>

@@ -141,8 +141,7 @@ export default function CashRummyVsYonoArcadePage() {
         <p>
           Cash Rummy&apos;s welcome bonus is described as a &#8377;50&ndash;500 range rather than
           one fixed figure, with promo codes released up to three times a day. Yono Arcade&apos;s
-          promo-code tracker checks morning, afternoon, and evening windows separately and
-          publishes &ldquo;Not released yet&rdquo; rather than guessing when nothing&apos;s
+          promo-code page shows &ldquo;No code checked&rdquo; rather than guessing when nothing&apos;s
           confirmed. Both approaches avoid pretending a code exists when one hasn&apos;t actually
           been verified, which is a reasonable baseline &mdash; but it does mean neither platform
           should be judged by a bonus number alone until the eligibility, minimum deposit, and

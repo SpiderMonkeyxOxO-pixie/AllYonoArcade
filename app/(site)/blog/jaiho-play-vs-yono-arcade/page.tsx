@@ -107,7 +107,7 @@ export default function JaihoPlayVsYonoArcadePage() {
             ["Main position", "Rummy & Teen Patti app, launched 15 Oct 2026", "Coin-operated arcade-style app"],
             ["Operator named in app", "Yonotech Pvt. Ltd. (not independently verified)", "Not stated in these terms"],
             ["Minimum deposit / withdrawal", "About ₹50–₹100 / ₹100", "Not currently listed"],
-            ["Welcome bonus", "A range of ₹50–₹500 shown (conditions not recorded)", "Not currently listed, checked regularly"],
+            ["Welcome bonus", "A range of ₹50–₹500 shown (conditions not recorded)", "Not currently listed"],
             ["Payment methods shown", "UPI, Paytm and BHIM", "Not currently listed"],
             ["In-app Mall", "Not documented", "Documented as an in-app section"],
             ["Game categories", "Rummy and Teen Patti", "Rummy, slots, spin, arcade"],
@@ -155,9 +155,8 @@ export default function JaihoPlayVsYonoArcadePage() {
         </p>
         <p>
           Yono Arcade&apos;s rewards are tracked differently — through a{" "}
-          <Link href="/promo-codes">promo-code status page</Link> checked across morning, afternoon
-          and evening periods, which publishes &quot;Not released yet&quot; rather than guessing when
-          nothing is verified.
+          <Link href="/promo-codes">promo-code status page</Link>. It lists a code only after we have checked it, and
+          shows &quot;No code checked&quot; the rest of the time.
         </p>
         <p>
           Neither app&apos;s reward terms should be compared on headline numbers alone. What matters is
@@ -175,7 +174,7 @@ export default function JaihoPlayVsYonoArcadePage() {
           </div>
           <div>
             <p className="mb-1 font-semibold text-[#f3f5ff]">2. Reward transparency</p>
-            <p>Jaiho Play names a bonus range without recorded conditions. Yono Arcade&apos;s promo-code status is checked and published on a schedule, even when the answer is &quot;not released.&quot;</p>
+            <p>Jaiho Play names a bonus range without recorded conditions. Yono Arcade&apos;s status page lists a code only after we have checked it.</p>
           </div>
           <div>
             <p className="mb-1 font-semibold text-[#f3f5ff]">3. Game-category breadth</p>

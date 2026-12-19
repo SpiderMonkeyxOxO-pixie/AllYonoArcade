@@ -13,7 +13,7 @@ import ScheduledLink from "../../components/sections/ScheduledLink";
 // Re-render hourly so the link to a scheduled post appears once it is live.
 export const revalidate = 3600;
 
-const TITLE = "Yono Arcade Help Center (YonoArcadeHelp): Login, Download & Support (2026)";
+const TITLE = "Yono Arcade Customer Care: YonoArcadeHelp Contacts (Unofficial Guide)";
 const DESCRIPTION =
   "Looking for \"yonoarcadehelp\"? It's the official live-chat domain YonoArcade.com links to. Verify it here, plus login/OTP fixes, the official download, and how to spot fake support contacts.";
 
@@ -29,9 +29,9 @@ export default function CustomerCarePage() {
   return (
     <>
       <PageHeader
-        eyebrow="Help Center"
-        title="Yono Arcade Help Center"
-        answer={`YonoArcade.com lists two support routes: the email support@yonoarcade.com and a 24/7 live chat hosted on yonoarcadehelp.com. It publishes no customer care phone number, so any "Yono Arcade helpline number" you find elsewhere did not come from the operator. Checked ${OPERATOR_CHECKED}.`}
+        eyebrow="Unofficial guide"
+        title="Yono Arcade Customer Care Contacts"
+        answer={`We are not Yono Arcade support and cannot open your account. YonoArcade.com lists two support routes: the email support@yonoarcade.com and a 24/7 live chat hosted on yonoarcadehelp.com. It publishes no customer care phone number, so any "Yono Arcade helpline number" you find elsewhere did not come from the operator. Checked ${OPERATOR_CHECKED}.`}
       />
 
       <RelatedLinks />

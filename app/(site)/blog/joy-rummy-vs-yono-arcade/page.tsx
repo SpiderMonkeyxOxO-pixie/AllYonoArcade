@@ -111,7 +111,7 @@ export default function JoyRummyVsYonoArcadePage() {
             ["Main position", "Rummy and card-game app", "Coin-operated arcade-style app"],
             ["Operator named in app", "Not stated", "Not stated in these terms"],
             ["Current download domain", "joyrummyapp.com", "Tracked separately on this site"],
-            ["Welcome bonus", "Not confirmed yet", "Not currently listed, checked regularly"],
+            ["Welcome bonus", "Not confirmed yet", "Not currently listed"],
             ["In-app Mall", "Not documented", "Documented as an in-app section"],
             ["Game categories", "Rummy, card games", "Rummy, slots, spin, arcade"],
             ["APK verification", "Not independently completed", "Guide published, naming variants documented"],
@@ -154,8 +154,9 @@ export default function JoyRummyVsYonoArcadePage() {
         </p>
         <p>
           Yono Arcade works differently: its{" "}
-          <Link href="/promo-codes">promo-code status page</Link> gets checked three times a day and
-          will say &quot;Not released yet&quot; outright instead of staying silent.
+          <Link href="/promo-codes">promo-code status page</Link>{" "}
+          lists a code only after we have checked it, and
+          shows &quot;No code checked&quot; the rest of the time.
         </p>
         <p>
           If Joy Rummy does eventually confirm something, what would actually matter is eligibility,
@@ -172,7 +173,7 @@ export default function JoyRummyVsYonoArcadePage() {
           </div>
           <div>
             <p className="mb-1 font-semibold text-[#f3f5ff]">2. Reward transparency</p>
-            <p>No bonus figure has ever been published for Joy Rummy. Yono Arcade&apos;s promo status is rechecked on a schedule, so even &quot;not released&quot; is a verified, current answer.</p>
+            <p>No bonus figure has ever been published for Joy Rummy. Yono Arcade&apos;s status page lists a code only after we have checked it.</p>
           </div>
           <div>
             <p className="mb-1 font-semibold text-[#f3f5ff]">3. Range of games on offer</p>

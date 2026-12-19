@@ -134,7 +134,7 @@ export default function WhatIsGoldRummyPage() {
           A real comparison — like AllYonoArcade&apos;s existing{" "}
           <Link href="/blog/win-rummy-vs-yono-arcade">Win Rummy vs. Yono Arcade breakdown</Link> —
           requires testing both apps&apos; download links, feature sets, and promo mechanics side
-          by side. Gold Rummy has only just launched, so that testing hasn&apos;t happened yet.
+          by side. We haven&apos;t done that testing for Gold Rummy.
           This space is where a genuine comparison — covering download reliability, table
           variety, and promo-code behavior against apps like Win Rummy and DhanGame — will go
           once it&apos;s been done.

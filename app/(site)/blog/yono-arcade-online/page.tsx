@@ -153,7 +153,8 @@ export default function YonoArcadeOnlinePage() {
           The only path we can verify leads back to the Android APK itself. See our{" "}
           <Link href="/download">download guide</Link> for how to get and verify the real file, and
           our <Link href="/login">login guide</Link> for getting into an account once installed. If
-          you&apos;d rather start from the site&apos;s own tracked link, it&apos;s available here:{" "}
+          you&apos;d rather use our referral link, which opens another site and may earn us a
+          commission, it&apos;s here:{" "}
           <a href={REFERRAL_LINK} {...EXTERNAL}>
             {REFERRAL_LINK}
           </a>

@@ -4,7 +4,7 @@ const POINTS = [
   "Yono Arcade is a coin-op style games app (slots, rummy, arcade titles) aimed at the Indian market.",
   "There are several similarly named apps (Jaiho Arcade, Arcade 91, Spin Arcade) — see our comparison before you download.",
   "\"Pure APK\" builds are typically distributed outside the Play Store — read the safety review before installing one.",
-  "Promo codes change frequently; our promo codes page is checked weekly, not a one-time list.",
+  "Promo codes change frequently; our promo codes page shows the date it was last updated.",
   "This site is independent and unofficial — we don't process payments, logins, or withdrawals.",
 ];
 

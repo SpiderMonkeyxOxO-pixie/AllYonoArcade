@@ -150,7 +150,7 @@ export default function PromoCard({
                 : "truncate font-mono text-[11px] font-semibold text-[var(--color-ink-400)]"
             }
           >
-            {activeCode ?? "Not released yet"}
+            {activeCode ?? "No code checked"}
           </p>
         </div>
         {activeCode && (

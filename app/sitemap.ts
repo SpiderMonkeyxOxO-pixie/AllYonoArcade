@@ -52,7 +52,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.4,
   }));
 
-  const blogPillars: MetadataRoute.Sitemap = [...livePillars().map((p) => p.slug), ...UNLISTED_POSTS].map((slug) => ({
+  const blogPillars: MetadataRoute.Sitemap = [...new Set([...livePillars().map((p) => p.slug), ...UNLISTED_POSTS])].map((slug) => ({
     url: `${BASE}${slug}`,
     // Noindexed Diwa per-app posts: fresh lastModified to speed recrawl (temporary).
     ...(NOINDEX_DIWA_POST.test(slug) ? { lastModified: NOINDEX_RECRAWL_LASTMOD } : {}),

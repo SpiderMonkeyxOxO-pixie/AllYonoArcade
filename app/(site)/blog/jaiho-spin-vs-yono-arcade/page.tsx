@@ -117,7 +117,7 @@ export default function JaihoSpinVsYonoArcadePage() {
             ["Operator named in app", "Not stated", "Not stated in these terms"],
             ["Current download domain", "jaihospinss.com", "Tracked separately on this site"],
             ["Login method", "Phone number + SMS OTP, inside the app", "Handled inside the app"],
-            ["Welcome bonus", "Not confirmed yet", "Not currently listed, checked regularly"],
+            ["Welcome bonus", "Not confirmed yet", "Not currently listed"],
             ["In-app Mall", "Not documented", "Documented as an in-app section"],
             ["Game categories", "Spin", "Rummy, slots, spin, arcade"],
             ["APK verification", "Not independently completed", "Guide published, naming variants documented"],
@@ -165,9 +165,8 @@ export default function JaihoSpinVsYonoArcadePage() {
         </p>
         <p>
           Yono Arcade takes a different approach — a{" "}
-          <Link href="/promo-codes">promo-code status page</Link> gets rechecked morning, afternoon
-          and evening, and states &quot;Not released yet&quot; outright instead of leaving the
-          question hanging.
+          <Link href="/promo-codes">promo-code status page</Link>. It lists a code only after we have checked it, and
+          shows &quot;No code checked&quot; the rest of the time.
         </p>
         <p>
           If Jaiho Spin does eventually publish terms, the things worth scrutinizing are eligibility,
@@ -184,7 +183,7 @@ export default function JaihoSpinVsYonoArcadePage() {
           </div>
           <div>
             <p className="mb-1 font-semibold text-[#f3f5ff]">2. Reward transparency</p>
-            <p>No welcome-bonus figure has ever surfaced for Jaiho Spin. Yono Arcade&apos;s promo-code status gets checked on a schedule, so &quot;not released&quot; still counts as a verified answer.</p>
+            <p>No welcome-bonus figure has ever surfaced for Jaiho Spin. Yono Arcade&apos;s status page lists a code only after we have checked it.</p>
           </div>
           <div>
             <p className="mb-1 font-semibold text-[#f3f5ff]">3. Game-category breadth</p>

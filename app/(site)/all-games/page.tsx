@@ -172,8 +172,7 @@ export default function AllGamesPage() {
 
       <ContentSection heading="Looking for VIP Rummy, Cash Rummy, Rummy 91 or Club INR specifically?">
         <p>
-          A few names from the grid below get searched for on their own often enough to point to
-          directly. See the{" "}
+          These four apps have their own guides on this site. See the{" "}
           <Link href="/blog/vip-rummy-apk-download">VIP Rummy APK download and promo code guide</Link>{" "}
           or its{" "}
           <Link href="/all-games/vip-rummy">dedicated VIP Rummy page</Link>, the{" "}
@@ -189,7 +188,7 @@ export default function AllGamesPage() {
         </p>
       </ContentSection>
 
-      <ContentSection heading="More comparisons: other names searched alongside Yono Arcade">
+      <ContentSection heading="How other apps compare with Yono Arcade">
         <p>
           These names don&apos;t have a dedicated page on this site yet, but each gets compared to
           Yono Arcade directly in its own guide:

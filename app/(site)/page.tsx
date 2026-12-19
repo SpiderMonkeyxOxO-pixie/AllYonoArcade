@@ -41,7 +41,7 @@ const FAQ_ITEMS = [
   {
     question: "How often are the promo codes updated?",
     answer:
-      "Weekly at minimum. Promo code pages go stale fast, so treat any list — including ours — as time-sensitive and verify inside the app before relying on it.",
+      "There is no fixed schedule. A code is added only after we have checked it, and the promo codes page shows the date it was last updated. Verify any code inside the app before relying on it.",
   },
 ];
 

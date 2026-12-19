@@ -113,8 +113,8 @@ export default function Yn777VsYonoArcadePage() {
             ["Main position", "Slots-category app", "Coin-operated arcade-style app"],
             ["Operator named in app", "Not stated", "Not stated in these terms"],
             ["Current download domain", "y754.com", "Tracked separately on this site"],
-            ["Promo code status", "Reported, not independently confirmed", "Checked regularly, published even when \"not released\""],
-            ["Welcome bonus", "Not currently confirmed", "Not currently listed, checked regularly"],
+            ["Promo code status", "Reported, not independently confirmed", "Status page; codes appear only after we check one"],
+            ["Welcome bonus", "Not currently confirmed", "Not currently listed"],
             ["In-app Mall", "Not documented", "Documented as an in-app section"],
             ["Game categories", "Slots", "Rummy, slots, spin, arcade"],
             ["APK verification", "Not independently completed", "Guide published, naming variants documented"],
@@ -157,8 +157,8 @@ export default function Yn777VsYonoArcadePage() {
         </p>
         <p>
           Yono Arcade handles this differently, through a{" "}
-          <Link href="/promo-codes">promo-code status page</Link> checked morning, afternoon and
-          evening that will openly say &quot;Not released yet&quot; rather than leave things vague.
+          <Link href="/promo-codes">promo-code status page</Link>. It lists a code only after we have checked it, and
+          shows &quot;No code checked&quot; the rest of the time.
         </p>
         <p>
           Once something confirmed does exist for Yn 777, the details worth checking are eligibility,
@@ -175,7 +175,7 @@ export default function Yn777VsYonoArcadePage() {
           </div>
           <div>
             <p className="mb-1 font-semibold text-[#f3f5ff]">2. Reported vs. confirmed</p>
-            <p>Yn 777&apos;s only reward lead is a reported, unverified code. Yono Arcade&apos;s promo status gets rechecked on a schedule, so &quot;not released&quot; is still a confirmed answer rather than a guess.</p>
+            <p>Yn 777&apos;s only reward lead is a reported, unverified code. Yono Arcade&apos;s status page lists a code only after we have checked it.</p>
           </div>
           <div>
             <p className="mb-1 font-semibold text-[#f3f5ff]">3. Game-category breadth</p>

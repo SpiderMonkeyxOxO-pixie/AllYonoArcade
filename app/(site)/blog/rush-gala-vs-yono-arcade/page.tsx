@@ -146,8 +146,8 @@ export default function RushGalaVsYonoArcadePage() {
           Rush Gala states a welcome bonus of &#8377;50 to &#8377;500, assigned at random when an
           account is created rather than a fixed figure, with a minimum deposit around &#8377;50
           and a &#8377;100 minimum before a withdrawal can be made. No fixed Rush Gala promo code
-          has surfaced yet. Yono Arcade&apos;s own promo-code tracker checks three separate windows
-          a day and publishes &ldquo;Not released yet&rdquo; rather than guessing when
+          has surfaced yet. Yono Arcade&apos;s own promo-code page shows
+          &ldquo;No code checked&rdquo; rather than guessing when
           nothing&apos;s confirmed. Neither platform should be judged on a headline bonus number
           alone until the eligibility and withdrawal conditions behind it are checked.
         </p>

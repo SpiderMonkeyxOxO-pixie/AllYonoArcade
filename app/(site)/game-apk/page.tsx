@@ -40,7 +40,7 @@ export default function GameApkPage() {
 
       <RelatedLinks />
 
-      <Reveal mode="mount" className="mx-auto max-w-[760px] px-4 sm:px-6 py-2 flex justify-center">
+      <Reveal mode="mount" className="mx-auto max-w-[760px] px-4 sm:px-6 py-2 flex flex-col items-center gap-2">
         <a
           href={YONO_ARCADE_REFERRAL_URL}
           target="_blank"
@@ -52,9 +52,14 @@ export default function GameApkPage() {
           }}
         >
           <DownloadIcon size={15} />
-          Go to the Official YonoArcade.com Download
+          Download Yono Arcade (referral link)
           <ExternalLinkIcon size={12} />
         </a>
+        <p className="max-w-[520px] text-center text-[12px] leading-relaxed text-[var(--color-ink-400)]">
+          This button opens a referral page on another website, not YonoArcade.com, and we may earn a
+          commission. Compare the file you get with the package name and version on this page before
+          installing.
+        </p>
       </Reveal>
 
       <ContentSection heading="One APK, all games">

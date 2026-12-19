@@ -107,7 +107,7 @@ export default function VipRummyVsYonoArcadePage() {
             ["Main position", "Rummy-only app, launched 20 Oct 2026", "Coin-operated arcade-style app"],
             ["Operator named in app", "Not stated", "Not stated in these terms"],
             ["Minimum deposit / withdrawal", "Not currently listed", "Not currently listed"],
-            ["Welcome bonus", "Not confirmed yet", "Not currently listed, checked regularly"],
+            ["Welcome bonus", "Not confirmed yet", "Not currently listed"],
             ["Payment methods shown", "Not currently listed", "Not currently listed"],
             ["In-app Mall", "Not documented", "Documented as an in-app section"],
             ["Game categories", "Rummy only", "Rummy, slots, spin, arcade"],
@@ -156,9 +156,8 @@ export default function VipRummyVsYonoArcadePage() {
         </p>
         <p>
           Yono Arcade&apos;s rewards are tracked differently — through a{" "}
-          <Link href="/promo-codes">promo-code status page</Link> checked across morning, afternoon
-          and evening periods, which publishes &quot;Not released yet&quot; rather than guessing when
-          nothing is verified.
+          <Link href="/promo-codes">promo-code status page</Link>. It lists a code only after we have checked it, and
+          shows &quot;No code checked&quot; the rest of the time.
         </p>
         <p>
           Whenever a reward figure does appear for either app, what matters is eligibility, minimum
@@ -175,7 +174,7 @@ export default function VipRummyVsYonoArcadePage() {
           </div>
           <div>
             <p className="mb-1 font-semibold text-[#f3f5ff]">2. Reward transparency</p>
-            <p>VIP Rummy hasn&apos;t published any welcome-bonus figure yet. Yono Arcade&apos;s promo-code status is checked and published on a schedule, even when the answer is &quot;not released.&quot;</p>
+            <p>VIP Rummy hasn&apos;t published any welcome-bonus figure yet. Yono Arcade&apos;s status page lists a code only after we have checked it.</p>
           </div>
           <div>
             <p className="mb-1 font-semibold text-[#f3f5ff]">3. Game-category breadth</p>

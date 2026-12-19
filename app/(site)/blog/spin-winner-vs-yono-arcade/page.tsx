@@ -115,7 +115,7 @@ export default function SpinWinnerVsYonoArcadePage() {
             ["Operator named in app", "Not stated", "Not stated in these terms"],
             ["Current download domain", "spinwinneree.com", "Tracked separately on this site"],
             ["Classification elsewhere in network", "Not Yet Verified", "N/A"],
-            ["Welcome bonus", "Not confirmed, no public code", "Not currently listed, checked regularly"],
+            ["Welcome bonus", "Not confirmed, no public code", "Not currently listed"],
             ["In-app Mall", "Not documented", "Documented as an in-app section"],
             ["Game categories", "Spin", "Rummy, slots, spin, arcade"],
             ["APK verification", "Not independently completed", "Guide published, naming variants documented"],
@@ -162,8 +162,8 @@ export default function SpinWinnerVsYonoArcadePage() {
         </p>
         <p>
           Yono Arcade takes a different approach: a{" "}
-          <Link href="/promo-codes">promo-code status page</Link> gets checked three times daily and
-          states &quot;Not released yet&quot; plainly instead of leaving visitors guessing.
+          <Link href="/promo-codes">promo-code status page</Link>. It lists a code only after we have checked it, and
+          shows &quot;No code checked&quot; the rest of the time.
         </p>
         <p>
           If Spin Winner ever does publish a figure, what would actually matter is eligibility,
@@ -179,8 +179,8 @@ export default function SpinWinnerVsYonoArcadePage() {
             <p>This site has a Mall guide, an APK guide and live promo-code tracking for Yono Arcade. Spin Winner has an Active/Not-Yet-Verified status elsewhere, but no operator, deposit figure or bonus amount to go with it.</p>
           </div>
           <div>
-            <p className="mb-1 font-semibold text-[#f3f5ff]">2. Whether rewards get checked regularly</p>
-            <p>No promo code has ever surfaced for Spin Winner. Yono Arcade&apos;s gets rechecked on a schedule, so even &quot;nothing released&quot; is an answer that's actually been verified.</p>
+            <p className="mb-1 font-semibold text-[#f3f5ff]">2. How rewards are reported</p>
+            <p>No promo code has ever surfaced for Spin Winner. Yono Arcade&apos;s status page lists a code only after we have checked it.</p>
           </div>
           <div>
             <p className="mb-1 font-semibold text-[#f3f5ff]">3. Range of games covered</p>

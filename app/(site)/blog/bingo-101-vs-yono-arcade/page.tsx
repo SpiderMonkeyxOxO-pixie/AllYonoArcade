@@ -109,8 +109,8 @@ export default function Bingo101VsYonoArcadePage() {
             ["Main position", "Bingo-category app", "Coin-operated arcade-style app"],
             ["Operator named in app", "Not stated", "Not stated in these terms"],
             ["Current download domain", "bingo101.vip", "Tracked separately on this site"],
-            ["Promo code status", "Waiting to Release (as of 22 Jun 2026)", "Checked regularly, published even when \"not released\""],
-            ["Welcome bonus", "Not currently confirmed", "Not currently listed, checked regularly"],
+            ["Promo code status", "Waiting to Release (as of 22 Jun 2026)", "Status page; codes appear only after we check one"],
+            ["Welcome bonus", "Not currently confirmed", "Not currently listed"],
             ["In-app Mall", "Not documented", "Documented as an in-app section"],
             ["Game categories", "Bingo", "Rummy, slots, spin, arcade"],
             ["APK verification", "Not independently completed", "Guide published, naming variants documented"],
@@ -155,9 +155,8 @@ export default function Bingo101VsYonoArcadePage() {
         </p>
         <p>
           Yono Arcade&apos;s rewards are tracked differently — through a{" "}
-          <Link href="/promo-codes">promo-code status page</Link> checked across morning, afternoon
-          and evening periods, which publishes &quot;Not released yet&quot; rather than guessing when
-          nothing is verified.
+          <Link href="/promo-codes">promo-code status page</Link>. It lists a code only after we have checked it, and
+          shows &quot;No code checked&quot; the rest of the time.
         </p>
         <p>
           Whenever a reward figure does appear for either app, what matters is eligibility, minimum
@@ -174,7 +173,7 @@ export default function Bingo101VsYonoArcadePage() {
           </div>
           <div>
             <p className="mb-1 font-semibold text-[#f3f5ff]">2. Reward status</p>
-            <p>Bingo 101&apos;s promo code is marked Waiting to Release, not active. Yono Arcade&apos;s promo-code status is checked and published on a schedule, even when the answer is &quot;not released.&quot;</p>
+            <p>Bingo 101&apos;s promo code is marked Waiting to Release, not active. Yono Arcade&apos;s status page lists a code only after we have checked it.</p>
           </div>
           <div>
             <p className="mb-1 font-semibold text-[#f3f5ff]">3. Game-category breadth</p>

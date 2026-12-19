@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Image from "next/image";
+import { REFERRAL_REL } from "../../lib/platforms";
 import { ExternalLinkIcon, DownloadIcon } from "../icons/Icons";
 
 const TELEGRAM_URL = "https://t.me/OfficialAllYonoArcade";
@@ -135,7 +136,7 @@ export default function ComingSoonCard({
           <a
             href={downloadUrl}
             target="_blank"
-            rel="nofollow noopener noreferrer"
+            rel={REFERRAL_REL}
             className="btn-brand inline-flex w-full items-center justify-center gap-1.5 rounded-full px-5 py-2.5 text-[13px] font-semibold sm:w-auto"
             style={{
               background: "linear-gradient(135deg, var(--color-cyan-400), var(--color-magenta-400))",

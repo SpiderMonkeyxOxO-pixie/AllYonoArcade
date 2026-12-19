@@ -114,7 +114,7 @@ export default function SpinGoldVsYonoArcadePage() {
             ["Main position", "Spin-category app, own developer/account system claimed", "Coin-operated arcade-style app"],
             ["Operator named in app", "Not stated", "Not stated in these terms"],
             ["Current download domain", "spingoldvipagent.cc", "Tracked separately on this site"],
-            ["Welcome bonus", "Not confirmed yet", "Not currently listed, checked regularly"],
+            ["Welcome bonus", "Not confirmed yet", "Not currently listed"],
             ["Login method", "Phone number + SMS OTP, inside the app", "Handled inside the app"],
             ["In-app Mall", "Not documented", "Documented as an in-app section"],
             ["Game categories", "Spin", "Rummy, slots, spin, arcade"],
@@ -160,8 +160,8 @@ export default function SpinGoldVsYonoArcadePage() {
         </p>
         <p>
           Yono Arcade works differently on this front: a{" "}
-          <Link href="/promo-codes">promo-code status page</Link> gets rechecked three times a day
-          and will openly say &quot;Not released yet&quot; instead of leaving the status ambiguous.
+          <Link href="/promo-codes">promo-code status page</Link>. It lists a code only after we have checked it, and
+          shows &quot;No code checked&quot; the rest of the time.
         </p>
         <p>
           Should Spin Gold eventually publish something concrete, the questions worth asking are

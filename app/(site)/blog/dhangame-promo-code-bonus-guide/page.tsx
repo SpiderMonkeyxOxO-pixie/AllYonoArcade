@@ -68,7 +68,7 @@ export default function DhanGamePromoGuidePage() {
 
       <ContentSection heading="What is DhanGame?">
         <p>
-          DhanGame is the newest addition to this catalogue, live as of 23 July 2026. The name
+          DhanGame has been live since 23 July 2026. The name
           pairs "Dhan" — Hindi for wealth — with the crown-and-slot-reel branding you can see in
           the icon above, putting it in the same coin-op / real-money games category as most of
           the other apps tracked on this site.
