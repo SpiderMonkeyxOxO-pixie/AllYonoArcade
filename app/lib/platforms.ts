@@ -43,6 +43,9 @@ export type Platform = {
   slug: string;
   name: string;
   image: string;
+  /** Optional 16:9 featured image shown under the page header. Only set when one exists. */
+  heroImage?: string;
+  heroImageAlt?: string;
   category: PlatformCategory;
   /** Unique, hand-written short description — never templated. */
   description: string;
@@ -96,6 +99,8 @@ export function targetKeyword(name: string): string {
 const RAW_PLATFORMS: {
   name: string;
   image: string;
+  heroImage?: string;
+  heroImageAlt?: string;
   description: string;
   downloadUrl?: string;
   comingSoon?: boolean;
@@ -228,7 +233,7 @@ const RAW_PLATFORMS: {
       "Rush Gala launched 23 November 2026 as a multi-game casino-style app on the Yono network — here's the Rush Gala APK download and what we've verified about its welcome bonus and promo codes.",
     downloadUrl: "https://rushgala.club/?code=MBZQC5NXWUP&t=1795408331",
     blogHref: "/blog/rush-gala-apk-download",
-    justLaunched: true,
+    justLaunched: false,
   },
   {
     name: "Spin Dost",
@@ -245,9 +250,11 @@ const RAW_PLATFORMS: {
     playCheck: "Not checked yet.",
     image: "/images/platforms/kkk-rummy.webp",
     description:
-      "KKK Rummy is scheduled to go live at 8:00 AM IST on 21 December 2026. There's no download link yet, and its games, welcome bonus and promo code haven't been confirmed. We'll list them only once we can check them.",
-    comingSoon: true,
-    releaseDate: "2026-12-21T08:00:00+05:30",
+      "KKK Rummy has been live since the morning of 21 December 2026 (8:00 AM IST). Rummy is in the name, yet the icon is built on slot reels, so we don't file it as rummy-only. The download page is branded Saga Slots and its file is named sagaslots; the operator confirmed it is the KKK Rummy link. We can't yet say who runs it, what games it offers, or whether a bonus or promo code exists.",
+    downloadUrl: "https://www.sagaslots22.com/?code=LD5VVCWCXMS&t=1797826392",
+    justLaunched: true,
+    heroImage: "/images/platforms/kkk-rummy-featured.webp",
+    heroImageAlt: "Arcade cabinet with slot reels and playing cards on its glowing screen, in purple and magenta neon",
   },
   {
     name: "Spin Rummy",
@@ -432,6 +439,8 @@ export const PLATFORMS: Platform[] = RAW_PLATFORMS.map((p) => ({
     .replace(/^-+|-+$/g, ""),
   name: p.name,
   image: p.image,
+  heroImage: p.heroImage,
+  heroImageAlt: p.heroImageAlt,
   category: categorize(p.name),
   description: p.description,
   downloadUrl: p.downloadUrl,

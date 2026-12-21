@@ -88,6 +88,16 @@ export default async function PlatformPage({
       />
 
       <div className="mx-auto max-w-[760px] px-4 sm:px-6 py-2">
+        {platform.heroImage ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src={platform.heroImage}
+            alt={platform.heroImageAlt ?? `${platform.name} featured image`}
+            width={1200}
+            height={675}
+            className="mb-6 h-auto w-full rounded-2xl border border-white/10"
+          />
+        ) : null}
         {platform.comingSoon && platform.releaseDate ? (
           <ComingSoonCard
             name={platform.name}
@@ -127,7 +137,7 @@ export default async function PlatformPage({
               headers={["Question", "Answer", "Checked"]}
               rows={[
                 ["Where is the APK from?", host ? `Its own download site (${host}), not an app store` : "No verified download site yet", "Download link on this page"],
-                ["Is it on Google Play?", platform.playCheck ?? "Not checked yet", PLAY_CHECKED],
+                ["Is it on Google Play?", platform.playCheck ?? "Not checked yet", platform.playCheck && !platform.playCheck.startsWith("Not checked") ? PLAY_CHECKED : "—"],
                 ["Promo code today", periods.some(([, c]) => c) ? "A checked code is listed below" : "No checked code yet today", "Updated during the day"],
                 ["Is it a real-money app?", "Yono-network apps like this are presented as real-money games; online money games are prohibited in India since 1 May 2026", "Online Gaming Act, 2025"],
               ]}
@@ -249,7 +259,9 @@ export default async function PlatformPage({
                 },
                 {
                   question: `Is ${platform.name} on Google Play?`,
-                  answer: `${platform.playCheck ?? "Not checked yet."} (Checked ${PLAY_CHECKED}.)`,
+                  answer: platform.playCheck && !platform.playCheck.startsWith("Not checked")
+                    ? `${platform.playCheck} (Checked ${PLAY_CHECKED}.)`
+                    : "We have not checked Google Play for this app yet.",
                 },
               ]
         }
