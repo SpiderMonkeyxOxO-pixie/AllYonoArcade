@@ -18,7 +18,7 @@ const URL = "https://allyonoarcade.com/blog/jeet-spin-apk-download";
 const IMAGE = "https://allyonoarcade.com/images/guides/jeet-spin-apk-download.webp";
 const PUBLISHED = "2026-09-29";
 const LAST_REVIEWED = "2026-11-04";
-const DOWNLOAD_URL = "https://www.jeetspin12.com/?code=SYHPBD5M972&t=1790735445";
+const DOWNLOAD_URL = "/go/jeet-spin";
 
 export const dynamic = "force-dynamic";
 

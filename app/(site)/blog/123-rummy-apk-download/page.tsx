@@ -15,7 +15,7 @@ const URL = "https://allyonoarcade.com/blog/123-rummy-apk-download";
 const IMAGE = "https://allyonoarcade.com/images/guides/123-rummy-apk-download.webp";
 const PUBLISHED = "2026-11-10";
 const LAST_REVIEWED = "2026-11-30";
-const REFERRAL_LINK = "https://www.123rummy2.com/?code=HT9PS5WTMED&t=1794797556";
+const REFERRAL_LINK = "/go/123-rummy";
 const EXTERNAL = { target: "_blank", rel: "nofollow noopener noreferrer" } as const;
 
 const ANSWER =

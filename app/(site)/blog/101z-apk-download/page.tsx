@@ -15,7 +15,7 @@ const URL = "https://allyonoarcade.com/blog/101z-apk-download";
 const IMAGE = "https://allyonoarcade.com/images/guides/101z-apk-download.webp";
 const PUBLISHED = "2026-10-28";
 const LAST_REVIEWED = "2026-10-28";
-const REFERRAL_LINK = "https://101z19.com/?code=398FMU1E4UC&t=1781948650";
+const REFERRAL_LINK = "/go/101z";
 const EXTERNAL = { target: "_blank", rel: "nofollow noopener noreferrer" } as const;
 
 const ANSWER =

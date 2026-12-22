@@ -15,7 +15,7 @@ const URL = "https://allyonoarcade.com/blog/club-inr-apk-download";
 const IMAGE = "https://allyonoarcade.com/images/guides/club-inr-apk-download.webp";
 const PUBLISHED = "2026-10-29";
 const LAST_REVIEWED = "2026-10-29";
-const REFERRAL_LINK = "https://clubinr2.top/?code=WZJ9KYQMY2X&t=1781949863";
+const REFERRAL_LINK = "/go/club-inr";
 const EXTERNAL = { target: "_blank", rel: "nofollow noopener noreferrer" } as const;
 
 const ANSWER =

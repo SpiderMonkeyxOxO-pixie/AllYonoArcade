@@ -115,7 +115,7 @@ const RAW_PLATFORMS: {
     image: "/images/platforms/101z.webp",
     description:
       "101z pairs a short, code-like name with the same green-diamond icon style as its network — this page covers the 101z APK download and what we've verified about its promo codes.",
-    downloadUrl: "https://101z19.com/?code=398FMU1E4UC&t=1781948650",
+    downloadUrl: "/go/101z",
   },
   {
     name: "Club INR",
@@ -123,7 +123,7 @@ const RAW_PLATFORMS: {
     image: "/images/platforms/club-inr.webp",
     description:
       "Club INR names its currency directly, pointing at a real-money games app rather than one specific title — see our Club INR download and promo code notes.",
-    downloadUrl: "https://clubinr2.top/?code=WZJ9KYQMY2X&t=1781949863",
+    downloadUrl: "/go/club-inr",
   },
   {
     name: "DhanGame",
@@ -148,7 +148,7 @@ const RAW_PLATFORMS: {
     image: "/images/platforms/win-rummy.webp",
     description:
       "Win Rummy pairs an outcome-focused name with a crown-and-card-suit icon similar to others in this family — here's the Win Rummy APK download and what we've verified about its promo codes.",
-    downloadUrl: "https://www.winrummy10.com/?code=8JT9D83WCC3&t=1785293043",
+    downloadUrl: "/go/winrummy",
     blogHref: "/blog/win-rummy-apk-download",
   },
   {
@@ -157,7 +157,7 @@ const RAW_PLATFORMS: {
     image: "/images/platforms/yono-777.webp",
     description:
       "Yono 777 combines the Yono name with the classic slots jackpot number — this guide covers its APK download and promo code status.",
-    downloadUrl: "https://yononewgames.vip/?code=SCHFQRY8DAS",
+    downloadUrl: "/go/yono-777",
     blogHref: "/blog/yono-777-apk-download",
   },
   {
@@ -175,7 +175,7 @@ const RAW_PLATFORMS: {
     image: "/images/platforms/money-rummy.jpg",
     description:
       "Money Rummy launched September 9, 2026 — here's the Money Rummy APK download. Reported to be the 57th release on the Yono network. No welcome bonus or promo code has been announced yet, and this page will update once that's confirmed.",
-    downloadUrl: "https://moneyrummyff.com/?code=T1XR7S7YJ9T&t=1788922546",
+    downloadUrl: "/go/money-rummy",
   },
   {
     name: "Jeet Spin",
@@ -183,7 +183,7 @@ const RAW_PLATFORMS: {
     image: "/images/platforms/jeet-spin.webp",
     description:
       "Jeet Spin pairs a victory-themed name with a spin-wheel icon in the same green-diamond style as others in this network — launched 30 September 2026. Here's the Jeet Spin APK download and promo code status.",
-    downloadUrl: "https://www.jeetspin12.com/?code=SYHPBD5M972&t=1790735445",
+    downloadUrl: "/go/jeet-spin",
   },
   {
     name: "Jaiho Play",
@@ -201,7 +201,7 @@ const RAW_PLATFORMS: {
     image: "/images/platforms/vip-rummy.webp",
     description:
       "VIP Rummy pairs a crowned-rummy branding with a green-diamond background — launched 20 October 2026. Here's the VIP Rummy APK download and promo code status.",
-    downloadUrl: "https://viprummy6.com/?code=XSDWNSC153Q&t=1792476153",
+    downloadUrl: "/go/vip-rummy",
     blogHref: "/blog/vip-rummy-apk-download",
     justLaunched: false,
   },
@@ -211,7 +211,7 @@ const RAW_PLATFORMS: {
     image: "/images/platforms/cash-rummy.webp",
     description:
       "Cash Rummy launched 5 November 2026 as a 10-game real-money platform on the Yono network, structurally similar to Yono Arcade's own multi-game model though independently operated — here's the Cash Rummy APK download and what we've verified about its welcome bonus and promo codes.",
-    downloadUrl: "https://www.cashrummy99.com/?code=RS9XV2AA&t=1793849345",
+    downloadUrl: "/go/cash-rummy",
     blogHref: "/blog/cash-rummy-apk-download",
     justLaunched: false,
   },
@@ -221,7 +221,7 @@ const RAW_PLATFORMS: {
     image: "/images/platforms/123-rummy.webp",
     description:
       "123 Rummy launched 16 November 2026 on the Yono network — its own listing now claims 60+ games, not just rummy — here's the 123 Rummy APK download and what we've verified about its welcome bonus and promo codes.",
-    downloadUrl: "https://www.123rummy2.com/?code=HT9PS5WTMED&t=1794797556",
+    downloadUrl: "/go/123-rummy",
     blogHref: "/blog/123-rummy-apk-download",
     justLaunched: false,
   },
@@ -231,7 +231,7 @@ const RAW_PLATFORMS: {
     image: "/images/platforms/rush-gala.webp",
     description:
       "Rush Gala launched 23 November 2026 as a multi-game casino-style app on the Yono network — here's the Rush Gala APK download and what we've verified about its welcome bonus and promo codes.",
-    downloadUrl: "https://rushgala.club/?code=MBZQC5NXWUP&t=1795408331",
+    downloadUrl: "/go/rush-gala",
     blogHref: "/blog/rush-gala-apk-download",
     justLaunched: false,
   },
@@ -241,7 +241,7 @@ const RAW_PLATFORMS: {
     image: "/images/platforms/spin-dost.webp",
     description:
       "Spin Dost launched 1 December 2026 on the Yono network — the download link is confirmed live, but its mixed slots/card-suit branding means we're not confirming a game type, welcome bonus or promo code yet.",
-    downloadUrl: "https://spindostagenthub.me/?code=HVSPA1H57CQ&t=1796093073",
+    downloadUrl: "/go/spindost",
     blogHref: "/blog/spin-dost-apk-download",
     justLaunched: false,
   },
@@ -251,7 +251,7 @@ const RAW_PLATFORMS: {
     image: "/images/platforms/kkk-rummy.webp",
     description:
       "KKK Rummy has been live since the morning of 21 December 2026 (8:00 AM IST). Rummy is in the name, yet the icon is built on slot reels, so we don't file it as rummy-only. The download page is branded Saga Slots and its file is named sagaslots; the operator confirmed it is the KKK Rummy link. We can't yet say who runs it, what games it offers, or whether a bonus or promo code exists.",
-    downloadUrl: "https://www.sagaslots22.com/?code=LD5VVCWCXMS&t=1797826392",
+    downloadUrl: "/go/saga-slots",
     justLaunched: true,
     heroImage: "/images/platforms/kkk-rummy-featured.webp",
     heroImageAlt: "Arcade cabinet with slot reels and playing cards on its glowing screen, in purple and magenta neon",
@@ -262,7 +262,7 @@ const RAW_PLATFORMS: {
     image: "/images/platforms/spin-rummy.webp",
     description:
       "Spin Rummy pairs a spin-wheel icon with the rummy format in the same green-diamond branding as others in this network — launched 30 October 2026. Here's the Spin Rummy APK download and promo code status.",
-    downloadUrl: "https://spinrummy.cx/?code=31X42Q6DH9P&t=1793332810",
+    downloadUrl: "/go/spin-rummy",
     blogHref: "/blog/spin-rummy-apk-download",
     justLaunched: false,
   },
@@ -473,7 +473,7 @@ export const TOP_FEATURED_SLUG = PLATFORMS[0]?.slug;
  * nofollow noopener noreferrer" and disclosed next to the button.
  */
 export const YONO_ARCADE_REFERRAL_URL =
-  "https://uonoarcadeapp02.com/?code=96LU78NBU1W&t=1791090190";
+  "/go/yono-arcade";
 
 export const REFERRAL_REL = "sponsored nofollow noopener noreferrer";
 

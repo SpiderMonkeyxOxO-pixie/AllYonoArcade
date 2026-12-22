@@ -15,7 +15,7 @@ const URL = "https://allyonoarcade.com/blog/spin-dost-apk-download";
 const IMAGE = "https://allyonoarcade.com/images/guides/spin-dost-apk-download.webp";
 const PUBLISHED = "2026-11-27";
 const LAST_REVIEWED = "2026-12-01";
-const REFERRAL_LINK = "https://spindostagenthub.me/?code=HVSPA1H57CQ&t=1796093073";
+const REFERRAL_LINK = "/go/spindost";
 const EXTERNAL = { target: "_blank", rel: "nofollow noopener noreferrer" } as const;
 
 const ANSWER =

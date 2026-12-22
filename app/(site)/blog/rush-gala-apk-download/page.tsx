@@ -15,7 +15,7 @@ const URL = "https://allyonoarcade.com/blog/rush-gala-apk-download";
 const IMAGE = "https://allyonoarcade.com/images/guides/rush-gala-apk-download.webp";
 const PUBLISHED = "2026-11-22";
 const LAST_REVIEWED = "2026-11-23";
-const REFERRAL_LINK = "https://rushgala.club/?code=MBZQC5NXWUP&t=1795408331";
+const REFERRAL_LINK = "/go/rush-gala";
 const EXTERNAL = { target: "_blank", rel: "nofollow noopener noreferrer" } as const;
 
 const ANSWER =

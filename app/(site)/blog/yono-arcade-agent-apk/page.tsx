@@ -16,7 +16,7 @@ const URL = "https://allyonoarcade.com/blog/yono-arcade-agent-apk";
 const IMAGE = "https://allyonoarcade.com/images/guides/yono-arcade-agent-apk.webp";
 const PUBLISHED = "2026-10-21";
 const LAST_REVIEWED = "2026-10-21";
-const REFERRAL_LINK = "https://uonoarcadeapp02.com/?code=96LU78NBU1W&t=1791090190";
+const REFERRAL_LINK = "/go/yono-arcade";
 const EXTERNAL = { target: "_blank", rel: "nofollow noopener noreferrer" } as const;
 
 const ANSWER =
@@ -152,7 +152,7 @@ export default function YonoArcadeAgentApkPage() {
               file. Our own download link below is a referral link to another site, and we may earn
               a commission:{" "}
               <a href={REFERRAL_LINK} {...EXTERNAL}>
-                {REFERRAL_LINK}
+                Download Yono Arcade (referral link)
               </a>
             </>,
           ]}

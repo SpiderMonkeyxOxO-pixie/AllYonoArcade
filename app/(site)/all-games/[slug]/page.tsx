@@ -136,7 +136,7 @@ export default async function PlatformPage({
             <ComparisonTable
               headers={["Question", "Answer", "Checked"]}
               rows={[
-                ["Where is the APK from?", host ? `Its own download site (${host}), not an app store` : "No verified download site yet", "Download link on this page"],
+                ["Where is the APK from?", host ? `Its own download site (${host}), not an app store` : platform.downloadUrl ? "Its own download site, not an app store" : "No verified download site yet", "Download link on this page"],
                 ["Is it on Google Play?", platform.playCheck ?? "Not checked yet", platform.playCheck && !platform.playCheck.startsWith("Not checked") ? PLAY_CHECKED : "—"],
                 ["Promo code today", periods.some(([, c]) => c) ? "A checked code is listed below" : "No checked code yet today", "Updated during the day"],
                 ["Is it a real-money app?", "Yono-network apps like this are presented as real-money games; online money games are prohibited in India since 1 May 2026", "Online Gaming Act, 2025"],
@@ -255,7 +255,9 @@ export default async function PlatformPage({
                   question: `Where do I download the ${platform.name} APK?`,
                   answer: host
                     ? `${platform.name} is distributed as an APK from its own site (${host}), not from an app store. Download sites in this network change often, so check the package name after installing.`
-                    : `We haven't verified a download site for ${platform.name} yet.`,
+                    : platform.downloadUrl
+                      ? `${platform.name} is distributed as an APK from its own site, not from an app store. Download sites in this network change often, so check the package name after installing.`
+                      : `We haven't verified a download site for ${platform.name} yet.`,
                 },
                 {
                   question: `Is ${platform.name} on Google Play?`,

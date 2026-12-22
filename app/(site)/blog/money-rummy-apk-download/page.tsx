@@ -15,7 +15,7 @@ const URL = "https://allyonoarcade.com/blog/money-rummy-apk-download";
 const IMAGE = "https://allyonoarcade.com/images/guides/money-rummy-apk-download.webp";
 const PUBLISHED = "2026-10-25";
 const LAST_REVIEWED = "2026-10-25";
-const REFERRAL_LINK = "https://moneyrummyff.com/?code=T1XR7S7YJ9T&t=1788922546";
+const REFERRAL_LINK = "/go/money-rummy";
 const EXTERNAL = { target: "_blank", rel: "nofollow noopener noreferrer" } as const;
 
 const ANSWER =

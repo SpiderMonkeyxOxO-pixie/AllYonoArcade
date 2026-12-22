@@ -15,7 +15,7 @@ const URL = "https://allyonoarcade.com/blog/spin-rummy-apk-download";
 const IMAGE = "https://allyonoarcade.com/images/guides/spin-rummy-apk-download.webp";
 const PUBLISHED = "2026-10-30";
 const LAST_REVIEWED = "2026-11-12";
-const REFERRAL_LINK = "https://spinrummy.cx/?code=31X42Q6DH9P&t=1793332810";
+const REFERRAL_LINK = "/go/spin-rummy";
 const EXTERNAL = { target: "_blank", rel: "nofollow noopener noreferrer" } as const;
 
 const ANSWER =

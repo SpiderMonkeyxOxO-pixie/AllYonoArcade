@@ -15,7 +15,7 @@ const URL = "https://allyonoarcade.com/blog/yono-777-apk-download";
 const IMAGE = "https://allyonoarcade.com/images/guides/yono-777-apk-download.webp";
 const PUBLISHED = "2026-11-15";
 const LAST_REVIEWED = "2026-11-15";
-const REFERRAL_LINK = "https://yononewgames.vip/?code=SCHFQRY8DAS";
+const REFERRAL_LINK = "/go/yono-777";
 const EXTERNAL = { target: "_blank", rel: "nofollow noopener noreferrer" } as const;
 
 const ANSWER =

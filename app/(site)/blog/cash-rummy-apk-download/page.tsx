@@ -15,7 +15,7 @@ const URL = "https://allyonoarcade.com/blog/cash-rummy-apk-download";
 const IMAGE = "https://allyonoarcade.com/images/guides/cash-rummy-apk-download.webp";
 const PUBLISHED = "2026-11-05";
 const LAST_REVIEWED = "2026-11-05";
-const REFERRAL_LINK = "https://www.cashrummy99.com/?code=RS9XV2AA&t=1793849345";
+const REFERRAL_LINK = "/go/cash-rummy";
 const EXTERNAL = { target: "_blank", rel: "nofollow noopener noreferrer" } as const;
 
 const ANSWER =

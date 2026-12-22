@@ -15,7 +15,7 @@ const URL = "https://allyonoarcade.com/blog/win-rummy-apk-download";
 const IMAGE = "https://allyonoarcade.com/images/guides/win-rummy-apk-download.webp";
 const PUBLISHED = "2026-11-16";
 const LAST_REVIEWED = "2026-11-16";
-const REFERRAL_LINK = "https://www.winrummy10.com/?code=8JT9D83WCC3&t=1785293043";
+const REFERRAL_LINK = "/go/winrummy";
 const EXTERNAL = { target: "_blank", rel: "nofollow noopener noreferrer" } as const;
 
 const ANSWER =

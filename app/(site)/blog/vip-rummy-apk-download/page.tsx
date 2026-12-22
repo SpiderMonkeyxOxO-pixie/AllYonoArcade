@@ -15,7 +15,7 @@ const URL = "https://allyonoarcade.com/blog/vip-rummy-apk-download";
 const IMAGE = "https://allyonoarcade.com/images/guides/vip-rummy-apk-download.webp";
 const PUBLISHED = "2026-10-20";
 const LAST_REVIEWED = "2026-10-20";
-const REFERRAL_LINK = "https://viprummy6.com/?code=XSDWNSC153Q&t=1792476153";
+const REFERRAL_LINK = "/go/vip-rummy";
 const EXTERNAL = { target: "_blank", rel: "nofollow noopener noreferrer" } as const;
 
 const ANSWER =
