@@ -100,8 +100,8 @@ export default function Hero() {
               <ShieldCheckIcon size={15} className="mt-0.5 shrink-0 text-[var(--color-cyan-400)]" />
               <p className="text-[11.5px] leading-relaxed text-[var(--color-ink-400)]">
                 AllYonoArcade.com is not affiliated with, endorsed by, or an official distributor
-                of Yono Arcade. <strong className="text-[var(--color-coin-400)]">18+</strong> · Some
-                apps may be restricted in certain states.
+                of Yono Arcade. <strong className="text-[var(--color-coin-400)]">18+</strong> · Online
+                money games have been banned across India since 1 May 2026.
               </p>
             </div>
           </div>

@@ -11,12 +11,13 @@ import ComparisonTable from "../../../components/sections/ComparisonTable";
 import { requirePublished } from "../../../lib/schedule";
 
 const TITLE = "Yono Arcade APK Review: Package, Version, Signer and Permissions";
-const META_TITLE = "Yono Arcade APK Review: Package, Version 1.1.9 & Permissions";
+const META_TITLE = "Yono Arcade APK Review: Package, Version 1.2.1 & Permissions";
 const DESCRIPTION =
-  "We inspected the official Yono Arcade APK: package com.arcade.games.yo, version 1.1.9, the \"lamislot\" signing certificate, 9 permissions and a per-download tracking tag.";
+  "We inspected the official Yono Arcade APK: package com.arcade.games.yo, version 1.2.1 (re-checked 23 Dec 2026), the \"lamislot\" signing certificate, 9 permissions and a per-download tracking tag.";
 const URL = "https://allyonoarcade.com/blog/yono-arcade-apk-review";
 const IMAGE = "https://allyonoarcade.com/images/guides/yono-arcade-apk-review.webp";
 const PUBLISHED = "2026-09-30";
+const MODIFIED = "2026-12-23";
 const CERT_SHA256 = "5c:bb:22:5f:ff:2a:b9:db:2c:e0:18:bc:ba:db:d3:78:15:1f:7e:d8:fc:bd:3e:c9:db:ea:e6:cc:1c:a8:ee:ea";
 
 export const dynamic = "force-dynamic";
@@ -43,7 +44,7 @@ const ARTICLE_SCHEMA = {
     logo: { "@type": "ImageObject", url: "https://allyonoarcade.com/logo.png" },
   },
   datePublished: PUBLISHED,
-  dateModified: PUBLISHED,
+  dateModified: MODIFIED,
   mainEntityOfPage: { "@type": "WebPage", "@id": URL },
 };
 
@@ -67,11 +68,11 @@ export default function YonoArcadeApkReviewPage() {
       <PageHeader
         eyebrow="APK Review"
         title={TITLE}
-        answer={"The official Yono Arcade APK from YonoArcade.com is package com.arcade.games.yo, version 1.1.9, about 34 MB. It is signed with a self-issued certificate named \"lamislot\", not Yono Tech Private Limited, asks for 9 permissions (none for SMS, contacts, location, camera or storage), and every download carries a hidden tracking tag."}
+        answer={"The official Yono Arcade APK from YonoArcade.com is package com.arcade.games.yo, version 1.2.1 on 23 December 2026 (31.3 MB; 1.1.9 before that). It is signed with a self-issued certificate named \"lamislot\", not Yono Tech Private Limited, asks for 9 permissions (none for SMS, contacts, location, camera or storage), and every download carries a hidden tracking tag."}
       />
 
       <div className="mx-auto max-w-[760px] px-4 sm:px-6 -mt-2 mb-2 text-[12.5px] text-[var(--color-ink-400)]">
-        Published: September 30, 2026 · APK downloaded from YonoArcade.com and inspected on September 28, 2026 (not installed)
+        Published: September 30, 2026 · APK downloaded from YonoArcade.com and inspected on September 28, 2026 (not installed) · Version re-checked December 23, 2026
       </div>
 
       <RelatedLinks />
@@ -93,18 +94,42 @@ export default function YonoArcadeApkReviewPage() {
 
       <ContentSection heading="The APK at a glance">
         <ComparisonTable
-          headers={["Field", "What we found", "Why it matters"]}
+          headers={["Field", "What we found (28 Sep 2026)", "Why it matters"]}
           rows={[
             ["App name", "Yono Arcade", "Matches the website"],
             ["Package name", "com.arcade.games.yo", "The app's permanent ID; use it to spot lookalikes"],
             ["Version", "1.1.9 (version code 119)", "The build YonoArcade.com served on 28 Sep 2026"],
-            ["File size", "About 34 MB (35,790,365 bytes)", "Much larger or smaller files are a different build"],
-            ["Fallback file date", "18 September 2026", "When the current build was uploaded"],
+            ["File size", "About 34 MB (35,790,365 bytes)", "Sizes change between builds; check the package name and signer"],
+            ["Fallback file date", "18 September 2026", "When that build was uploaded"],
             ["Android support", "Android 5.0 and later; targets Android 15", "Very old phones can't install it"],
             ["Game engine", "Cocos2d-x (JavaScript)", "The games run inside one app, not as separate APKs"],
             ["Signature schemes", "APK signature v1 and v2", "Standard for a sideloaded app"],
           ]}
         />
+      </ContentSection>
+
+      <ContentSection heading="Re-check on 23 December 2026: version 1.2.1">
+        <p>
+          On 23 December 2026 we downloaded YonoArcade.com&apos;s fallback file again and read it
+          with the same tools. It is a newer build from the same signer. We did not re-check the
+          per-visitor download, the game engine or the signature schemes.
+        </p>
+        <ComparisonTable
+          headers={["Field", "28 Sep 2026", "23 Dec 2026"]}
+          rows={[
+            ["Version", "1.1.9 (code 119)", "1.2.1 (code 121)"],
+            ["File size", "35,790,365 bytes", "31,339,806 bytes (31.3 MB)"],
+            ["File date on the download server", "18 September 2026", "11 December 2026"],
+            ["Package name", "com.arcade.games.yo", "Same"],
+            ["Signing certificate", "\"lamislot\", SHA-256 5c:bb:22:5f…a8:ee:ea", "Same certificate, same fingerprint"],
+            ["Android support", "Android 5.0+, targets Android 15", "Same"],
+            ["Permissions", "9", "The same 9"],
+          ]}
+        />
+        <p>
+          Because the signer is the same and the version code is higher, 1.2.1 should install over
+          1.1.9 as a normal update. We did not install it to confirm.
+        </p>
       </ContentSection>
 
       <ContentSection heading={'Who signed it: the "lamislot" certificate'}>
@@ -182,7 +207,7 @@ export default function YonoArcadeApkReviewPage() {
             <code>com.arcade.games.yo</code>. The Google Play apps called Yono Arcade use other
             package names.
           </li>
-          <li>Version: shown on the same App details screen. 1.1.9 was current on 28 September 2026.</li>
+          <li>Version: shown on the same App details screen. 1.2.1 was current on 23 December 2026.</li>
           <li>
             Signer: if a file won&apos;t install over your existing Yono Arcade with &quot;App not
             installed&quot; or a &quot;signatures don&apos;t match&quot; error, it was signed by
@@ -224,7 +249,7 @@ export default function YonoArcadeApkReviewPage() {
           {
             question: "What is the latest Yono Arcade APK version?",
             answer:
-              "Version 1.1.9 (version code 119) was the build YonoArcade.com served on 28 September 2026. The file was uploaded on 18 September 2026 and is about 34 MB.",
+              "Version 1.2.1 (version code 121) was the build YonoArcade.com served on 23 December 2026, in a 31.3 MB file dated 11 December 2026. It replaced 1.1.9 (code 119), which was current on 28 September 2026.",
           },
           {
             question: "Who signs the Yono Arcade APK?",
@@ -239,7 +264,7 @@ export default function YonoArcadeApkReviewPage() {
           {
             question: "Why is my Yono Arcade APK a different size or checksum?",
             answer:
-              "Each download carries a small visitor and channel tag, so checksums differ between downloads. A size far from about 34 MB, or a different package name or signer, means a different build.",
+              "Each download carries a small visitor and channel tag, so checksums differ between downloads. A different package name or signer means a different app or a re-signed file. Size alone changes with each build (31.3 MB for 1.2.1 on 23 December 2026).",
           },
         ]}
       />

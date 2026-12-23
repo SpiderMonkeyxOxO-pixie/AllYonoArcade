@@ -14,10 +14,10 @@ const DESCRIPTION =
 const URL = "https://allyonoarcade.com/blog/yono-arcade-data-permissions";
 const IMAGE = "https://allyonoarcade.com/images/guides/yono-arcade-data-permissions.webp";
 const PUBLISHED = "2026-10-30";
-const LAST_REVIEWED = "2026-10-30";
+const LAST_REVIEWED = "2026-12-23";
 
 const ANSWER =
-  "Here's the verified fact up front: our own direct inspection of the Yono Arcade APK (package com.arcade.games.yo, version 1.1.9, code 119) found 9 total permissions requested, and none of them fall into the categories typically flagged as sensitive on Android.";
+  "Here's the verified fact up front: our own direct inspection of the Yono Arcade APK (package com.arcade.games.yo, version 1.1.9, code 119) found 9 total permissions requested, and none of them fall into the categories typically flagged as sensitive on Android. Version 1.2.1, re-checked on 23 December 2026, requests the same 9.";
 
 export const metadata: Metadata = {
   title: { absolute: META_TITLE },
@@ -72,7 +72,7 @@ export default function YonoArcadeDataPermissionsPage() {
       <PageHeader eyebrow="App Guide" title={TITLE} answer={ANSWER} />
 
       <div className="mx-auto max-w-[760px] px-4 sm:px-6 -mt-2 mb-2 text-[12.5px] text-[var(--color-ink-400)]">
-        Published: October 30, 2026 · Last reviewed: October 30, 2026
+        Published: October 30, 2026 · Last reviewed: December 23, 2026
       </div>
 
       <RelatedLinks />
@@ -91,9 +91,9 @@ export default function YonoArcadeDataPermissionsPage() {
           location, microphone, and camera. Our inspection found none of these in the app&apos;s
           permission set. The 9 permissions it does request fall into Android&apos;s more routine
           categories: things like network access (required for any app that connects to a server,
-          which this one obviously does for real-money gameplay), storage access (for caching game
-          assets, consistent with its Cocos2d-x architecture and ~34 MB footprint), and similar
-          infrastructure-level permissions apps need just to function.
+          which this one obviously does for real-money gameplay), notifications, vibration and
+          keeping the screen awake, push messaging, the advertising ID and the install referrer.
+          It does not request storage access.
         </p>
       </ContentSection>
 
@@ -159,7 +159,7 @@ export default function YonoArcadeDataPermissionsPage() {
         <p>
           This app enables real-money gameplay once installed. This is 18+ content: a clean
           permission profile reduces one category of risk but says nothing about gambling risk
-          itself &mdash; set a budget regardless.
+          itself.
         </p>
       </Callout>
 

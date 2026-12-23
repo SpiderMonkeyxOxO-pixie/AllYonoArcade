@@ -35,7 +35,7 @@ export default function PureApkPage() {
       <PageHeader
         eyebrow="Pure APK"
         title="Yono Arcade Pure APK"
-        answer={`"Yono Arcade Pure APK" usually means the Yono Arcade listing on APKPure, a third-party APK site. On ${OPERATOR_CHECKED} that listing was a different app: package com.yonoarcade.free by "Jhoni development", version 1.0.0. The official Yono Arcade APK is com.arcade.games.yo, version 1.1.9, from YonoArcade.com. There is no official "Pure", "Pure 2.0" or "Plus" edition.`}
+        answer={`"Yono Arcade Pure APK" usually means the Yono Arcade listing on APKPure, a third-party APK site. On ${OPERATOR_CHECKED} that listing was a different app: package com.yonoarcade.free by "Jhoni development", version 1.0.0. The official Yono Arcade APK is com.arcade.games.yo, version 1.2.1 on 23 December 2026, from YonoArcade.com. There is no official "Pure", "Pure 2.0" or "Plus" edition.`}
       />
 
       <RelatedLinks />
@@ -66,7 +66,7 @@ export default function PureApkPage() {
         <ComparisonTable
           headers={["Where", "What it says it is", "Does it match the official app?"]}
           rows={[
-            ["YonoArcade.com (official)", "com.arcade.games.yo · v1.1.9 · ~34 MB · Android 5.0+", "This is the reference"],
+            ["YonoArcade.com (official)", "com.arcade.games.yo · v1.1.9 · ~34 MB · Android 5.0+ (v1.2.1, 31.3 MB on 23 Dec 2026)", "This is the reference"],
             ["APKPure \"YONO ARCADE\"", "com.yonoarcade.free · v1.0.0 · 77.2 MB · Android 9.0+ · \"Jhoni development\" · casual game", "No: different package, developer and product"],
             ["APK mod site", "com.arcade.games.yo · \"v10.320\" · 47.6 MB · \"updated 12 May 2026\"", "No: right package name, but a version and size the official file doesn't have"],
             ["\"Pure 2.0\" / \"Plus\" APK", "Names used on download pages", "No official edition by these names exists"],
@@ -96,7 +96,7 @@ export default function PureApkPage() {
       <ContentSection heading="What “Yono Arcade Pure games” and “Pure 2.0” pages offer">
         <BulletList
           items={[
-            "Some pages use \"Pure\" or \"2.0\" to suggest a cleaner or newer build. The operator publishes neither; its current version on 28 September 2026 was 1.1.9.",
+            "Some pages use \"Pure\" or \"2.0\" to suggest a cleaner or newer build. The operator publishes neither; its current version on 23 December 2026 was 1.2.1.",
             "\"Plus\" and \"Plus old version\" pages usually relabel the same file, or offer a different app entirely.",
             "Many of these pages advertise sign-up bonuses (we have seen figures from ₹41 to ₹700 on different sites). The operator's own site makes different offers, so treat any bonus figure on a third-party page as unverified.",
           ]}
@@ -114,7 +114,7 @@ export default function PureApkPage() {
             Package name must be <code>com.arcade.games.yo</code> (Settings → Apps → the app → App
             details). Anything else is a different app.
           </li>
-          <li>Version 1.1.9 was current on 28 September 2026. A version like &quot;10.320&quot; is not from the operator.</li>
+          <li>Version 1.2.1 was current on 23 December 2026. A version like &quot;10.320&quot; is not from the operator.</li>
           <li>
             It must install as an update over the official app without uninstalling. If Android
             refuses because of the signature, it was signed by someone else.
@@ -133,7 +133,7 @@ export default function PureApkPage() {
           {
             question: "What is Yono Arcade Pure 2.0 APK?",
             answer:
-              "There is no official \"Pure 2.0\" edition. The operator's current version on 28 September 2026 was 1.1.9. A file sold as Pure 2.0 is relabelled or a different app.",
+              "There is no official \"Pure 2.0\" edition. The operator's current version on 23 December 2026 was 1.2.1. A file sold as Pure 2.0 is relabelled or a different app.",
           },
           {
             question: "Is there a Yono Arcade Plus APK?",

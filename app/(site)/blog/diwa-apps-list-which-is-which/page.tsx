@@ -291,8 +291,7 @@ export default function DiwaAppsListPage() {
       <Callout tone="info" title="Independent, unofficial listing">
         <p>
           This is 18+ real-money gaming content. AllYonoArcade.com does not operate any app named
-          on this page and has no confirmed ownership link between them. Set a spending limit
-          before you play anything, whatever the name. Read our{" "}
+          on this page and has no confirmed ownership link between them. Read our{" "}
           <Link href="/disclaimer">disclaimer</Link>.
         </p>
       </Callout>

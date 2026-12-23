@@ -13,9 +13,9 @@ import ScheduledLink from "../../../components/sections/ScheduledLink";
 // Re-render hourly so links to scheduled posts switch on after they publish.
 export const revalidate = 3600;
 
-const TITLE = "Yono Arcade 2026: What's New (Version 1.1.9, New Rules, Lookalikes)";
+const TITLE = "Yono Arcade 2026: What's New (Version 1.2.1, New Rules, Lookalikes)";
 const DESCRIPTION =
-  "What changed for Yono Arcade in 2026: the latest APK version (1.1.9), the Online Gaming Act in force from 1 May, new lookalike apps on Google Play, and new Yono-network releases.";
+  "What changed for Yono Arcade in 2026: the latest APK version (1.2.1, December), the Online Gaming Act in force from 1 May, new lookalike apps on Google Play, and new Yono-network releases.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -31,11 +31,11 @@ export default function WhatsNewPage() {
       <PageHeader
         eyebrow="Blog"
         title="What's New in Yono Arcade (2026)"
-        answer="The biggest Yono Arcade changes in 2026: online money games have been prohibited across India since 1 May 2026; the current APK is version 1.1.9, uploaded on 18 September 2026; and seven lookalike apps named “Yono Arcade” appeared on Google Play, most updated in September. This log lists only changes we have checked, with dates."
+        answer="The biggest Yono Arcade changes in 2026: online money games have been prohibited across India since 1 May 2026; the current APK is version 1.2.1, in a file dated 11 December 2026 (it replaced 1.1.9); and seven lookalike apps named “Yono Arcade” appeared on Google Play, most updated in September. This log lists only changes we have checked, with dates."
       />
 
       <div className="mx-auto max-w-[760px] px-4 sm:px-6 -mt-2 mb-2 text-[12.5px] text-[var(--color-ink-400)]">
-        Last updated: September 28, 2026
+        Last updated: December 23, 2026
       </div>
 
       <RelatedLinks />
@@ -54,17 +54,18 @@ export default function WhatsNewPage() {
             ["19 Aug 2026", "Gold Rummy launched on the Yono network", "Tracked on our Gold Rummy page"],
             ["9 Sep 2026", "Money Rummy launched, reported as the 57th Yono-network release", "Tracked on our Money Rummy page"],
             ["Sep 2026", "Seven Google Play apps named \"Yono Arcade\" from six developers, most updated between 14 and 27 September", "Google Play, checked 28 Sep"],
-            ["18 Sep 2026", "Current Yono Arcade APK uploaded: version 1.1.9 (code 119), about 34 MB", "File date on YonoArcade.com's download server"],
+            ["18 Sep 2026", "Yono Arcade APK uploaded: version 1.1.9 (code 119), about 34 MB", "File date on YonoArcade.com's download server"],
             ["28 Sep 2026", "Found: every download is tagged with a visitor ID and channel code", "Our inspection of two official downloads"],
             ["28 Sep 2026", "YonoArcade.com still lists 10 excluded states and does not mention the 2025 Act", "Its Terms page"],
+            ["11 Dec 2026", "New Yono Arcade APK: version 1.2.1 (code 121), 31,339,806 bytes, same package and \"lamislot\" signer", "File date on YonoArcade.com's download server; we read the file on 23 Dec"],
           ]}
         />
       </ContentSection>
 
-      <ContentSection heading="Latest version: what 1.1.9 is">
+      <ContentSection heading="Latest version: what 1.2.1 is">
         <BulletList
           items={[
-            "Package com.arcade.games.yo, version 1.1.9, about 34 MB, from YonoArcade.com only.",
+            "Package com.arcade.games.yo, version 1.2.1 (code 121), 31.3 MB, from YonoArcade.com only (checked 23 December 2026).",
             "Runs on Android 5.0 and later; there is no iPhone version.",
             "Asks for 9 permissions, none for SMS, contacts, location, camera or storage.",
             "Signed with a self-issued \"lamislot\" certificate, valid since April 2020; it does not name the operator.",
@@ -91,7 +92,7 @@ export default function WhatsNewPage() {
       <ContentSection heading="“Yono Arcade 2026” claims we could not confirm">
         <BulletList
           items={[
-            "\"Version 10.320\" on an APK mod site: the official file is 1.1.9.",
+            "\"Version 10.320\" on an APK mod site: the official file was 1.1.9 in September and 1.2.1 in December.",
             "\"75+\" or \"60+\" games: the operator itself says \"25+\" and names 10.",
             "\"New 2026 version with bigger bonus\": bonus figures on download pages range from ₹41 to ₹700 and don't match the operator's own offers.",
             "An iOS version: there is no Yono Arcade app on the App Store.",
@@ -118,12 +119,12 @@ export default function WhatsNewPage() {
           {
             question: "What is the latest Yono Arcade version in 2026?",
             answer:
-              "Version 1.1.9 (code 119), uploaded to YonoArcade.com's download server on 18 September 2026 and still current on 28 September 2026.",
+              "Version 1.2.1 (code 121): the file on YonoArcade.com's download server is dated 11 December 2026, and it was still the one served on 23 December 2026. It replaced 1.1.9 (code 119).",
           },
           {
             question: "What's new in Yono Arcade 2026?",
             answer:
-              "The main changes: the Online Gaming Act banning online money games took effect on 1 May 2026, version 1.1.9 arrived in September, downloads are tagged per visitor, and several lookalike apps named Yono Arcade appeared on Google Play.",
+              "The main changes: the Online Gaming Act banning online money games took effect on 1 May 2026, version 1.1.9 arrived in September and 1.2.1 in December, downloads are tagged per visitor, and several lookalike apps named Yono Arcade appeared on Google Play.",
           },
           {
             question: "Is Yono Arcade 2026 on Google Play?",

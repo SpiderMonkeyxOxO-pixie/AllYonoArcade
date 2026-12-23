@@ -99,7 +99,7 @@ export default function YonoArcadeVsRummy91Page() {
         <p>
           From our own direct APK inspection, documented fully in the{" "}
           <Link href="/blog/yono-arcade-apk-review">APK guide</Link>: package name{" "}
-          <code>com.arcade.games.yo</code>, version 1.1.9, self-signed &quot;lamislot&quot;
+          <code>com.arcade.games.yo</code>, version 1.1.9 at the time (1.2.1 since December), self-signed &quot;lamislot&quot;
           certificate, Cocos2d-x engine, 9 non-sensitive permissions. We have not performed the
           equivalent direct technical inspection of Rummy 91&apos;s APK for this comparison, so we
           are not in a position to state whether its package identity, signer, or developer
@@ -163,7 +163,7 @@ export default function YonoArcadeVsRummy91Page() {
       <Callout tone="info" title="18+ responsible gaming">
         <p>
           Both apps center on real-money gameplay. This comparison is 18+ content. Whichever app
-          you choose, verify it independently and set a spending limit before you start.
+          you look at, verify it independently.
         </p>
       </Callout>
 

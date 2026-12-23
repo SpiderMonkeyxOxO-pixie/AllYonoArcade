@@ -99,8 +99,8 @@ export default function YonoArcadeVsClubInrPage() {
         <p>
           Everything we state about Yono Arcade here comes from our own direct technical review,
           laid out in full in the <Link href="/blog/yono-arcade-apk-review">APK guide</Link>:
-          package name <code>com.arcade.games.yo</code>, version 1.1.9 (code 119), approximately
-          34 MB, self-signed &quot;lamislot&quot; certificate, Cocos2d-x engine, 9 permissions with
+          package name <code>com.arcade.games.yo</code>, version 1.1.9 (code 119) and approximately
+          34 MB when inspected on 28 September 2026 (1.2.1 since December), self-signed &quot;lamislot&quot; certificate, Cocos2d-x engine, 9 permissions with
           none flagged sensitive (see our dedicated{" "}
           <Link href="/blog/yono-arcade-data-permissions">data permissions post</Link>), and a
           per-download channel/vid tag in the signing block consistent with referral/agent
@@ -160,8 +160,7 @@ export default function YonoArcadeVsClubInrPage() {
       <Callout tone="info" title="18+ responsible gaming">
         <p>
           Both apps involve real-money gameplay. This is 18+ content. Regardless of which app
-          you&apos;re evaluating, independently verify its identity and safety profile before
-          depositing anything, and set a spending limit in advance.
+          you&apos;re evaluating, independently verify its identity and safety profile.
         </p>
       </Callout>
 

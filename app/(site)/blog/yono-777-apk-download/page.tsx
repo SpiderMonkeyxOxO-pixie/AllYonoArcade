@@ -144,8 +144,7 @@ export default function Yono777ApkDownloadPage() {
 
       <Callout tone="info" title="18+ responsible gaming">
         <p>
-          This is 18+ real-money gaming content. Set a spending limit before you play anything, whatever the name
-          of the platform.
+          This is 18+ real-money gaming content.
         </p>
       </Callout>
 

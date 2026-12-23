@@ -106,7 +106,7 @@ export default function YonoArcadeTournamentModePage() {
         <p>
           Our own technical review, covered fully in the{" "}
           <Link href="/game-apk">APK guide</Link>, confirms the app&apos;s core
-          architecture: Cocos2d-x engine, package com.arcade.games.yo, version 1.1.9, and a game
+          architecture: Cocos2d-x engine, package com.arcade.games.yo (version 1.1.9 when inspected on 28 September 2026), and a game
           catalog that includes the titles documented in our{" "}
           <Link href="/all-games">all games list</Link> and specific guides like
           our <Link href="/blog/yono-arcade-slots-guide">slots</Link>,{" "}
@@ -154,8 +154,8 @@ export default function YonoArcadeTournamentModePage() {
       <Callout tone="info" title="18+ responsible gaming">
         <p>
           Tournament formats generally involve real-money entry fees or prize pools. This is 18+
-          content: if you enter any tournament feature, confirm the entry cost and terms in-app
-          first, and treat it as part of your overall gaming budget, not separate from it.
+          content, and online money games, tournaments included, have been banned across India
+          since 1 May 2026.
         </p>
       </Callout>
 

@@ -135,8 +135,8 @@ export default function RummyLudoNameMeaningPage() {
 
       <Callout tone="warning" title="18+ responsible gaming">
         <p>
-          This is real-money gaming content. Set a spending limit before you play anything, and
-          don&apos;t let search-driven hype override basic verification steps. Read our{" "}
+          This is real-money gaming content. Don&apos;t let search-driven hype override basic
+          verification steps. Read our{" "}
           <Link href="/disclaimer">disclaimer</Link>.
         </p>
       </Callout>

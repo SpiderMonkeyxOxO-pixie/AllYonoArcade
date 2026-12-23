@@ -400,7 +400,7 @@ export const BLOG_PILLARS: BlogPillar[] = [
     slug: "/blog/yono-arcade-apk-review",
     title: "Yono Arcade APK Review: Package, Version, Signer",
     description:
-      "We inspected the official Yono Arcade APK: package name, version 1.1.9, the \"lamislot\" signing certificate, its 9 permissions and the per-download tracking tag.",
+      "We inspected the official Yono Arcade APK: package name, version 1.2.1 (re-checked 23 Dec 2026), the \"lamislot\" signing certificate, its 9 permissions and the per-download tracking tag.",
     icon: "shield",
     image: "/images/guides/yono-arcade-apk-review.webp",
     keyword: "yono arcade apk",

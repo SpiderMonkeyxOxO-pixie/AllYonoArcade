@@ -193,7 +193,7 @@ export default function YonoArcadeReferAndEarnPage() {
           {
             question: "Should I refer people to earn money?",
             answer:
-              "Only if you're transparent with them about the program and your interest in it, and only within whatever budget guidance you'd give them anyway as an 18+ activity.",
+              "No. Referring people to an online money game is a form of promoting it, and advertising online money games has been an offence in India since 1 May 2026.",
           },
         ]}
       />

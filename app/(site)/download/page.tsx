@@ -11,7 +11,7 @@ import GuideImage from "../../components/sections/GuideImage";
 import ScheduledLink from "../../components/sections/ScheduledLink";
 import Reveal from "../../components/sections/Reveal";
 import { DownloadIcon, ExternalLinkIcon } from "../../components/icons/Icons";
-import { LAW_SENTENCE, OPERATOR_CHECKED } from "../../lib/legal";
+import { LAW_SENTENCE } from "../../lib/legal";
 import { YONO_ARCADE_REFERRAL_URL, REFERRAL_REL } from "../../lib/platforms";
 
 // Re-render hourly so links to scheduled posts switch on after they publish.
@@ -35,7 +35,7 @@ export default function DownloadPage() {
       <PageHeader
         eyebrow="Download"
         title="Yono Arcade Download APK"
-        answer={`The official Yono Arcade APK comes only from YonoArcade.com. It is not on Google Play or the App Store. On ${OPERATOR_CHECKED} its download button served version 1.1.9 (package com.arcade.games.yo, about 34 MB). Apps named "Yono Arcade" on Google Play are other developers' apps.`}
+        answer={`The official Yono Arcade APK comes only from YonoArcade.com. It is not on Google Play or the App Store. On 23 December 2026 its download file was version 1.2.1 (package com.arcade.games.yo, 31.3 MB). Apps named "Yono Arcade" on Google Play are other developers' apps.`}
       />
 
       <RelatedLinks />
@@ -64,8 +64,9 @@ export default function DownloadPage() {
 
       <ContentSection heading="What happens when you tap Download on YonoArcade.com">
         <p>
-          We traced the official download on 28 September 2026. It works differently from a normal
-          file link:
+          We traced the official download on 28 September 2026, and on 23 December 2026 the page
+          still used the same script and &quot;Wait For Apk&quot; button. It works differently from
+          a normal file link:
         </p>
         <ComparisonTable
           headers={["Step", "What happens", "What it means for you"]}
@@ -87,8 +88,8 @@ export default function DownloadPage() {
         <BulletList
           items={[
             "After installing, open Settings → Apps → Yono Arcade → App details. The package name should be com.arcade.games.yo.",
-            "The version should be 1.1.9 or newer (1.1.9 was current on 28 September 2026).",
-            "The download should be about 34 MB. A file of 47 MB or 77 MB is a different build or a different app.",
+            "The version should be 1.2.1 or newer. YonoArcade.com's file was 1.2.1 (code 121) on 23 December 2026; before that, 1.1.9 was current on 28 September 2026.",
+            "The file YonoArcade.com served on 23 December 2026 was 31,339,806 bytes (31.3 MB; some browsers show 29.9 MB). Sizes change between builds, so a very different size is a reason to check the package name and signer, not proof on its own.",
             "Future updates must install over it without uninstalling. A signature error means the update came from someone else.",
           ]}
         />
@@ -153,7 +154,7 @@ export default function DownloadPage() {
           {
             question: "What is the latest Yono Arcade APK version?",
             answer:
-              "Version 1.1.9 (code 119), about 34 MB, was served by YonoArcade.com on 28 September 2026.",
+              "Version 1.2.1 (code 121), 31.3 MB, was the file YonoArcade.com served on 23 December 2026; the file on its download server is dated 11 December 2026. Before that, version 1.1.9 (code 119) was current on 28 September 2026.",
           },
           {
             question: "Why does the Yono Arcade download button say Wait For Apk?",

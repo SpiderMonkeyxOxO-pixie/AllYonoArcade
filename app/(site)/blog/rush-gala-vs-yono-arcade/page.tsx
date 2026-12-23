@@ -158,8 +158,8 @@ export default function RushGalaVsYonoArcadePage() {
           For Rush Gala: the package name, permission list, and signing certificate haven&apos;t
           been through the same technical check this site runs on Yono Arcade, and it isn&apos;t
           yet confirmed whether all four games are live at launch or still rolling out. For Yono
-          Arcade: the official file is package com.arcade.games.yo, version 1.1.9, about 34 MB,
-          checked 28 September 2026 &mdash; that part is confirmed &mdash; but the exact scope
+          Arcade: the official file is package com.arcade.games.yo, version 1.2.1, 31.3 MB,
+          checked 23 December 2026 &mdash; that part is confirmed &mdash; but the exact scope
           behind the &ldquo;25+ games&rdquo; claim, beyond the ten named, hasn&apos;t been
           itemized. Neither gap is a red flag by itself. It means neither app&apos;s claims have
           been checked against an installed build in every respect yet.

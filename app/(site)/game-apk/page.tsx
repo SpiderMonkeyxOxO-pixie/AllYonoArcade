@@ -35,7 +35,7 @@ export default function GameApkPage() {
       <PageHeader
         eyebrow="Game APK"
         title="Yono Arcade Games All APK"
-        answer={`All Yono Arcade games come inside one APK: there are no separate APKs for Rummy, Crash, Roulette or the other games. On ${OPERATOR_CHECKED} the official file from YonoArcade.com was package com.arcade.games.yo, version 1.1.9, about 34 MB. An "all APK list" is a different thing: a list of other Yono-family apps, each with its own APK.`}
+        answer={`All Yono Arcade games come inside one APK: there are no separate APKs for Rummy, Crash, Roulette or the other games. On 23 December 2026 the official file from YonoArcade.com was package com.arcade.games.yo, version 1.2.1, 31.3 MB. An "all APK list" is a different thing: a list of other Yono-family apps, each with its own APK.`}
       />
 
       <RelatedLinks />
@@ -74,8 +74,8 @@ export default function GameApkPage() {
           headers={["Detail", "Official Yono Arcade APK", "How to check"]}
           rows={[
             ["Package name", "com.arcade.games.yo", "Settings → Apps → Yono Arcade → App details"],
-            ["Version", "1.1.9 (code 119)", "Same screen"],
-            ["Size", "About 34 MB", "Shown by your browser's download"],
+            ["Version", "1.2.1 (code 121) on 23 Dec 2026", "Same screen"],
+            ["Size", "31.3 MB (some browsers show 29.9 MB) on 23 Dec 2026", "Shown by your browser's download"],
             ["Source", "YonoArcade.com only", "Not on Google Play or the App Store"],
             ["Android", "5.0 and later", "Settings → About phone"],
           ]}
@@ -106,7 +106,7 @@ export default function GameApkPage() {
         <ComparisonTable
           headers={["Claim seen elsewhere", "What the official source shows", "Verdict"]}
           rows={[
-            ["\"Version 10.320\"", "Version 1.1.9", "Not an official version"],
+            ["\"Version 10.320\"", "Version 1.1.9 (1.2.1 on 23 Dec 2026)", "Not an official version"],
             ["\"75+ games\" / \"60+ games\"", "The operator says \"25+ games\" and names 10", "Inflated or unverified"],
             ["Sign-up bonus of ₹41 to ₹700", "The operator advertises different offers on its own site", "Unverified; varies by page"],
             ["\"Official APK\" hosted on the page", "The operator distributes only from YonoArcade.com", "A copy, at best"],
@@ -144,7 +144,7 @@ export default function GameApkPage() {
           {
             question: "Is there a Yono Arcade games all APK?",
             answer:
-              "Yes, in the sense that one APK contains every game. The official file from YonoArcade.com (package com.arcade.games.yo, version 1.1.9 on 28 September 2026) includes all Yono Arcade games; there are no separate game APKs.",
+              "Yes, in the sense that one APK contains every game. The official file from YonoArcade.com (package com.arcade.games.yo, version 1.2.1 on 23 December 2026) includes all Yono Arcade games; there are no separate game APKs.",
           },
           {
             question: "What is the Yono Arcade all APK list?",
@@ -154,7 +154,7 @@ export default function GameApkPage() {
           {
             question: "What is the Yono Arcade official APK version?",
             answer:
-              "Version 1.1.9 (code 119), about 34 MB, served by YonoArcade.com on 28 September 2026. Claims like version 10.320 on other sites don't match the official file.",
+              "Version 1.2.1 (code 121), 31.3 MB, served by YonoArcade.com on 23 December 2026 (1.1.9 before that). Claims like version 10.320 on other sites don't match the official file.",
           },
           {
             question: "Can I download the Yono Arcade all APK on iOS?",

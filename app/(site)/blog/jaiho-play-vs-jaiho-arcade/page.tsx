@@ -271,8 +271,8 @@ export default function JaihoPlayVsJaihoArcadePage() {
       />
 
       <div className="mx-auto max-w-[760px] px-4 sm:px-6 pb-10 text-[12.5px] text-[var(--color-ink-400)]">
-        18+ only. Online games involving money carry financial risk and may be restricted where you
-        live. Play responsibly. AllYonoArcade is informational and not affiliated with any app.
+        18+ only. Online money games have been banned across India since 1 May 2026, and they
+        carry financial risk. AllYonoArcade is informational and not affiliated with any app.
         Download links on this page are referral links and may earn a commission.
       </div>
     </>

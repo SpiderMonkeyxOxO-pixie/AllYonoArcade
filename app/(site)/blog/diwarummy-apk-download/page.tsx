@@ -130,10 +130,9 @@ export default function DiwaRummyApkDownloadPage() {
           terms, support, or payout behavior work the same way &mdash; each listing has to be checked on its own.
         </p>
         <p>
-          Separately, rummy as a card format is widely treated in India as a game of skill rather than pure chance,
-          a classification that&apos;s been upheld in various legal contexts for rummy specifically. That distinction
-          is about the game format, not about any individual app&apos;s legitimacy, and it doesn&apos;t change this
-          site&apos;s standard 18+ and responsible-gaming disclosure below.
+          Courts have long treated rummy as a game of skill, but that no longer matters for money play: since
+          1 May 2026 the Online Gaming Act, 2025 bans online money games across India, whether they are based on
+          skill or chance.
         </p>
       </ContentSection>
 
@@ -150,8 +149,7 @@ export default function DiwaRummyApkDownloadPage() {
 
       <Callout tone="info" title="18+ responsible gaming">
         <p>
-          This is 18+ real-money gaming content. Set a spending limit before you play anything, whatever the name
-          of the platform.
+          This is 18+ real-money gaming content.
         </p>
       </Callout>
 
@@ -170,7 +168,7 @@ export default function DiwaRummyApkDownloadPage() {
           {
             question: "Is rummy legal in India?",
             answer:
-              "Rummy is widely treated as a game of skill in India, a classification upheld in various legal contexts for the format itself. That's separate from any individual app's verification status, which is why our 18+ disclosure still applies regardless.",
+              "Not for money online. Rummy has long been treated as a game of skill, but since 1 May 2026 the Online Gaming Act, 2025 bans online money games across India, skill or chance.",
           },
           {
             question: "Is there a promo code for DiwaRummy?",

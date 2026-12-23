@@ -139,8 +139,8 @@ export default function AllGamesPage() {
       <ContentSection heading="Is there a Yono Arcade old version APK?">
         <p>
           No archived old-version APK. YonoArcade.com does not offer a version history or older
-          builds to download — the only version we&apos;ve independently confirmed is the current
-          one: build 1.1.9 (code 119), uploaded 18 September 2026, package{" "}
+          builds to download. On 23 December 2026 it served build 1.2.1 (code 121), a file dated
+          11 December 2026 that replaced 1.1.9 (code 119); package{" "}
           <code>com.arcade.games.yo</code>, signed with the &quot;lamislot&quot; certificate. There
           is no iOS app as of 28 September 2026. See our{" "}
           <Link href="/blog/yono-arcade-old-version-apk">full old-version APK write-up</Link> for

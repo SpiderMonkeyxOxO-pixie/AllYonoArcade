@@ -12,12 +12,13 @@ import { requirePublished } from "../../../lib/schedule";
 import ScheduledLink from "../../../components/sections/ScheduledLink";
 
 const TITLE = "Yono Arcade Old Version APK: Should You Install One?";
-const META_TITLE = "Yono Arcade Old Version APK: Latest vs Old, and the Risks";
+const META_TITLE = "Yono Arcade Old Version APK: 1.1.9 vs 1.2.1, and the Risks";
 const DESCRIPTION =
-  "Looking for a Yono Arcade old version APK? The current version, why older builds fail or can't be installed, and how to tell a genuine older file from a repackaged one.";
+  "Yono Arcade old version APK: the versions we have checked (1.1.9 in September, 1.2.1 since December 2026), why older builds fail, and how to spot a repackaged file.";
 const URL = "https://allyonoarcade.com/blog/yono-arcade-old-version-apk";
 const IMAGE = "https://allyonoarcade.com/images/guides/yono-arcade-latest-version-vs-old-version.webp";
 const PUBLISHED = "2026-10-01";
+const MODIFIED = "2026-12-23";
 
 export const dynamic = "force-dynamic";
 
@@ -43,7 +44,7 @@ const ARTICLE_SCHEMA = {
     logo: { "@type": "ImageObject", url: "https://allyonoarcade.com/logo.png" },
   },
   datePublished: PUBLISHED,
-  dateModified: PUBLISHED,
+  dateModified: MODIFIED,
   mainEntityOfPage: { "@type": "WebPage", "@id": URL },
 };
 
@@ -67,11 +68,11 @@ export default function YonoArcadeOldVersionPage() {
       <PageHeader
         eyebrow="Versions"
         title={TITLE}
-        answer={"Usually not. YonoArcade.com offers only its current build (version 1.1.9 on 28 September 2026) and no archive of older versions, so an \"old version APK\" always comes from a third-party site. Older builds may be refused by the app's servers, can't be installed over a newer one, and are easy to repackage."}
+        answer={"Usually not. YonoArcade.com offers only its current build and no archive. On 23 December 2026 that was version 1.2.1, which replaced 1.1.9, so a 1.1.9 file is now the old version. Any old version APK comes from a third-party site. Older builds may be refused by the app's servers, can't be installed over a newer one, and are easy to repackage."}
       />
 
       <div className="mx-auto max-w-[760px] px-4 sm:px-6 -mt-2 mb-2 text-[12.5px] text-[var(--color-ink-400)]">
-        Published: October 1, 2026 · Version details from the APK served by YonoArcade.com on September 28, 2026
+        Published: October 1, 2026 · Updated: December 23, 2026 · Version details from the APK files served by YonoArcade.com on September 28 and December 23, 2026
       </div>
 
       <RelatedLinks />
@@ -82,12 +83,29 @@ export default function YonoArcadeOldVersionPage() {
         className="mx-auto max-w-[760px] px-4 sm:px-6 mt-2"
       />
 
-      <ContentSection heading="The current version">
+      <ContentSection heading="The versions we have checked">
+        <p>
+          YonoArcade.com publishes no changelog or version list. This table only lists the files we
+          downloaded from it ourselves and read with standard APK tools (not installed).
+        </p>
         <ComparisonTable
-          headers={["Detail", "Current build", "How to check yours"]}
+          headers={["Version", "File on YonoArcade.com's server", "Seen by us"]}
           rows={[
-            ["Version", "1.1.9 (code 119)", "Settings → Apps → Yono Arcade → App details"],
-            ["Uploaded", "18 September 2026", "Not shown on the phone; compare the version number"],
+            ["1.1.9 (code 119)", "Dated 18 September 2026, 35,790,365 bytes", "28 September 2026"],
+            ["1.2.1 (code 121)", "Dated 11 December 2026, 31,339,806 bytes (31.3 MB)", "23 December 2026"],
+          ]}
+        />
+        <p>
+          Both files have the same package name, <code>com.arcade.games.yo</code>, the same
+          &quot;lamislot&quot; signing certificate, the same 9 permissions and the same minimum
+          Android version (5.0). We did not see a version 1.2.0 (code 120) and can&apos;t say
+          whether one was released. We also can&apos;t say what changed inside the app, because the
+          operator doesn&apos;t publish release notes.
+        </p>
+        <ComparisonTable
+          headers={["Detail", "Current build (23 Dec 2026)", "How to check yours"]}
+          rows={[
+            ["Version", "1.2.1 (code 121)", "Settings → Apps → Yono Arcade → App details"],
             ["Package name", "com.arcade.games.yo", "Same App details screen"],
             ["Signer", "\"lamislot\" certificate", "An update signed by anyone else won't install"],
             ["Minimum Android", "Android 5.0", "Settings → About phone → Android version"],
@@ -99,10 +117,23 @@ export default function YonoArcadeOldVersionPage() {
         </p>
       </ContentSection>
 
+      <ContentSection heading="If you still have 1.1.9">
+        <p>
+          Version 1.2.1 has the same signer as 1.1.9 and a higher version code, so it should
+          install over 1.1.9 as a normal update without uninstalling. We did not install it to
+          confirm. If the update fails with a signature error, the 1.2.1 file you have did not come
+          from the same source.
+        </p>
+        <p>
+          Going the other way is not possible without uninstalling: Android won&apos;t install 1.1.9
+          over 1.2.1.
+        </p>
+      </ContentSection>
+
       <ContentSection heading="Why people look for an old version">
         <BulletList
           items={[
-            "The new version won't install on an old phone. Version 1.1.9 supports Android 5.0 and later, so this is rarely the real cause; see our not-installing guide.",
+            "The new version won't install on an old phone. Versions 1.1.9 and 1.2.1 both support Android 5.0 and later, so this is rarely the real cause; see our not-installing guide.",
             "An update broke something (crashes, endless loading). Clearing the cache or reinstalling the current build usually fixes it.",
             "A claim that an older version \"pays more\" or has \"better luck\". In real-money apps like this, results and balances are handled on the operator's servers, not decided by the version on your phone.",
           ]}
@@ -170,7 +201,7 @@ export default function YonoArcadeOldVersionPage() {
           {
             question: "What is the latest Yono Arcade version?",
             answer:
-              "Version 1.1.9 (code 119) was the build YonoArcade.com served on 28 September 2026, uploaded on 18 September 2026.",
+              "Version 1.2.1 (code 121) was the build YonoArcade.com served on 23 December 2026, in a file dated 11 December 2026. It replaced 1.1.9 (code 119), which was current on 28 September 2026.",
           },
           {
             question: "Where can I download a Yono Arcade old version APK?",
@@ -181,6 +212,11 @@ export default function YonoArcadeOldVersionPage() {
             question: "Why does my old Yono Arcade version say update required?",
             answer:
               "Apps like this stop accepting outdated builds on their servers. Install the current version from YonoArcade.com.",
+          },
+          {
+            question: "Is Yono Arcade 1.1.9 an old version now?",
+            answer:
+              "Yes. 1.1.9 (code 119) was current on 28 September 2026. On 23 December 2026 YonoArcade.com served 1.2.1 (code 121), signed with the same certificate.",
           },
           {
             question: "Can I install an older Yono Arcade version over a newer one?",

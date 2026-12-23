@@ -62,8 +62,8 @@ export default function AviatorGuidePage() {
         <ComparisonTable
           headers={["Search", "What you'll actually find", "Checked"]}
           rows={[
-            ["\"Yono Aviator APK\"", "No separate app. The Crash game is part of the Yono Arcade APK (com.arcade.games.yo, v1.1.9)", "YonoArcade.com"],
-            ["\"Yono Aviator APK latest version\"", "The latest version is Yono Arcade's: 1.1.9", "28 Sep 2026"],
+            ["\"Yono Aviator APK\"", "No separate app. The Crash game is part of the Yono Arcade APK (com.arcade.games.yo)", "YonoArcade.com"],
+            ["\"Yono Aviator APK latest version\"", "The latest version is Yono Arcade's: 1.2.1", "23 Dec 2026"],
             ["Google Play \"yono aviator\"", "No app by that name; a lookalike \"Yono Arcade\" and unrelated Aviator apps", "28 Sep 2026"],
           ]}
         />
@@ -121,7 +121,7 @@ export default function AviatorGuidePage() {
           {
             question: "What is the latest Yono Aviator version?",
             answer:
-              "The Crash game updates with Yono Arcade itself; version 1.1.9 was current on 28 September 2026.",
+              "The Crash game updates with Yono Arcade itself; version 1.2.1 was current on 23 December 2026.",
           },
           {
             question: "Does Aviator predictor v4.0 APK work?",

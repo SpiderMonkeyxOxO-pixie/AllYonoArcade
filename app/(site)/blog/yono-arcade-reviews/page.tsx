@@ -154,7 +154,7 @@ export default function YonoArcadeReviewsPage() {
         <p>
           This app centers on real-money gameplay. Reviews that minimize financial risk or promise
           guaranteed outcomes are not trustworthy by definition. This is 18+ content; read reviews
-          critically and gamble, if at all, within a budget you&apos;ve set in advance.
+          critically.
         </p>
       </Callout>
 

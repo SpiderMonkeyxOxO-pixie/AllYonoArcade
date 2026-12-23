@@ -57,7 +57,7 @@ export default function WithdrawalDepositGuidePage() {
             ["Deposit bonus", "\"5% Bonus on every Add Cash up to ₹100,000\"", "Bonus money usually can't be withdrawn directly"],
             ["PAN", "A valid PAN is required for wins that attract TDS", "No PAN, no payout on those wins"],
             ["TDS", "30% TDS on winnings over ₹10,000 in a single game", "See the tax note below"],
-            ["Forfeiture", "Can forfeit winnings if required details aren't provided", "Read before depositing anything"],
+            ["Forfeiture", "Can forfeit winnings if required details aren't provided", "Winnings can be lost on a technicality"],
           ]}
         />
         <p>

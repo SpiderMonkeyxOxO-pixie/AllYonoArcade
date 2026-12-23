@@ -104,8 +104,9 @@ export default function YonoArcadePlusApkPage() {
           Plus&quot; exists as a distinct, developer-issued release. What we have verified, from
           our own technical review covered in our{" "}
           <Link href="/blog/yono-arcade-apk-review">APK guide</Link>, is the standard app&apos;s
-          package identity: package name <code>com.arcade.games.yo</code>, version 1.1.9 (code
-          119), roughly 34 MB, signed with a self-signed certificate nicknamed &quot;lamislot.&quot;
+          package identity: package name <code>com.arcade.games.yo</code>, signed with a
+          self-signed certificate nicknamed &quot;lamislot.&quot; The version was 1.1.9 (code 119)
+          on 28 September 2026 and 1.2.1 (code 121), 31.3 MB, on 23 December 2026.
           If a file calling itself &quot;Plus&quot; shares that exact package name and a related
           signing lineage, it is very likely the same app under a different marketing wrapper. If
           the package name is different entirely, you are not looking at the same app at all
@@ -155,9 +156,8 @@ export default function YonoArcadePlusApkPage() {
 
       <Callout tone="info" title="18+ responsible gaming">
         <p>
-          This app involves real-money play once you&apos;re inside it. AllYonoArcade is an 18+,
-          responsible-gaming-focused information resource. If you choose to play, set limits
-          before you start and treat any money involved as entertainment spend, not income.
+          This app involves real-money play once you&apos;re inside it. AllYonoArcade is an 18+
+          information resource. Online money games have been banned across India since 1 May 2026.
         </p>
       </Callout>
 

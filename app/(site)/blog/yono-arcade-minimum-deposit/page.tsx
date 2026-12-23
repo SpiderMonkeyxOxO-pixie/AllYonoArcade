@@ -137,20 +137,10 @@ export default function YonoArcadeMinimumDepositPage() {
         </p>
       </ContentSection>
 
-      <ContentSection heading="A practical note on deposit minimums and budgeting">
-        <p>
-          A low minimum deposit makes an app easy to try, but it can also make it easy to deposit
-          repeatedly in small amounts without feeling the cumulative total. If you&apos;re tracking
-          your own spending, total what you&apos;ve deposited over a week or month rather than
-          judging each individual deposit against the minimum threshold alone.
-        </p>
-      </ContentSection>
-
       <Callout tone="info" title="18+ responsible gaming">
         <p>
           This app involves real-money deposits for gameplay. This content is intended for an 18+
-          audience. Set a total spending limit before you deposit anything, and treat the minimum
-          deposit figure as a floor, not a target.
+          audience.
         </p>
       </Callout>
 

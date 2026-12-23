@@ -17,6 +17,7 @@ const DESCRIPTION =
 const URL = "https://allyonoarcade.com/blog/yono-arcade-not-opening-not-installing";
 const IMAGE = "https://allyonoarcade.com/images/guides/yono-arcade-not-opening-not-installing.webp";
 const PUBLISHED = "2026-10-02";
+const MODIFIED = "2026-12-23";
 
 export const dynamic = "force-dynamic";
 
@@ -42,7 +43,7 @@ const ARTICLE_SCHEMA = {
     logo: { "@type": "ImageObject", url: "https://allyonoarcade.com/logo.png" },
   },
   datePublished: PUBLISHED,
-  dateModified: PUBLISHED,
+  dateModified: MODIFIED,
   mainEntityOfPage: { "@type": "WebPage", "@id": URL },
 };
 
@@ -70,7 +71,7 @@ export default function YonoArcadeNotOpeningPage() {
       />
 
       <div className="mx-auto max-w-[760px] px-4 sm:px-6 -mt-2 mb-2 text-[12.5px] text-[var(--color-ink-400)]">
-        Published: October 2, 2026 · Based on the Yono Arcade 1.1.9 APK served by YonoArcade.com on September 28, 2026
+        Published: October 2, 2026 · Based on the Yono Arcade 1.1.9 APK served by YonoArcade.com on September 28, 2026 · Version and size re-checked December 23, 2026 (1.2.1)
       </div>
 
       <RelatedLinks />
@@ -86,7 +87,7 @@ export default function YonoArcadeNotOpeningPage() {
           items={[
             "Android 5.0 or later (the current build targets Android 15).",
             "An ARM phone (arm64-v8a or armeabi-v7a). Almost all Android phones qualify; some emulators and Chromebooks don't.",
-            "About 34 MB for the download, plus free space for installing and for game content. Keep at least 200 MB free to be safe.",
+            "About 31 MB for the download (version 1.2.1, 23 December 2026), plus free space for installing and for game content. Keep at least 200 MB free to be safe.",
             "Permission for your browser or file manager to install apps (\"Install unknown apps\").",
           ]}
         />
@@ -175,7 +176,7 @@ export default function YonoArcadeNotOpeningPage() {
           },
           {
             question: "What Android version does Yono Arcade need?",
-            answer: "Android 5.0 or later, for version 1.1.9 served on 28 September 2026.",
+            answer: "Android 5.0 or later, for version 1.1.9 (28 September 2026) and version 1.2.1 (23 December 2026).",
           },
         ]}
       />

@@ -30,7 +30,7 @@ export default function DisclaimerPage() {
       <PageHeader
         eyebrow="Disclaimer"
         title="Disclaimer"
-        answer="Last Updated: July 22, 2026. This Disclaimer applies to every visitor and user of the AllYonoArcade website, including its game directory, download guides, APK-related information, promo-code pages, safety reviews, platform comparisons, blog articles, images, links and other published materials."
+        answer="Last Updated: December 23, 2026. This Disclaimer applies to every visitor and user of the AllYonoArcade website, including its game directory, download guides, APK-related information, promo-code pages, safety reviews, platform comparisons, blog articles, images, links and other published materials."
       />
 
       <RelatedLinks />
@@ -541,8 +541,9 @@ export default function DisclaimerPage() {
           every feature or activity offered through it is legally permitted there.
         </p>
         <p>
-          Users are responsible for checking whether an application, game, promotion, purchase or
-          paid feature is permitted in their State or Union Territory. AllYonoArcade does not
+          Since 1 May 2026, the Promotion and Regulation of Online Gaming Act, 2025 has banned online
+          money games across India, whether they are based on skill or chance, and advertising them
+          is also an offence. This applies in every State and Union Territory. AllYonoArcade does not
           guarantee that every application or feature discussed on the website is available or
           legally accessible throughout India.
         </p>

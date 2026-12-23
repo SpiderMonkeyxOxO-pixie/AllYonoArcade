@@ -77,8 +77,7 @@ export default function SafetyPage() {
       <ContentSection heading="3. If money is involved">
         <BulletList
           items={[
-            "Guaranteed-win or guaranteed-return language is a hard red flag for any real-money game — legitimate skill/chance games don't promise outcomes.",
-            "Withdrawal problems reported by other users (search the app name plus \"withdrawal\") are worth weighing before you deposit anything.",
+            "Guaranteed-win or guaranteed-return language is a hard red flag for any real-money game — honest skill or chance games don't promise outcomes.",
             `${LAW_SENTENCE} ${LAW_STATES}`,
           ]}
         />

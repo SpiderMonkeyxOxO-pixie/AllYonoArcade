@@ -173,8 +173,8 @@ export default function YonoArcadeOnlinePage() {
       <Callout tone="info" title="18+ responsible gaming">
         <p>
           This app involves real-money features regardless of how you access it. This content is
-          intended for 18+ audiences; play within a budget and treat any &quot;no install&quot;
-          shortcut claim as a reason for more scrutiny, not less.
+          intended for 18+ audiences. Treat any &quot;no install&quot; shortcut claim as a reason
+          for more scrutiny, not less.
         </p>
       </Callout>
 

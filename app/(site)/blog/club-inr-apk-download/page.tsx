@@ -148,8 +148,7 @@ export default function ClubInrApkDownloadPage() {
 
       <Callout tone="info" title="18+ responsible gaming">
         <p>
-          This is 18+ real-money gaming content. Set a spending limit before you play anything, regardless of how
-          long a platform has been live.
+          This is 18+ real-money gaming content.
         </p>
       </Callout>
 

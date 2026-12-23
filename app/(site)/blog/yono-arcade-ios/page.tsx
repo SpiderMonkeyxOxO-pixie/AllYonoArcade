@@ -155,8 +155,8 @@ export default function YonoArcadeIosPage() {
       <Callout tone="info" title="18+ responsible gaming">
         <p>
           If and when you do access the Android app, remember it involves real-money features.
-          This is an 18+ topic; treat any gaming activity as entertainment, not a financial
-          strategy, and set a budget before you play.
+          This is an 18+ topic, and online money games have been banned across India since
+          1 May 2026.
         </p>
       </Callout>
 

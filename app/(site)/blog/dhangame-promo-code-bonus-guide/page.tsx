@@ -163,13 +163,12 @@ export default function DhanGamePromoGuidePage() {
             <>
               Join <a href="https://t.me/OfficialAllYonoArcade" target="_blank" rel="nofollow noopener noreferrer">@OfficialAllYonoArcade</a> on Telegram for new promo codes as they're released.
             </>,
-            "Decide your own spending limit before you start, independent of whatever welcome bonus is being advertised.",
             "If you're new to this category of app generally, read our Safety Review first — the same checklist applies here as everywhere else in this catalogue.",
           ]}
         />
       </ContentSection>
 
-      <ContentSection heading="Before you play">
+      <ContentSection heading="Things to check">
         <p>
           Everything above reflects what we've verified so far — treat any figure as subject to
           change until we can re-confirm it, the same standard we hold every other listing on this
@@ -177,7 +176,7 @@ export default function DhanGamePromoGuidePage() {
         </p>
         <BulletList
           items={[
-            "Real-money gaming legality in India is set at the state level and changes over time — confirm your own state's current rules before depositing anything.",
+            "Online money games have been banned across India since 1 May 2026, whatever the state; a bonus offer doesn't change that.",
             "A welcome bonus or promo code should never require an upfront payment to \"unlock\" — that pattern is a scam red flag regardless of which app it's attached to.",
             "Check the permissions requested on install and the publisher name on the store listing before installing anything, same as any other app in this family.",
           ]}

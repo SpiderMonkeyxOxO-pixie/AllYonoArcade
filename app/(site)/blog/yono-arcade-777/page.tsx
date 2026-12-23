@@ -160,8 +160,7 @@ export default function YonoArcade777Page() {
       <Callout tone="info" title="18+ responsible gaming">
         <p>
           Whichever product &quot;777&quot; turns out to point to, if it involves real-money play,
-          apply the same standard: verify the operator, verify the app identity, and only play
-          within a budget you&apos;ve set in advance. This is 18+ content, and an unverified app
+          apply the same standard: verify the operator and verify the app identity. This is 18+ content, and an unverified app
           name is exactly the kind of situation where caution costs you nothing and carelessness
           can cost you real money.
         </p>

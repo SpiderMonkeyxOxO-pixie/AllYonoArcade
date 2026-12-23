@@ -136,8 +136,7 @@ export default function SpinRummyApkDownloadPage() {
 
       <Callout tone="info" title="18+ responsible gaming">
         <p>
-          This is 18+ real-money gaming content. Set a spending limit before you play anything, regardless of how
-          new a platform is.
+          This is 18+ real-money gaming content.
         </p>
       </Callout>
 

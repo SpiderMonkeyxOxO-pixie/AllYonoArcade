@@ -144,8 +144,9 @@ export default function YonoArcadeAgentApkPage() {
               <Link href="/blog/yono-arcade-data-permissions">data permissions post</Link>.
             </>,
             <>
-              Compare the file size against the known ~34 MB baseline &mdash; a wildly different
-              size is a signal something was added or stripped.
+              Compare the file size with the current official file (31.3 MB for version 1.2.1 on
+              23 December 2026) &mdash; a very different size for the same version is a signal
+              something was added or stripped.
             </>,
             <>
               When in doubt, go to YonoArcade.com directly rather than using a third-party agent
@@ -174,8 +175,7 @@ export default function YonoArcadeAgentApkPage() {
       <Callout tone="info" title="18+ responsible gaming">
         <p>
           Agent programs exist to funnel players toward real-money gameplay. This is 18+ content.
-          Don&apos;t let a referral incentive &mdash; yours or someone else&apos;s &mdash; push you
-          into spending beyond a budget you set before you started.
+          Online money games have been banned across India since 1 May 2026.
         </p>
       </Callout>
 
