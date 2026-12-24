@@ -132,7 +132,8 @@ export default function YonoArcadePlusApkPage() {
             <>
               Look at the signing certificate fingerprint if your tool exposes it. A completely
               different signer is a strong signal you&apos;re dealing with an unrelated, possibly
-              unsafe, file.
+              unsafe, file. A matching one only narrows it down, because{" "}
+              <Link href="/alternatives">27 other apps</Link> use the same certificate.
             </>,
             <>
               Treat the source site the same way you&apos;d treat any unknown download page &mdash;

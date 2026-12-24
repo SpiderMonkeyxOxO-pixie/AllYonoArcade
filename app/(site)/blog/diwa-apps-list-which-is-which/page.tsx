@@ -283,7 +283,7 @@ export default function DiwaAppsListPage() {
             <Link href="/blog/diwax-apk-download">DiwaX</Link>
           </li>
           <li>
-            <Link href="/blog/goodslots-apk-download">Goodslots</Link>
+            <Link href="/all-games/goodslots">Goodslots</Link>
           </li>
         </ul>
       </ContentSection>

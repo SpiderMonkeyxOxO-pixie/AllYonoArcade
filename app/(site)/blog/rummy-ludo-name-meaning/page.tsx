@@ -94,11 +94,11 @@ export default function RummyLudoNameMeaningPage() {
         <p>
           Rummy Ludo is grouped with the rummy-format apps already tracked on this site, alongside
           names like{" "}
-          <Link href="/blog/money-rummy-apk-download">Money Rummy</Link>,{" "}
-          <Link href="/blog/vip-rummy-apk-download">VIP Rummy</Link>, and Win Rummy. Each of those has
-          a separate publisher and its own download link — being in the same category
-          doesn&apos;t mean shared ownership, and a similar name or icon style between two apps in
-          this network is not evidence either way.
+          <Link href="/all-games/money-rummy">Money Rummy</Link>,{" "}
+          <Link href="/all-games/vip-rummy">VIP Rummy</Link>, and Win Rummy. Each of
+          those is a separate install with its own download site, though all three were{" "}
+          <Link href="/alternatives">signed with the same key</Link> when we checked on 24 December
+          2026. We haven&apos;t checked a Rummy Ludo file.
         </p>
       </ContentSection>
 

@@ -11,6 +11,7 @@ import { PLATFORMS, PLAY_CHECKED, REFERRAL_REL, getPlatform, targetKeyword, isIn
 import ComparisonTable from "../../../components/sections/ComparisonTable";
 import { getPromoCodes, findPromoEntry } from "../../../lib/promo-codes";
 import { LAW_SENTENCE } from "../../../lib/legal";
+import { APK_CHECKED, getApkCheck } from "../../../lib/apk-checks";
 import RelatedLinks from "../../../components/sections/RelatedLinks";
 import ComingSoonCard from "../../../components/sections/ComingSoonCard";
 
@@ -74,7 +75,8 @@ export default async function PlatformPage({
     ["Afternoon", promo?.afternoon ?? null],
     ["Evening", promo?.evening ?? null],
   ];
-  const host = hostOf(platform.downloadUrl);
+  const apk = getApkCheck(platform.slug);
+  const host = apk?.site ?? hostOf(platform.downloadUrl);
 
   const others = PLATFORMS.filter((p) => p.category === platform.category && p.slug !== platform.slug).slice(0, 4);
 
@@ -137,6 +139,7 @@ export default async function PlatformPage({
               headers={["Question", "Answer", "Checked"]}
               rows={[
                 ["Where is the APK from?", host ? `Its own download site (${host}), not an app store` : platform.downloadUrl ? "Its own download site, not an app store" : "No verified download site yet", "Download link on this page"],
+                ...(apk ? ([["Package name and version", `${apk.packageName}, version ${apk.version}`, APK_CHECKED]] as [string, string, string][]) : []),
                 ["Is it on Google Play?", platform.playCheck ?? "Not checked yet", platform.playCheck && !platform.playCheck.startsWith("Not checked") ? PLAY_CHECKED : "—"],
                 ["Promo code today", periods.some(([, c]) => c) ? "A checked code is listed below" : "No checked code yet today", "Updated during the day"],
                 ["Is it a real-money app?", "Yono-network apps like this are presented as real-money games; online money games are prohibited in India since 1 May 2026", "Online Gaming Act, 2025"],
@@ -161,18 +164,28 @@ export default async function PlatformPage({
             </p>
           </ContentSection>
 
-          <Callout
-            tone="warning"
-            title={`We haven't verified a relationship between ${platform.name} and Yono Arcade`}
-            badge="unverified"
-          >
-            <p>
-              We don't know whether {platform.name} shares a developer, publisher, or company with
-              Yono Arcade, or whether it's an entirely unrelated app that happens to use a similar
-              visual style. Treat them as separate products until you can confirm otherwise on each
-              app's own store listing.
-            </p>
-          </Callout>
+          {apk ? (
+            <Callout tone="info" title={`How ${platform.name} relates to Yono Arcade`}>
+              <p>
+                It installs as a separate app, but its file was signed with the same key as Yono
+                Arcade&apos;s when we checked on {APK_CHECKED}. That shows one party signed both files,
+                not who owns each brand. <Link href="/alternatives">See the comparison</Link>.
+              </p>
+            </Callout>
+          ) : (
+            <Callout
+              tone="warning"
+              title={`We haven't verified a relationship between ${platform.name} and Yono Arcade`}
+              badge="unverified"
+            >
+              <p>
+                We don't know whether {platform.name} shares a developer, publisher, or company with
+                Yono Arcade, or whether it's an entirely unrelated app that happens to use a similar
+                visual style. Treat them as separate products until you can confirm otherwise on each
+                app's own store listing.
+              </p>
+            </Callout>
+          )}
 
           <ContentSection heading={`Is the ${platform.name} APK worth installing?`}>
             <p>
@@ -239,7 +252,9 @@ export default async function PlatformPage({
             : [
                 {
                   question: `Is ${platform.name} the same as Yono Arcade?`,
-                  answer: `Not as far as we've confirmed. They're separately named and branded, and we have no verified evidence connecting the two developers. Treat them as different apps.`,
+                  answer: apk
+                    ? `No. It is a separate install (package ${apk.packageName}). Its file was signed with the same key as Yono Arcade's when we checked on ${APK_CHECKED}, which doesn't show who owns each brand.`
+                    : `Not as far as we've confirmed. They're separately named and branded, and we have no verified evidence connecting the two developers. Treat them as different apps.`,
                 },
                 {
                   question: `Is ${platform.name} safe to install?`,

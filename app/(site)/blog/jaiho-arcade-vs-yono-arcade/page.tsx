@@ -77,7 +77,10 @@ export default function JaihoVsYonoPage() {
           ]}
         />
         <p>
-          Details of the Yono Arcade file are in our{" "}
+          The two aren&apos;t a special case. On 24 December 2026 we checked 28 app files and found
+          the same certificate on all of them: see the{" "}
+          <Link href="/alternatives">full comparison</Link>. Both apps had been updated by then, Yono
+          Arcade to 1.2.1 and Jaiho Arcade to 1.1.8. Details of the Yono Arcade file are in our{" "}
           <Link href="/blog/yono-arcade-apk-review">Yono Arcade APK review</Link>; its operator and
           lookalike apps are covered in <Link href="/blog/who-operates-yono-arcade">Who Operates Yono Arcade?</Link>
         </p>

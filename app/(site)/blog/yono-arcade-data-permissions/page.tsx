@@ -130,10 +130,11 @@ export default function YonoArcadeDataPermissionsPage() {
           1. Download a free, reputable APK permission viewer or analyzer tool (several exist for
           Android and desktop). 2. Open the APK file you&apos;re considering installing. 3. Review
           the full permission list and compare it against the confirmed baseline here &mdash; 9
-          permissions, none sensitive. 4. Cross-check the package name (com.arcade.games.yo) and, if
-          your tool supports it, the signing certificate against the known &quot;lamislot&quot;
-          self-signed fingerprint, as covered in our{" "}
-          <Link href="/game-apk">APK guide</Link>.
+          permissions, none sensitive. 4. Check that the package name is com.arcade.games.yo. The
+          signing certificate can rule a file out if it isn&apos;t &quot;lamislot&quot;, but it
+          can&apos;t confirm Yono Arcade by itself:{" "}
+          <Link href="/alternatives">27 other apps we checked</Link> carry the same one and ask for
+          the same nine permissions.
         </p>
         <p>
           This same verification habit is worth applying to any variant file you encounter,

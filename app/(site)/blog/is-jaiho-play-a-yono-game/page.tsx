@@ -66,7 +66,7 @@ export default function JaihoPlayYonoGamePage() {
         eyebrow="Identity"
         title={TITLE}
         answer={
-          "No. Jaiho Play is not a game inside Yono Arcade, and it isn't published by whoever runs Yono Arcade. It's a separately distributed app that uses \"Yono\"-style green-diamond branding, the same way several unrelated apps in this space do. Installing Jaiho Play has no effect on Yono Arcade or any other app."
+          "No. Jaiho Play is not a game inside Yono Arcade, but the two are related at the file level: both were signed with the same key when we checked on 24 December 2026. Jaiho Play is a separate app with its own package name, com.jaiho.play.games. Installing Jaiho Play has no effect on Yono Arcade or any other app."
         }
       />
 
@@ -82,13 +82,13 @@ export default function JaihoPlayYonoGamePage() {
         <p>
           Jaiho Play launched on 15 October 2026 with rummy and Teen Patti, pairing the Jaiho name
           with a slot-reel &quot;PLAY&quot; banner and card-suit icons on a green-diamond background —
-          the same visual family several apps in this space share. It is downloaded, installed, and
-          operated separately from Yono Arcade.
+          the same visual family several apps in this space share. It is downloaded and installed
+          separately from Yono Arcade.
         </p>
         <p>
           &quot;Yono&quot; itself is not one company or app — it's a naming pattern used across many
-          independent sites and apps, which is why names and visual styles overlap without the apps
-          being related. See our{" "}
+          sites and apps, so a similar name proves nothing by itself. The app files say more: see{" "}
+          <Link href="/alternatives">the 28 we compared</Link>. See our{" "}
           <Link href="/blog/allyono-allyonogames-allyonogame-art-which-site">
             AllYono, AllYonoGames, AllYonoGame.art guide
           </Link>{" "}
@@ -99,9 +99,8 @@ export default function JaihoPlayYonoGamePage() {
       <ContentSection heading="How Jaiho Play relates to other Jaiho-branded apps">
         <p>
           Jaiho Play is also not the same app as Jaiho Arcade, despite the shared &quot;Jaiho&quot;
-          name — see our{" "}
-          <Link href="/blog/jaiho-play-vs-jaiho-arcade">Jaiho Play vs Jaiho Arcade</Link> breakdown for
-          how to tell them apart, and{" "}
+          name . Check the package name: Jaiho Play is <code>com.jaiho.play.games</code> and Jaiho
+          Arcade is <code>com.jaiho.fun.games</code>. See{" "}
           <Link href="/blog/jaiho-arcade-vs-yono-arcade">Jaiho Arcade vs Yono Arcade</Link> for how
           that separate app compares to this one.
         </p>
@@ -111,7 +110,7 @@ export default function JaihoPlayYonoGamePage() {
         <BulletList
           items={[
             "A shared name or visual style does not mean a shared operator — check the app's own listed developer, not just its branding.",
-            "Jaiho Play, Jaiho Arcade, and Yono Arcade each have their own download link, account system, and promo codes.",
+            "Jaiho Play, Jaiho Arcade, and Yono Arcade each have their own download site and package name.",
             "Installing one of these apps has no effect on any of the others.",
             "For Yono Arcade specifically, see our guide to its official source and how to spot fakes.",
           ]}
@@ -142,7 +141,7 @@ export default function JaihoPlayYonoGamePage() {
           {
             question: "Is Jaiho Play the same as Jaiho Arcade?",
             answer:
-              "No, they are two different apps that share the \"Jaiho\" name. See our Jaiho Play vs Jaiho Arcade guide for the differences.",
+              "No, they are two different apps that share the \"Jaiho\" name. Jaiho Play's package name is com.jaiho.play.games; Jaiho Arcade's is com.jaiho.fun.games.",
           },
           {
             question: "When did Jaiho Play launch?",

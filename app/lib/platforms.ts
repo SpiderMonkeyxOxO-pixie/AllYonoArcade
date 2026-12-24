@@ -149,7 +149,6 @@ const RAW_PLATFORMS: {
     description:
       "Win Rummy pairs an outcome-focused name with a crown-and-card-suit icon similar to others in this family — here's the Win Rummy APK download and what we've verified about its promo codes.",
     downloadUrl: "/go/winrummy",
-    blogHref: "/blog/win-rummy-apk-download",
   },
   {
     name: "Yono 777",
@@ -158,7 +157,6 @@ const RAW_PLATFORMS: {
     description:
       "Yono 777 combines the Yono name with the classic slots jackpot number — this guide covers its APK download and promo code status.",
     downloadUrl: "/go/yono-777",
-    blogHref: "/blog/yono-777-apk-download",
   },
   {
     name: "Gold Rummy",
@@ -192,7 +190,6 @@ const RAW_PLATFORMS: {
     description:
       "Jaiho Play pairs the Jaiho name with a slot-reel “PLAY” banner and card-suit icons on a green-diamond background — launched 15 October 2026 with rummy and Teen Patti. Here's the Jaiho Play APK download and promo code status.",
     downloadUrl: "https://jaihogo.com/?code=E4VW58CDZFY&t=1792035058",
-    blogHref: "/blog/jaiho-play-vs-jaiho-arcade",
     justLaunched: false,
   },
   {
@@ -202,7 +199,6 @@ const RAW_PLATFORMS: {
     description:
       "VIP Rummy pairs a crowned-rummy branding with a green-diamond background — launched 20 October 2026. Here's the VIP Rummy APK download and promo code status.",
     downloadUrl: "/go/vip-rummy",
-    blogHref: "/blog/vip-rummy-apk-download",
     justLaunched: false,
   },
   {
@@ -210,9 +206,8 @@ const RAW_PLATFORMS: {
     playCheck: "Not checked yet.",
     image: "/images/platforms/cash-rummy.webp",
     description:
-      "Cash Rummy launched 5 November 2026 as a 10-game real-money platform on the Yono network, structurally similar to Yono Arcade's own multi-game model though independently operated — here's the Cash Rummy APK download and what we've verified about its welcome bonus and promo codes.",
+      "Cash Rummy launched 5 November 2026 as a 10-game real-money platform on the Yono network, with a similar range of games to Yono Arcade — here's the Cash Rummy APK download and what we've verified about its welcome bonus and promo codes.",
     downloadUrl: "/go/cash-rummy",
-    blogHref: "/blog/cash-rummy-apk-download",
     justLaunched: false,
   },
   {
@@ -222,7 +217,6 @@ const RAW_PLATFORMS: {
     description:
       "123 Rummy launched 16 November 2026 on the Yono network — its own listing now claims 60+ games, not just rummy — here's the 123 Rummy APK download and what we've verified about its welcome bonus and promo codes.",
     downloadUrl: "/go/123-rummy",
-    blogHref: "/blog/123-rummy-apk-download",
     justLaunched: false,
   },
   {
@@ -232,7 +226,6 @@ const RAW_PLATFORMS: {
     description:
       "Rush Gala launched 23 November 2026 as a multi-game casino-style app on the Yono network — here's the Rush Gala APK download and what we've verified about its welcome bonus and promo codes.",
     downloadUrl: "/go/rush-gala",
-    blogHref: "/blog/rush-gala-apk-download",
     justLaunched: false,
   },
   {
@@ -242,7 +235,6 @@ const RAW_PLATFORMS: {
     description:
       "Spin Dost launched 1 December 2026 on the Yono network — the download link is confirmed live, but its mixed slots/card-suit branding means we're not confirming a game type, welcome bonus or promo code yet.",
     downloadUrl: "/go/spindost",
-    blogHref: "/blog/spin-dost-apk-download",
     justLaunched: false,
   },
   {
@@ -263,7 +255,6 @@ const RAW_PLATFORMS: {
     description:
       "Spin Rummy pairs a spin-wheel icon with the rummy format in the same green-diamond branding as others in this network — launched 30 October 2026. Here's the Spin Rummy APK download and promo code status.",
     downloadUrl: "/go/spin-rummy",
-    blogHref: "/blog/spin-rummy-apk-download",
     justLaunched: false,
   },
   {
@@ -417,7 +408,6 @@ const RAW_PLATFORMS: {
     description:
       "Goodslots breaks from its network's usual gold-wordmark-and-tricolor look entirely — a blue background, a gold thumbs-up icon, and tile-style lettering for \"SLOTS\" — though its package name ties it to the same Diwa-branded family. Here's the Goodslots APK download and what we've verified about its promo codes.",
     downloadUrl: "https://sharegoodslots.club?pid=512559578&channel=2030506&pkg=com.goodslotsdiwa001.app",
-    blogHref: "/blog/goodslots-apk-download",
   },
 ];
 
@@ -457,6 +447,9 @@ export const PLATFORMS: Platform[] = RAW_PLATFORMS.map((p) => ({
   if (bi === -1) return -1;
   return ai - bi;
 });
+
+/** Apps shown in the browsable grid. The 17 near-identical Diwa-family apps live on their own list page. */
+export const LISTED_PLATFORMS: Platform[] = PLATFORMS.filter((p) => !/^(diwa|goodslots)/i.test(p.name));
 
 export function getPlatform(slug: string): Platform | undefined {
   return PLATFORMS.find((p) => p.slug === slug);

@@ -127,11 +127,10 @@ export default function MoneyRummyLookalikesPage() {
 
       <ContentSection heading="How Money Rummy compares so far">
         <p>
-          A real comparison — like our{" "}
-          <Link href="/blog/win-rummy-vs-yono-arcade">Win Rummy vs. Yono Arcade breakdown</Link> —
-          requires testing both apps&apos; download links, feature sets, and promo mechanics side
-          by side. We haven&apos;t done that testing for Money Rummy.
-          This space is where a genuine comparison will go once it has.
+          We haven&apos;t played Money Rummy, so we can&apos;t compare tables, payouts or codes. We have
+          checked its file: package <code>com.mon.rum.games</code>, version 1.0.4 on 24 December 2026, signed with
+          the same key as Yono Arcade and 26 other apps. See the{" "}
+          <Link href="/alternatives">comparison of all 28</Link>.
         </p>
       </ContentSection>
 

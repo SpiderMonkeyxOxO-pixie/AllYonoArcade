@@ -5,7 +5,7 @@ import AppInfoCard from "../../components/sections/AppInfoCard";
 import PlatformGrid from "../../components/sections/PlatformGrid";
 import ComingSoonCard from "../../components/sections/ComingSoonCard";
 import Reveal from "../../components/sections/Reveal";
-import { PLATFORMS } from "../../lib/platforms";
+import { PLATFORMS, LISTED_PLATFORMS } from "../../lib/platforms";
 import ContentSection from "../../components/sections/ContentSection";
 import BulletList from "../../components/sections/BulletList";
 import Callout from "../../components/sections/Callout";
@@ -13,7 +13,7 @@ import ComparisonTable from "../../components/sections/ComparisonTable";
 import FAQSection from "../../components/sections/FAQSection";
 import RelatedLinks from "../../components/sections/RelatedLinks";
 import { LAW_SENTENCE, OPERATOR_CHECKED } from "../../lib/legal";
-import { isPublished } from "../../lib/publish-gate";
+import { APK_CHECKED, APK_CHECKS } from "../../lib/apk-checks";
 import ScheduledLink from "../../components/sections/ScheduledLink";
 import { DownloadIcon } from "../../components/icons/Icons";
 
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
 // never drifts out of sync the way a hardcoded list would -- excludes
 // comingSoon entries, matching what PlatformGrid actually renders.
 function buildItemListSchema() {
-  const liveListed = PLATFORMS.filter((p) => !p.comingSoon);
+  const liveListed = LISTED_PLATFORMS.filter((p) => !p.comingSoon);
   return {
     "@context": "https://schema.org",
     "@type": "ItemList",
@@ -164,53 +164,19 @@ export default function AllGamesPage() {
         <BulletList
           items={[
             "Yono Arcade: one app with the games listed above.",
-            "Other Yono-family apps: separate APKs with their own operators and download sites.",
+            "Other Yono-family apps: separate APKs, each with its own package name and download site.",
             "The Mall inside Yono Arcade: a hub that lists other apps; see our Mall guide.",
           ]}
         />
       </ContentSection>
 
-      <ContentSection heading="Looking for VIP Rummy, Cash Rummy, Rummy 91 or Club INR specifically?">
+      <ContentSection heading="How are the other apps related to Yono Arcade?">
         <p>
-          These four apps have their own guides on this site. See the{" "}
-          <Link href="/blog/vip-rummy-apk-download">VIP Rummy APK download and promo code guide</Link>{" "}
-          or its{" "}
-          <Link href="/all-games/vip-rummy">dedicated VIP Rummy page</Link>, the{" "}
-          <Link href="/blog/cash-rummy-apk-download">Cash Rummy APK download and promo code guide</Link>{" "}
-          or its{" "}
-          <Link href="/all-games/cash-rummy">dedicated Cash Rummy page</Link>, the{" "}
-          <Link href="/blog/rummy-91-promo-code-what-is-real">Rummy 91 promo code reality check</Link>{" "}
-          or its{" "}
-          <Link href="/all-games/rummy-91">dedicated Rummy 91 page</Link>, and the{" "}
-          <Link href="/blog/club-inr-apk-download">Club INR APK download and promo code guide</Link>{" "}
-          or its{" "}
-          <Link href="/all-games/club-inr">dedicated Club INR page</Link>.
+          They install separately, each with its own package name. But when we opened the files of
+          Yono Arcade and {APK_CHECKS.length - 1} other apps on {APK_CHECKED}, including VIP Rummy,
+          Cash Rummy, Rummy 91 and Club INR, all of them were signed with the same key.{" "}
+          <Link href="/alternatives">See the package names and what we compared</Link>.
         </p>
-      </ContentSection>
-
-      <ContentSection heading="How other apps compare with Yono Arcade">
-        <p>
-          These names don&apos;t have a dedicated page on this site yet, but each gets compared to
-          Yono Arcade directly in its own guide:
-        </p>
-        <ul className="list-disc space-y-1.5 pl-5">
-          {[
-            { slug: "bingo-101-vs-yono-arcade", label: "Bingo 101 vs Yono Arcade", date: "2026-11-10" },
-            { slug: "boss-rummy-vs-yono-arcade", label: "Boss Rummy vs Yono Arcade", date: "2026-11-11" },
-            { slug: "spin-gold-vs-yono-arcade", label: "Spin Gold vs Yono Arcade", date: "2026-11-12" },
-            { slug: "spin-winner-vs-yono-arcade", label: "Spin Winner vs Yono Arcade", date: "2026-11-13" },
-            { slug: "jaiho-spin-vs-yono-arcade", label: "Jaiho Spin vs Yono Arcade", date: "2026-11-14" },
-            { slug: "yn-777-vs-yono-arcade", label: "Yn 777 vs Yono Arcade", date: "2026-11-15" },
-            { slug: "joy-rummy-vs-yono-arcade", label: "Joy Rummy vs Yono Arcade", date: "2026-11-16" },
-            { slug: "mbm-bet-vs-yono-arcade", label: "MBM Bet vs Yono Arcade", date: "2026-11-17" },
-          ]
-            .filter((item) => isPublished(item.date))
-            .map((item) => (
-              <li key={item.slug}>
-                <Link href={`/blog/${item.slug}`}>{item.label}</Link>
-              </li>
-            ))}
-        </ul>
       </ContentSection>
 
       {PLATFORMS.filter((p) => p.comingSoon && p.releaseDate).map((p) => (
@@ -252,7 +218,7 @@ export default function AllGamesPage() {
           {
             question: "Are the other apps listed on this page games inside Yono Arcade?",
             answer:
-              "No. They're separately branded apps from the same visual family, not sub-games or modes within Yono Arcade. See our Alternatives guide for what we do and don't know about how they relate.",
+              "No. They are separate installs, not games or modes inside Yono Arcade. The ones we checked were signed with the same key as Yono Arcade; our Alternatives page lists them.",
           },
         ]}
       />

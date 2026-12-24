@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { m, AnimatePresence } from "framer-motion";
-import { PLATFORMS, CATEGORY_COLORS, REFERRAL_REL, TOP_FEATURED_SLUG, type PlatformCategory } from "../../lib/platforms";
+import { LISTED_PLATFORMS as PLATFORMS, CATEGORY_COLORS, REFERRAL_REL, TOP_FEATURED_SLUG, type PlatformCategory } from "../../lib/platforms";
 import { SearchIcon, XIcon, DownloadIcon, GamepadIcon, ExternalLinkIcon } from "../icons/Icons";
 import Reveal from "./Reveal";
 
@@ -42,9 +42,9 @@ export default function PlatformGrid() {
             Similarly branded apps
           </h2>
           <p className="mt-2 text-[13px] sm:text-[14px] text-[var(--color-ink-400)] leading-relaxed">
-            {PLATFORMS.length} separately named apps from the same visual family. None are
-            confirmed to be affiliated with Yono Arcade — search, filter, or tap any of them for
-            what we know.
+            {PLATFORMS.length} apps that install separately from Yono Arcade. Tap a name for what we know about it, or see the{" "}
+            <Link href="/blog/diwa-apps-list-which-is-which" className="underline underline-offset-2">17 Diwa apps</Link>{" "}
+            on their own page.
           </p>
         </div>
 
@@ -114,7 +114,7 @@ export default function PlatformGrid() {
 
       <p className="mb-4 text-center text-[12px] leading-relaxed text-[var(--color-ink-400)]">
         Download buttons are referral links that open other websites, and we may earn a commission. We
-        have not tested these apps. 18+ only.
+        have not played these apps. 18+ only.
       </p>
 
       <AnimatePresence mode="wait">

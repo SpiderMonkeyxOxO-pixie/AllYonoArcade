@@ -168,7 +168,7 @@ export default function AllYonoGamesPage() {
         <p>
           What looks like one large catalogue can include many separately installed apps. Yono
           Arcade, Yono 777, Money Rummy, Win Rummy,{" "}
-          <Link href="/blog/jeet-spin-apk-download">Jeet Spin</Link>, and other products may appear
+          <Link href="/all-games/jeet-spin">Jeet Spin</Link>, and other products may appear
           together while still functioning independently.
         </p>
         <p>
@@ -296,7 +296,9 @@ export default function AllYonoGamesPage() {
         <p>
           Mobile gaming products often borrow familiar visual cues. Cards, wheels, coins, bright
           colours, number graphics, and large bonus-style buttons appear across many apps. Two
-          products can look very similar while having no confirmed connection.
+          products can look very similar without the pictures proving anything. A file check says more:
+          when we <Link href="/alternatives">compared 28 Yono-style apps</Link>, all were signed with
+          the same key.
         </p>
         <p>
           The same applies to words such as Yono, Rummy, 777, Spin, Arcade, or VIP. Those labels

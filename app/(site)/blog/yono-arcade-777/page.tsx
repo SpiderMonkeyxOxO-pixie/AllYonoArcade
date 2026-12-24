@@ -96,14 +96,11 @@ export default function YonoArcade777Page() {
           signal the term isn&apos;t an official in-app feature name.
         </p>
         <p>
-          <strong>It&apos;s a different, unrelated app.</strong> Apps and websites unrelated to
+          <strong>It&apos;s a different app.</strong> Apps and websites unrelated to
           this one frequently borrow popular brand terms plus a number like &quot;777&quot; to
           capture search traffic. There is a long pattern across this app category of
-          near-identical names attached to products with no actual shared ownership &mdash; the
-          same dynamic we examine in our{" "}
-          <Link href="/blog/jaiho-arcade-vs-yono-arcade">Jaiho Arcade vs Yono Arcade</Link> and{" "}
-          <Link href="/blog/jaiho-play-vs-jaiho-arcade">Jaiho Play vs Jaiho Arcade</Link>{" "}
-          comparisons.
+          near-identical names. Some of those apps do share a signing key, as we found when we{" "}
+          <Link href="/alternatives">compared 28 app files</Link>.
         </p>
         <p>
           <strong>It&apos;s SEO keyword-stuffing by third parties.</strong> Some guide and download
@@ -139,9 +136,10 @@ export default function YonoArcade777Page() {
               strong signal of an unrelated product.
             </>,
             <>
-              <strong>Check the signing certificate</strong>, if you can access the APK file,
-              against the known &quot;lamislot&quot; self-signed certificate fingerprint. Different
-              signer, different app.
+              <strong>Don&apos;t rely on the signing certificate alone.</strong> A different signer
+              means a different app, but a matching one doesn&apos;t prove it is Yono Arcade: we
+              found the same &quot;lamislot&quot; certificate on{" "}
+              <Link href="/alternatives">27 other apps</Link>, including one called Yono 777.
             </>,
           ]}
         />
@@ -181,7 +179,7 @@ export default function YonoArcade777Page() {
           {
             question: "How do I check if a \"777\" app is really connected to Yono Arcade?",
             answer:
-              "Compare package names, signing certificates, and support contact details against what we've documented for the verified standard app.",
+              "Compare the package name first: Yono Arcade is com.arcade.games.yo. A matching signing certificate is not enough, because Yono 777 and 26 other apps we checked carry the same one.",
           },
           {
             question: "Why would a site just add \"777\" to a title?",

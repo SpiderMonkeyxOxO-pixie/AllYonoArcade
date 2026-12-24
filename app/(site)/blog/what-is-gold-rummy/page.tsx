@@ -131,13 +131,10 @@ export default function WhatIsGoldRummyPage() {
 
       <ContentSection heading="Gold Rummy vs. other apps on this network">
         <p>
-          A real comparison — like AllYonoArcade&apos;s existing{" "}
-          <Link href="/blog/win-rummy-vs-yono-arcade">Win Rummy vs. Yono Arcade breakdown</Link> —
-          requires testing both apps&apos; download links, feature sets, and promo mechanics side
-          by side. We haven&apos;t done that testing for Gold Rummy.
-          This space is where a genuine comparison — covering download reliability, table
-          variety, and promo-code behavior against apps like Win Rummy and DhanGame — will go
-          once it&apos;s been done.
+          We haven&apos;t played Gold Rummy, so we can&apos;t compare tables, payouts or codes. We have
+          checked its file: package <code>com.oficl.gdrmy.games</code>, version 1.0.5 on 24 December 2026, signed with
+          the same key as Yono Arcade and 26 other apps. See the{" "}
+          <Link href="/alternatives">comparison of all 28</Link>.
         </p>
       </ContentSection>
 
