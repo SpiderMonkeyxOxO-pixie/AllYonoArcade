@@ -126,8 +126,8 @@ export default function ComingSoonCard({
           {isLive
             ? description
             : isReleaseWindow
-              ? `We're inside the announced launch window (8:00–9:00 AM IST, ${releaseLabel}). The verified APK link goes live here the moment we can confirm it — until then, ${description.charAt(0).toLowerCase()}${description.slice(1)}`
-              : `Expected between 8:00–9:00 AM IST on ${releaseLabel}. ${description}`}
+              ? `The announced launch time (8:00 AM IST, ${releaseLabel}) has passed. The verified APK link goes live here the moment we can confirm it — until then, ${description.charAt(0).toLowerCase()}${description.slice(1)}`
+              : `Expected at 8:00 AM IST on ${releaseLabel}. ${description}`}
         </p>
       </div>
 
